@@ -1,0 +1,2061 @@
+name,year,selling_price,km_driven,fuel,seller_type,transmission,owner
+Volkswagen Ameo,2014.0,213642,82581.0,Petrol,Individual,Manual,Second Owner
+Maruti Baleno,2005.0,57132,125692.0,diesel,Individual,automatic,First Owner
+Maruti Swift,2014.0,171101,70879.0,Petrol,Dealer,Manual,Second Owner
+Mercedes-Benz GLA,2018.0,2529903,,Diesel, Individual ,Manual,First Owner
+Mahindra Scorpio,2015.0,407284,54587.0,Petrol,dealer,Manual,First Owner
+Honda WR-V,2020.0,701495,17478.0,PETROL,Dealer,Manual,First Owner
+Tata Nexon,2006.0,62664,127732.0,Petrol,dealer,MANUAL,First Owner
+Hyundai Creta,2008.0,96413,103655.0,Petrol,Dealer,Manual,First Owner
+Maruti Alto,2017.0,279632,64550.0,Diesel,Individual,manual,First Owner
+Honda Amaze,2007.0,102518,128309.0,Diesel,Individual,Automatic,Second Owner
+Audi Q3,2004.0,278298,,,Individual,Automatic,First Owner
+Tata Nexon,2011.0,121509,88992.0,diesel,Individual,manual,Second Owner
+Maruti Baleno,2017.0,333636,52522.0,petrol,Dealer,Manual,First Owner
+Hyundai i10,2016.0,324846,,Petrol,Individual,Manual,First Owner
+Tata Altroz,2010.0,112009,123624.0,Petrol,Individual,Manual,First Owner
+Maruti Baleno,2003.0,50000,,Diesel,Individual,Manual,Second Owner
+Skoda Octavia,2004.0,73375,142239.0,Diesel,INDIVIDUAL,Manual,First Owner
+Hyundai Venue,2011.0,153721,107119.0,CNG,Individual,Automatic,Second Owner
+Hyundai Santro,2010.0,121110,112542.0,Petrol,Individual,Manual,First Owner
+Toyota Etios,2012.0,275228,78867.0,Petrol,INDIVIDUAL,Manual,First Owner
+Hyundai Creta,2008.0,89249,126010.0,Petrol,Individual,MANUAL,First Owner
+Ford Figo,2003.0,50081,162647.0,Diesel,Individual,Manual,First Owner
+Chevrolet Cruze,2017.0,255302,57054.0,Petrol,Individual,manual,First Owner
+Maruti Alto,2003.0,50000,139183.0,Petrol,Individual,manual,First Owner
+Maruti Wagon R,2007.0,68629,142651.0,Diesel, Individual ,Automatic,Third Owner
+Toyota Etios,2010.0,185775,113051.0,petrol,Dealer,Manual,Second Owner
+Hyundai Venue,2019.0,667164,31583.0,Diesel,Trustmark Dealer, Automatic ,First Owner
+Ford EcoSport,2005.0,56759,143845.0,Petrol,Individual,Manual,First Owner
+Tata Nexon,2012.0,176874,85834.0,DIESEL,Dealer,Manual,First Owner
+Hyundai Santro,2012.0,189367,76150.0,Petrol,Dealer, Manual ,First Owner
+Volkswagen Ameo,2014.0,247902,,Petrol,Trustmark Dealer,Manual,First Owner
+Hyundai Verna,2003.0,50000,176832.0, CNG ,Dealer,Manual,First Owner
+Maruti Alto,2007.0,65981,114567.0,Diesel,Individual,Manual,First Owner
+Renault Triber,2011.0,105239,102135.0,Diesel,Dealer,Manual,Third Owner
+Tata Altroz,2008.0,63029,118293.0,Diesel,trustmark dealer,manual,Fourth & Above Owner
+Maruti Dzire,2003.0,50000,154809.0,Diesel,Individual,Manual,Second Owner
+Mahindra XUV500,2010.0,147210,91464.0,Petrol, Dealer ,manual,First Owner
+Tata Nexon,2013.0,197564,76681.0,Petrol,Dealer,manual,First Owner
+Mahindra Bolero,2003.0,50000,155784.0,Petrol,Dealer,Manual,Third Owner
+Honda City,2006.0,67303,132387.0,Petrol,Individual,Manual,Second Owner
+Tata Altroz,2005.0,52158,149038.0,Petrol,Individual,Manual,First Owner
+Maruti Baleno,2015.0,200953,47497.0,Petrol,Dealer,Manual,Third Owner
+Renault Kwid,2011.0,112473,90248.0, Petrol ,dealer,Manual,Second Owner
+Mahindra Bolero,2013.0,239519,81973.0,Petrol,Individual,Manual,Second Owner
+Tata Nexon,2013.0,272553,85386.0,diesel,Dealer,automatic,First Owner
+Hyundai i20,2020.0,689574,22319.0,Petrol,Individual,Manual,First Owner
+Chevrolet Cruze,2007.0,51412,140679.0,Petrol,Dealer,manual,First Owner
+Hyundai i20,2004.0,51911,128712.0,diesel,Individual,manual,First Owner
+Hyundai Verna,2014.0,235334,68186.0,CNG,,MANUAL,First Owner
+Mercedes-Benz C-Class,2020.0,3098990,37903.0,Petrol,Individual,automatic,Fourth & Above Owner
+Maruti Wagon R,2017.0,301246,74595.0,Diesel,Dealer,Manual,Second Owner
+Hyundai i20,2012.0,173047,90452.0,Diesel,Dealer,Manual,First Owner
+Tata Harrier,2013.0,165963,63193.0,,INDIVIDUAL,Manual,Second Owner
+Ford Figo,2014.0,225905,85691.0,Petrol,Dealer,Manual,First Owner
+Maruti Wagon R,2006.0,52829,,Petrol,Dealer,Manual,Second Owner
+Maruti Baleno,2010.0,105014,107958.0,Diesel,Individual, Manual ,First Owner
+Hyundai i20,2003.0,50000,146091.0,Petrol,Individual,Manual,First Owner
+Maruti Wagon R,2019.0,334795,47901.0,Petrol,Individual, Manual ,First Owner
+Ford EcoSport,2009.0,96251,119556.0,petrol,Dealer,Manual,Second Owner
+Maruti Dzire,2012.0,125059,93085.0,Diesel,dealer,Manual,Third Owner
+Honda Jazz,2008.0,85994,119484.0,Petrol,Individual,manual,Third Owner
+Hyundai i10,2009.0,140451,110303.0,diesel, Individual ,Automatic,First Owner
+Hyundai Verna,2014.0,253155,78269.0,diesel,Individual,Manual,First Owner
+Toyota Glanza,2004.0,80412,165670.0,Diesel,Dealer,Manual,First Owner
+Maruti Swift,2004.0,50000,147381.0,Petrol,Individual,Manual,Second Owner
+Hyundai Santro,2015.0,215123,59062.0,CNG,Individual,Manual,First Owner
+Tata Harrier,2017.0,342743,43260.0,Petrol,Individual,Manual,First Owner
+Ford EcoSport,2008.0,113369,120899.0,Diesel,individual,manual,First Owner
+Maruti Baleno,2020.0,721658,27385.0,,Dealer,Automatic,First Owner
+Tata Nexon,2020.0,591403,21290.0,CNG,Dealer,manual,Second Owner
+Maruti Dzire,2012.0,123668,73807.0,Diesel,INDIVIDUAL,Manual,Second Owner
+Hyundai Santro,2004.0,50000,165484.0,Petrol,Individual,Manual,Third Owner
+Maruti Dzire,2014.0,178601,76858.0,Petrol,Individual,Manual,First Owner
+Skoda Superb,2008.0,113094,113886.0,Diesel,Dealer,Manual,Third Owner
+Mahindra Thar,2012.0,210451,80570.0,Petrol,Individual,Manual,Second Owner
+Toyota Fortuner,2019.0,865798,24834.0,Diesel,Dealer,Manual,First Owner
+Tata Tiago,2007.0,76854,131307.0,Petrol,Individual,Automatic,Second Owner
+Maruti Dzire,2019.0,532171,17008.0,Diesel,Trustmark Dealer,Automatic,First Owner
+Maruti Alto,2013.0,166663,79001.0,, Individual ,Manual,First Owner
+Mahindra Bolero,2008.0,134695,117849.0,Diesel,Individual,Automatic,First Owner
+Tata Altroz,2014.0,188433,88657.0,Diesel,individual,Manual,First Owner
+Volkswagen Polo,2005.0,71731,121536.0, Diesel ,Individual,MANUAL,First Owner
+Hyundai Santro,2014.0,203063,68349.0,CNG,Dealer,Manual,Second Owner
+Mahindra Thar,2013.0,280831,80526.0, Diesel ,Individual,Manual,Second Owner
+Maruti Swift,2006.0,53147,121064.0,Diesel,Individual,Manual,First Owner
+Hyundai Creta,2014.0,257427,68763.0,DIESEL,Dealer,Manual,First Owner
+Mahindra XUV500,2005.0,58499,136290.0,PETROL,dealer,Manual,Second Owner
+Maruti Baleno,2010.0,83208,108822.0,Petrol,individual,manual,Second Owner
+Hyundai Creta,2003.0,50000,159881.0,Petrol,Trustmark Dealer, Manual ,Second Owner
+Maruti Baleno,2020.0,311258,41745.0,CNG,Individual, Manual ,Fourth & Above Owner
+Maruti Ertiga,2010.0,90190,96199.0, Petrol ,Dealer,Manual,Third Owner
+Tata Altroz,2004.0,50842,141863.0,petrol,dealer,Manual,First Owner
+Hyundai Santro,2012.0,170071,86532.0,petrol,Dealer,Manual,First Owner
+Hyundai i20,2016.0,403205,46716.0,,Individual,Automatic,First Owner
+Ford Endeavour,2017.0,429216,57105.0,Petrol,Dealer,automatic,Second Owner
+Hyundai Creta,2020.0,627951,32201.0,Petrol,Dealer,manual,First Owner
+Skoda Rapid,2010.0,161732,90583.0,diesel,Trustmark Dealer,Manual,First Owner
+Renault Duster,2003.0,50000,176648.0,Diesel,Individual,Manual,First Owner
+Audi A6,2007.0,349026,116150.0,Petrol,Individual,Manual,Second Owner
+Maruti Baleno,2012.0,158041,106770.0,Petrol,Dealer,MANUAL,First Owner
+Mahindra XUV500,2003.0,51855,144574.0, Petrol ,Individual,Manual,First Owner
+Hyundai Verna,2010.0,129573,106874.0,Petrol,Trustmark Dealer,Manual,Second Owner
+Renault Triber,2020.0,429254,26432.0,diesel, Individual ,Manual,Second Owner
+Maruti Swift,2019.0,381347,16938.0,Petrol,individual,MANUAL,Second Owner
+Toyota Etios,2020.0,938915,26514.0,Petrol,Individual,Manual,First Owner
+Mahindra XUV500,2006.0,73362,128142.0,petrol,Dealer,Manual,Third Owner
+Tata Harrier,2012.0,155529,85032.0,Petrol,Individual,manual,First Owner
+Maruti Ertiga,2016.0,267919,53161.0, Diesel ,Individual,Manual,First Owner
+Hyundai Creta,2012.0,181802,89440.0,Petrol,Individual, Manual ,First Owner
+Honda WR-V,2005.0,65763,144607.0,DIESEL,Dealer,Manual,First Owner
+Renault Triber,2005.0,50000,140496.0,Petrol,Trustmark Dealer,manual,First Owner
+Maruti Alto,2003.0,50000,151884.0,Petrol,Dealer,Manual,First Owner
+Honda City,2016.0,370710,46001.0,Petrol,individual,manual,First Owner
+Tata Tiago,2011.0,151719,96232.0,Diesel,Dealer,Automatic,Second Owner
+Maruti Alto,2017.0,322735,52044.0,Petrol,dealer,Manual,First Owner
+Hyundai Creta,2004.0,53695,154098.0,DIESEL,individual,Manual,First Owner
+Hyundai i10,2008.0,82992,121692.0,Petrol,Dealer,Manual,First Owner
+Audi A4,2020.0,2982338,52236.0,Petrol,individual,Manual,First Owner
+Maruti Alto,2013.0,146845,82978.0, Petrol ,Individual,Manual,Third Owner
+BMW 5 Series,2019.0,3079540,45390.0,Diesel,Individual,automatic,Second Owner
+Maruti Baleno,2008.0,73688,133831.0,petrol,Individual,Manual,First Owner
+BMW 5 Series,2003.0,222672,,Diesel,Individual,Automatic,Third Owner
+Mahindra Bolero,2010.0,152865,74766.0,Petrol,dealer,Manual,Fourth & Above Owner
+Maruti Wagon R,2016.0,236249,73375.0,Petrol,Dealer,manual,First Owner
+Tata Harrier,2017.0,444481,39131.0,Petrol,,AUTOMATIC,First Owner
+Chevrolet Spark,2009.0,81004,109589.0,Diesel,individual,Manual,First Owner
+Mahindra Scorpio,2006.0,82683,157997.0,Diesel, Individual ,manual,First Owner
+Hyundai Santro,2020.0,688597,21391.0,petrol,Individual,Manual,First Owner
+Volkswagen Vento,2013.0,187453,83795.0,petrol, Dealer ,Manual,Second Owner
+Maruti Alto,2016.0,245820,72717.0,Petrol,INDIVIDUAL,Manual,Second Owner
+Tata Nexon,2010.0,112006,104640.0,Petrol,Individual,MANUAL,Third Owner
+Maruti Swift,2003.0,50000,151535.0,petrol,Dealer,manual,First Owner
+Honda Jazz,2005.0,66866,133284.0,Petrol,DEALER,Manual,First Owner
+Hyundai i20,2012.0,166727,80899.0,Petrol,Individual,manual,Second Owner
+Honda City,2005.0,63540,146996.0,,Individual,Manual,First Owner
+Tata Tiago,2007.0,76854,131307.0,Petrol,Individual,Automatic,Second Owner
+Volkswagen Ameo,2007.0,82406,108458.0,Diesel,Individual,MANUAL,First Owner
+Chevrolet Spark,2006.0,50000,158816.0,Petrol,Individual,Manual,First Owner
+Maruti Swift,2005.0,50000,138305.0,Petrol,Individual,Manual,First Owner
+Volkswagen Ameo,2018.0,527046,42500.0,Petrol,Individual,Manual,First Owner
+Audi A6,2020.0,4167629,23420.0,diesel,Dealer,Automatic,First Owner
+Tata Tiago,2016.0,330366,62928.0,Diesel,Individual,manual,First Owner
+Skoda Octavia,2019.0,625586,46107.0,Petrol,Individual,Manual,First Owner
+Hyundai Santro,2009.0,109044,111441.0,Petrol,Individual,Manual,First Owner
+Skoda Rapid,2013.0,295219,69962.0,Petrol,trustmark dealer,Manual,First Owner
+Honda Amaze,2007.0,76831,119611.0, Petrol ,Dealer,MANUAL,Third Owner
+Mahindra Bolero,2004.0,53640,171910.0,Petrol,dealer,Manual,First Owner
+Honda Jazz,2013.0,231348,58805.0,PETROL,Individual,manual,First Owner
+Tata Nexon,2014.0,282261,51093.0,Diesel, Individual ,automatic,First Owner
+Hyundai Venue,2016.0,387042,55353.0,Diesel,individual,MANUAL,First Owner
+Maruti Alto,2015.0,247486,54019.0,Diesel,Individual,Manual,First Owner
+Hyundai Verna,2016.0,343409,47396.0, Diesel ,Individual,manual,Second Owner
+Maruti Dzire,2013.0,165020,71675.0,Petrol,Individual, Manual ,Third Owner
+Hyundai i20,2016.0,448234,55947.0,Diesel,INDIVIDUAL,automatic,First Owner
+Skoda Octavia,2008.0,112570,109120.0,Petrol,Trustmark Dealer,Manual,First Owner
+Maruti Dzire,2019.0,462402,21143.0,Petrol,individual,Manual,First Owner
+Maruti Baleno,2012.0,146687,89566.0,Diesel,Individual,Automatic,First Owner
+Hyundai i20,2003.0,50000,161309.0,Petrol,Dealer,Manual,First Owner
+Hyundai i10,2017.0,386900,45836.0, CNG ,Dealer,Manual,First Owner
+Honda Jazz,2020.0,776173,18609.0,DIESEL,Individual,Manual,First Owner
+Hyundai Verna,2008.0,105029,112320.0,Petrol,INDIVIDUAL,automatic,First Owner
+Renault Duster,2015.0,234179,55211.0,Diesel,Dealer,Manual,Second Owner
+Ford EcoSport,2008.0,61115,125309.0,PETROL,INDIVIDUAL,Manual,Fourth & Above Owner
+BMW 3 Series,2010.0,531101,100933.0,Petrol,Individual,AUTOMATIC,Fourth & Above Owner
+Tata Nexon,2003.0,50000,138821.0,PETROL,Individual,automatic,First Owner
+Hyundai Venue,2013.0,149886,69500.0,CNG,Dealer,MANUAL,Second Owner
+Maruti Alto,2020.0,542010,31781.0, Petrol ,Dealer, Automatic ,First Owner
+Mahindra Thar,2017.0,484291,44763.0,Diesel, Individual ,Manual,Third Owner
+Hyundai Creta,2018.0,449895,39369.0,, Individual ,Manual,First Owner
+Mahindra Thar,2015.0,429652,72366.0,diesel,Individual,MANUAL,First Owner
+Mahindra Scorpio,2007.0,114281,130708.0,Petrol,INDIVIDUAL,Manual,First Owner
+Hyundai Verna,2003.0,50000,160165.0,Diesel,Individual,manual,First Owner
+Skoda Superb,2013.0,263689,94489.0,PETROL,Dealer,Manual,Second Owner
+Maruti Baleno,2013.0,156501,85466.0,Petrol,Individual,Manual,First Owner
+Maruti Ertiga,2010.0,108196,91149.0,Petrol,dealer,MANUAL,First Owner
+Hyundai Santro,2011.0,165108,87678.0,petrol,Individual,Manual,First Owner
+Chevrolet Beat,2017.0,264471,57516.0,diesel,Dealer,Manual,First Owner
+Honda City,2008.0,84118,151775.0,CNG,Individual,manual,Third Owner
+Hyundai Verna,2020.0,725420,15944.0,Petrol,DEALER,Automatic,First Owner
+Hyundai Verna,2019.0,525457,29588.0,Diesel,,manual,First Owner
+Ford Endeavour,2013.0,231254,80567.0,Petrol,Individual,Manual,First Owner
+Renault Triber,2010.0,98359,104826.0,Petrol,INDIVIDUAL,Manual,Second Owner
+Renault Duster,2018.0,321109,45605.0,Diesel,individual,Manual,First Owner
+Tata Altroz,2010.0,106120,91708.0,petrol,trustmark dealer,Manual,First Owner
+Tata Nexon,2012.0,169859,86610.0,PETROL,Dealer,Manual,First Owner
+Honda City,2014.0,206572,52834.0,Petrol,Individual,Manual,Fourth & Above Owner
+Skoda Superb,2020.0,666228,34090.0,cng,Individual,Manual,Second Owner
+Mahindra Scorpio,2005.0,80534,146728.0,Petrol,INDIVIDUAL,Automatic,First Owner
+Maruti Wagon R,2019.0,377454,40846.0,PETROL,Individual,Manual,Second Owner
+Renault Kwid,2003.0,50000,,CNG,INDIVIDUAL,MANUAL,Third Owner
+Tata Nexon,2008.0,103684,92764.0,Diesel,Dealer, Manual ,First Owner
+Mahindra Scorpio,2018.0,547972,66522.0,Petrol,Dealer,Manual,First Owner
+Hyundai Santro,2014.0,268073,84243.0,Petrol, Trustmark Dealer ,Automatic,First Owner
+Tata Altroz,2003.0,50000,165618.0,Petrol,Dealer,Manual,First Owner
+Toyota Fortuner,2008.0,113798,122064.0,CNG,Trustmark Dealer,Manual,Third Owner
+Toyota Glanza,2020.0,952294,26248.0,PETROL,Dealer,Manual,First Owner
+Toyota Glanza,2013.0,382439,94623.0,Petrol,Individual,Automatic,First Owner
+Tata Harrier,2006.0,63189,125564.0,Petrol,Individual,Manual,First Owner
+Ford Endeavour,2013.0,216665,98210.0,Petrol,Dealer,Manual,First Owner
+Tata Altroz,2019.0,466371,47781.0, Petrol ,Dealer, Manual ,Second Owner
+Maruti Ertiga,2007.0,66163,124726.0,Diesel,Dealer,manual,First Owner
+Renault Triber,2012.0,124683,93187.0,Petrol,Trustmark Dealer,Manual,First Owner
+Mahindra Scorpio,,312389,56847.0,Petrol,Individual,Manual,Second Owner
+Hyundai Santro,2006.0,73356,139218.0,Petrol,Individual,AUTOMATIC,First Owner
+Toyota Fortuner,2015.0,447020,42326.0,Diesel,dealer,Manual,Second Owner
+Toyota Innova,2019.0,823239,11248.0,Petrol,individual,Manual,Second Owner
+Mahindra Bolero,2003.0,52263,167688.0,Petrol,Dealer,Manual,Second Owner
+Hyundai Creta,2006.0,72210,130389.0,Petrol,dealer,Manual,First Owner
+Honda City,2003.0,50000,143423.0,cng,,Manual,Fourth & Above Owner
+Hyundai Verna,2008.0,80523,125922.0,LPG,Dealer,Manual,First Owner
+Maruti Alto,2009.0,79973,131187.0,cng,Trustmark Dealer,Manual,First Owner
+Chevrolet Cruze,2020.0,526646,24686.0,Petrol,Dealer,Manual,First Owner
+Volkswagen Vento,2012.0,153433,95056.0, Petrol ,individual,Manual,Second Owner
+Toyota Glanza,2011.0,214067,104466.0,Petrol,Individual,Manual,First Owner
+Mahindra Bolero,2020.0,859582,20925.0,Petrol,Individual,Manual,First Owner
+Renault Triber,2020.0,417578,27842.0,Petrol,INDIVIDUAL,Manual,First Owner
+Volkswagen Polo,2016.0,316358,51047.0,Petrol,Individual,Manual,First Owner
+Maruti Swift,2019.0,399355,,petrol,Dealer, Manual ,Second Owner
+Honda WR-V,2017.0,445584,37000.0,Diesel,Dealer, Manual ,First Owner
+Tata Nexon,2014.0,198265,77230.0,Petrol,Dealer,Manual,Third Owner
+Ford Figo,2010.0,134539,101319.0,Diesel,Individual,Manual,First Owner
+Hyundai Venue,2010.0,124510,99862.0,petrol,,MANUAL,Second Owner
+Audi Q3,2017.0,2331247,12502.0,Diesel,dealer, Automatic ,First Owner
+Maruti Alto,2016.0,246972,59594.0,Petrol,Individual, Manual ,Second Owner
+Hyundai Santro,2010.0,112020,103851.0,PETROL,Dealer,Manual,Second Owner
+Hyundai Verna,2005.0,52780,139871.0,Petrol,Individual,manual,Second Owner
+Hyundai Verna,2010.0,133015,99269.0,Diesel,Dealer,manual,First Owner
+Honda WR-V,2011.0,176111,88908.0,CNG,Individual,manual,Second Owner
+Hyundai Creta,2005.0,60691,112563.0,Petrol,Individual,Manual,First Owner
+Maruti Alto,2015.0,226083,71814.0,Diesel,Individual,Automatic,Third Owner
+Toyota Etios,2007.0,143495,128171.0,Diesel,,MANUAL,Second Owner
+Honda City,2003.0,51500,149464.0,Diesel,Individual,Manual,Second Owner
+Tata Nexon,2004.0,50000,175376.0,Petrol,Individual,Automatic,Second Owner
+Mahindra XUV500,2014.0,300972,77679.0,Petrol,Individual,manual,First Owner
+Maruti Wagon R,2013.0,161136,97777.0,Petrol,Individual,Manual,First Owner
+Honda Amaze,2004.0,56458,159142.0,diesel,Dealer,Manual,First Owner
+Hyundai Santro,2014.0,224248,76494.0,Petrol,individual,manual,First Owner
+Tata Harrier,2018.0,454118,26953.0,Diesel,Individual,manual,Second Owner
+Mahindra Scorpio,2020.0,766172,2978.0,Petrol,Dealer,Automatic,Second Owner
+Skoda Superb,2003.0,56218,163891.0,petrol,Dealer,manual,First Owner
+Honda Jazz,2011.0,162628,96205.0,Petrol,individual,Manual,First Owner
+Mahindra Thar,2012.0,200439,87627.0,petrol,individual,Manual,Second Owner
+Volkswagen Vento,2010.0,150511,123618.0,Petrol,Dealer,Automatic,First Owner
+BMW X1,2016.0,1576792,63260.0,Petrol,Dealer,Manual,Second Owner
+Hyundai Santro,2013.0,200419,72019.0,PETROL, Individual , Manual ,First Owner
+Toyota Etios,2011.0,238376,91360.0,Petrol,Individual,MANUAL,Second Owner
+Mahindra Bolero,2020.0,859582,,Petrol,Individual,Manual,First Owner
+Toyota Etios,2009.0,174213,119776.0,petrol,dealer,Manual,First Owner
+Maruti Swift,2016.0,261439,60059.0,Petrol,Dealer, Manual ,First Owner
+Maruti Dzire,2005.0,50000,147075.0,Petrol,Dealer,Manual,First Owner
+Tata Altroz,2020.0,602401,31523.0,Petrol,Individual, Manual ,First Owner
+Maruti Alto,2018.0,265707,29328.0,diesel,Individual,Manual,Fourth & Above Owner
+Maruti Alto,2003.0,50000,146804.0,petrol,Individual,Manual,First Owner
+Maruti Ertiga,2004.0,50000,150894.0,Petrol,individual,AUTOMATIC,First Owner
+Tata Harrier,2004.0,50000,146397.0, LPG ,Trustmark Dealer,Automatic,Second Owner
+Renault Kwid,2005.0,50000,146552.0,CNG,Individual,manual,First Owner
+Renault Triber,2018.0,294443,21999.0,CNG,Individual,Manual,First Owner
+Hyundai Creta,2008.0,79991,126213.0,CNG,Individual,Manual,First Owner
+Honda Jazz,2003.0,53344,175496.0,Diesel,individual,MANUAL,First Owner
+Maruti Swift,2009.0,73951,123330.0,CNG,Individual,Manual,First Owner
+Hyundai Verna,2013.0,213555,67023.0,Petrol,individual,Automatic,Second Owner
+Maruti Swift,2011.0,110677,80835.0,Diesel,DEALER,Manual,Second Owner
+Ford Figo,2015.0,268433,55248.0,Petrol,Individual,Manual,First Owner
+Ford Endeavour,2018.0,555059,53991.0,Petrol,Individual,MANUAL,First Owner
+Chevrolet Cruze,2013.0,135527,81627.0,diesel,,Manual,Third Owner
+Toyota Fortuner,2010.0,198679,108279.0,LPG,Dealer,Manual,First Owner
+Volkswagen Ameo,2011.0,156696,110579.0,,Individual,Manual,First Owner
+Hyundai Verna,2006.0,78643,132345.0,Petrol,Individual,Automatic,First Owner
+Volkswagen Polo,2018.0,490499,54330.0,Petrol,DEALER,Automatic,Second Owner
+Ford EcoSport,2008.0,109808,100400.0,PETROL,Individual,AUTOMATIC,First Owner
+Tata Nexon,2009.0,94244,123629.0,Petrol,,MANUAL,Second Owner
+Ford EcoSport,2015.0,292930,78593.0,Diesel,Dealer,Manual,Second Owner
+Honda Jazz,2004.0,50000,150546.0,Petrol,Dealer,Manual,First Owner
+Maruti Alto,2015.0,330757,36787.0,Diesel,Individual,Automatic,First Owner
+Maruti Dzire,2019.0,408691,18085.0,Petrol,Dealer,Manual,First Owner
+Mahindra Thar,2013.0,264215,72070.0,Petrol,Individual,Manual,First Owner
+Maruti Ertiga,2019.0,388534,34655.0,PETROL,dealer,Manual,First Owner
+Hyundai Santro,2009.0,114636,101106.0,Petrol,Individual,Manual,First Owner
+Tata Tiago,2020.0,730168,7127.0,Diesel,Individual,Automatic,Second Owner
+Tata Altroz,2007.0,65583,138997.0,PETROL,Individual, Manual ,First Owner
+Chevrolet Beat,2008.0,67256,120818.0,diesel,Individual,Manual,First Owner
+Maruti Dzire,2005.0,50000,145370.0,Diesel,Individual,Manual,Second Owner
+Toyota Glanza,2010.0,213057,97719.0,Diesel,,MANUAL,Second Owner
+BMW 3 Series,2013.0,935703,63044.0,Petrol,Individual,Manual,Second Owner
+Mahindra Thar,2018.0,570245,17987.0,Petrol,individual,Manual,First Owner
+Volkswagen Vento,2003.0,50000,160818.0,Diesel,Individual,Manual,First Owner
+Hyundai Verna,2007.0,61076,133103.0,Petrol,individual,MANUAL,Second Owner
+Volkswagen Polo,2020.0,766373,18876.0,Diesel,Trustmark Dealer,manual,First Owner
+Tata Tiago,2014.0,160616,60312.0,Petrol,individual,manual,Fourth & Above Owner
+Hyundai Verna,2018.0,451505,37112.0,Petrol,Dealer,manual,First Owner
+Volkswagen Ameo,2012.0,160374,91542.0,Petrol,Dealer,Manual,Second Owner
+Mahindra Thar,2015.0,375934,47530.0,petrol,Dealer,Manual,First Owner
+Chevrolet Spark,2019.0,416599,5383.0,Diesel,individual,Manual,First Owner
+Maruti Baleno,2015.0,213683,77652.0,Petrol,Dealer,MANUAL,First Owner
+Tata Harrier,2017.0,361684,37471.0,Petrol,Individual,Manual,First Owner
+BMW X1,2010.0,452484,97257.0,Petrol,Individual,Manual,Second Owner
+Ford Endeavour,2006.0,56017,144760.0,petrol,Individual,Manual,Second Owner
+Ford Figo,2004.0,53005,153725.0,Petrol,Dealer,Manual,Second Owner
+Mahindra Bolero,2019.0,474635,39645.0,Diesel,Dealer,Manual,Third Owner
+Chevrolet Spark,2019.0,404744,34467.0,LPG,trustmark dealer,AUTOMATIC,First Owner
+Ford EcoSport,2016.0,354483,46913.0,Petrol,individual,Manual,First Owner
+Maruti Ertiga,2018.0,342018,6554.0,CNG,Dealer,Manual,First Owner
+Toyota Innova,2012.0,266358,89227.0,Petrol,Dealer,Manual,First Owner
+Volkswagen Ameo,2020.0,765930,24234.0,Diesel, Trustmark Dealer ,Automatic,First Owner
+Toyota Fortuner,2019.0,786274,30583.0,Diesel,Dealer,Manual,First Owner
+Ford EcoSport,2007.0,80933,113812.0,Petrol,individual,MANUAL,First Owner
+Maruti Wagon R,2003.0,50000,153177.0,PETROL,individual,manual,Second Owner
+Ford Figo,2010.0,148792,103373.0,Diesel,TRUSTMARK DEALER,manual,First Owner
+Ford EcoSport,2014.0,253399,57973.0,Diesel,Dealer,Manual,Second Owner
+Mahindra Scorpio,2013.0,296139,67191.0,Petrol,Individual,Manual,First Owner
+Ford Endeavour,2007.0,87221,131016.0,Petrol,dealer,manual,First Owner
+Tata Harrier,2008.0,97366,, Diesel ,individual,MANUAL,First Owner
+Honda WR-V,2014.0,315752,64192.0,Petrol,Individual,Manual,First Owner
+Tata Altroz,2012.0,169453,78674.0,PETROL,Individual,Manual,First Owner
+Tata Harrier,2010.0,136255,92227.0,Diesel,Trustmark Dealer,Manual,First Owner
+Mahindra Thar,2020.0,714841,13068.0,DIESEL,individual,Manual,Third Owner
+Maruti Swift,2004.0,50000,,Diesel,Individual, Manual ,First Owner
+Mahindra Scorpio,2004.0,51464,128393.0,DIESEL,dealer,Manual,First Owner
+Tata Harrier,2014.0,217444,69625.0,Diesel,Dealer,Manual,Second Owner
+Maruti Baleno,2012.0,126267,108215.0,Petrol,Dealer,Manual,Second Owner
+Hyundai Santro,2018.0,477885,37103.0,petrol,INDIVIDUAL,Manual,First Owner
+Skoda Superb,2017.0,574811,48528.0,petrol,trustmark dealer,manual,First Owner
+Hyundai i20,2016.0,270932,73419.0,Petrol,Dealer,Manual,Third Owner
+Tata Tiago,2011.0,147680,88474.0,cng,individual,Manual,First Owner
+Audi A4,2014.0,1388836,61374.0,petrol,individual,Automatic,First Owner
+BMW 3 Series,2017.0,2100112,43020.0,Diesel,Dealer,Automatic,First Owner
+Toyota Fortuner,2007.0,134832,130938.0,DIESEL,dealer,Manual,Second Owner
+Ford Endeavour,2011.0,181240,114679.0, Petrol ,Dealer,Manual,First Owner
+Maruti Baleno,2020.0,545626,28682.0,Diesel,Individual,Manual,Second Owner
+Hyundai Santro,2015.0,282217,73714.0,Diesel,Individual,Manual,First Owner
+Renault Duster,2006.0,50000,132028.0,,Dealer,MANUAL,First Owner
+Hyundai i10,2003.0,50000,173429.0,Petrol,Dealer,Manual,First Owner
+Volkswagen Polo,2009.0,107203,111213.0,PETROL,DEALER,Manual,Second Owner
+Mahindra Bolero,2008.0,121875,119508.0,diesel,Dealer,Manual,First Owner
+Chevrolet Cruze,2008.0,62481,118440.0,Petrol,Individual,MANUAL,First Owner
+Hyundai Verna,2014.0,226185,75229.0,Diesel,INDIVIDUAL,Manual,Second Owner
+Hyundai Verna,2015.0,332528,80077.0,diesel,Trustmark Dealer,Automatic,First Owner
+Toyota Etios,2003.0,56575,169118.0,Petrol,Individual,Manual,First Owner
+Honda City,2004.0,56978,144741.0,Diesel,Individual,Manual,First Owner
+Hyundai Santro,2012.0,167869,87193.0,Petrol,Individual,Manual,First Owner
+Volkswagen Vento,2020.0,651991,32472.0,,Individual,Manual,First Owner
+Hyundai Creta,2018.0,511697,20244.0,Petrol,individual,automatic,First Owner
+Maruti Wagon R,2020.0,490182,21440.0,Petrol,,Manual,First Owner
+Toyota Glanza,2004.0,70310,166846.0,CNG,Dealer,Manual,Second Owner
+Hyundai Creta,2012.0,181802,89440.0,Petrol,Individual, Manual ,First Owner
+Renault Duster,2006.0,50000,136694.0, Diesel ,Individual,Manual,First Owner
+Hyundai i10,2003.0,50000,164645.0,Petrol,Individual,Manual,Second Owner
+Mahindra XUV500,2007.0,100731,137521.0,Diesel,dealer,Manual,First Owner
+Maruti Alto,2006.0,60087,132744.0,Petrol,Dealer,automatic,First Owner
+Hyundai Verna,2009.0,104637,102988.0,Petrol,Individual,Manual,First Owner
+Hyundai Venue,2006.0,74966,148144.0,diesel,Individual,Automatic,Second Owner
+Hyundai Verna,2003.0,50000,151067.0,DIESEL,individual,Manual,First Owner
+Mahindra XUV500,2012.0,224588,86392.0,Petrol,Individual,Manual,Second Owner
+Mahindra Bolero,2019.0,644026,54583.0,Petrol,individual,Manual,Second Owner
+Maruti Alto,2013.0,160931,83987.0,Petrol,INDIVIDUAL,manual,First Owner
+Skoda Octavia,2011.0,195638,99972.0,DIESEL,Individual, Manual ,First Owner
+Mercedes-Benz E-Class,2019.0,3307576,52207.0,Petrol,INDIVIDUAL,Automatic,First Owner
+Maruti Ertiga,2014.0,204299,65159.0,Diesel,Individual,Manual,First Owner
+Maruti Alto,2006.0,50000,143871.0,petrol,Individual,Manual,Third Owner
+Chevrolet Spark,2013.0,114693,71690.0,petrol,Individual,Manual,Fourth & Above Owner
+Maruti Ertiga,2020.0,390266,14671.0,LPG,Dealer,manual,First Owner
+Volkswagen Ameo,2009.0,85802,135485.0,Petrol,DEALER,manual,Second Owner
+Honda Jazz,2011.0,184320,99513.0,PETROL,dealer,Manual,First Owner
+Ford Endeavour,2020.0,778332,,diesel, Dealer ,Manual,First Owner
+Honda Amaze,2011.0,190326,110066.0,PETROL,individual,Automatic,First Owner
+Renault Triber,2018.0,369526,48459.0,diesel,DEALER,AUTOMATIC,First Owner
+Ford EcoSport,2018.0,547605,48643.0,Petrol,Dealer,Manual,First Owner
+Maruti Swift,2019.0,431966,27861.0,Petrol,Individual,manual,First Owner
+Volkswagen Polo,2018.0,483312,23996.0,PETROL, Dealer ,Manual,First Owner
+Honda WR-V,2019.0,557667,23605.0,Petrol,Individual,automatic,Third Owner
+Tata Tiago,2011.0,150028,97960.0,Petrol,Individual, Manual ,First Owner
+BMW 3 Series,2003.0,194032,126483.0,Petrol,Dealer,Manual,First Owner
+Skoda Rapid,2014.0,302682,68166.0,Petrol,DEALER,manual,First Owner
+Honda Jazz,2007.0,92436,137207.0,Petrol,Individual,Manual,First Owner
+Hyundai Santro,2012.0,202790,85704.0,Diesel,Individual, Manual ,Second Owner
+Maruti Dzire,2010.0,104250,94869.0,,Dealer,MANUAL,First Owner
+Skoda Superb,2004.0,61690,147018.0,Petrol,Dealer,Manual,Second Owner
+Chevrolet Spark,2009.0,83578,96551.0,Petrol,Individual,Automatic,First Owner
+Skoda Octavia,2011.0,245262,93639.0,Diesel,Dealer,Automatic,First Owner
+Toyota Fortuner,2015.0,469036,75189.0, Petrol ,dealer,Manual,First Owner
+Maruti Ertiga,2014.0,261257,65183.0,Diesel,individual,Automatic,First Owner
+BMW 5 Series,2018.0,2482363,60641.0,,Individual,Automatic,First Owner
+Toyota Fortuner,2006.0,120936,,CNG,dealer,Automatic,First Owner
+Mahindra Thar,2007.0,111098,111836.0,Diesel,,manual,First Owner
+Hyundai i10,2013.0,196093,86430.0,Diesel,Dealer,Manual,Second Owner
+Mahindra Bolero,2016.0,414356,61802.0,PETROL,Individual,Manual,First Owner
+Ford Figo,2003.0,52962,162029.0,petrol,Individual,Automatic,First Owner
+Skoda Superb,2016.0,457081,72587.0,Diesel,Individual,Manual,First Owner
+Ford Figo,2006.0,82686,142801.0, Diesel ,dealer,manual,First Owner
+Maruti Baleno,2015.0,167062,52322.0,lpg,Individual,Manual,Second Owner
+Ford Endeavour,2004.0,50000,129667.0,Petrol,Individual,Manual,Fourth & Above Owner
+Tata Harrier,2019.0,526577,12193.0,Petrol,DEALER,MANUAL,First Owner
+Audi Q3,2011.0,657020,,Petrol,Individual,manual,Second Owner
+Tata Harrier,2009.0,80592,107797.0,Diesel,individual,Manual,Fourth & Above Owner
+Maruti Alto,2016.0,249684,65278.0,Petrol,Dealer,Manual,Second Owner
+Toyota Etios,2007.0,112031,128360.0,Petrol,Dealer,Manual,First Owner
+Ford Endeavour,2018.0,467750,67765.0,Petrol,Dealer,MANUAL,First Owner
+Toyota Innova,2020.0,899416,46685.0, Petrol ,dealer,MANUAL,First Owner
+Honda Amaze,2003.0,52904,167486.0,Diesel, Individual ,Manual,First Owner
+Hyundai Santro,2009.0,102632,110789.0,PETROL,Individual,Manual,First Owner
+Toyota Innova,2010.0,219118,113983.0,Diesel,Individual, Manual ,First Owner
+Maruti Baleno,2019.0,378564,54017.0,Diesel,Trustmark Dealer,Manual,First Owner
+Honda City,2003.0,50000,164276.0,Diesel,Individual,MANUAL,First Owner
+Maruti Alto,2014.0,148322,65796.0,Petrol,DEALER,Manual,Second Owner
+Tata Harrier,2017.0,423688,49223.0,Petrol,Individual,manual,First Owner
+Ford EcoSport,2019.0,607729,28850.0,petrol,Dealer, Automatic ,Second Owner
+Hyundai Santro,2019.0,544691,32085.0,Petrol,Individual, Manual ,First Owner
+Maruti Swift,2009.0,84104,108493.0,petrol,Individual,Manual,First Owner
+Ford Endeavour,2010.0,157916,105195.0,CNG,DEALER,Automatic,Second Owner
+Maruti Alto,2019.0,271165,54093.0,Petrol,Individual,Manual,Fourth & Above Owner
+Ford EcoSport,2012.0,210050,60423.0,petrol,Individual,Manual,First Owner
+Renault Duster,2004.0,50000,146674.0,CNG,individual,Manual,First Owner
+Maruti Baleno,,220532,61268.0,Diesel,Dealer,Manual,First Owner
+Maruti Ertiga,2006.0,50000,137437.0,Petrol,Individual,manual,First Owner
+Toyota Innova,2004.0,98581,,Diesel,Individual,Automatic,First Owner
+Mahindra XUV500,2005.0,86504,135843.0,Diesel, Individual ,Manual,First Owner
+Maruti Ertiga,2014.0,186953,65207.0,diesel,Individual,Manual,First Owner
+Renault Kwid,2005.0,50000,152364.0,Diesel,DEALER,Manual,First Owner
+Hyundai i20,2005.0,60525,129143.0,Petrol,individual,Manual,First Owner
+Mahindra Scorpio,2016.0,384179,48289.0,Petrol,individual,Manual,First Owner
+Honda Amaze,2016.0,370010,60653.0,PETROL,Individual,Manual,First Owner
+Maruti Wagon R,2007.0,53210,127697.0,Petrol,,Manual,Second Owner
+Toyota Fortuner,2007.0,132187,121758.0,Diesel,Individual,Manual,First Owner
+Ford Endeavour,2018.0,391553,35986.0, Petrol ,Individual,Manual,First Owner
+Hyundai Creta,2014.0,256698,82862.0,Diesel,Trustmark Dealer,Manual,First Owner
+Tata Tiago,2010.0,122496,102983.0,Diesel,Individual,Manual,First Owner
+Hyundai i20,2005.0,63939,148332.0,PETROL,Individual,Automatic,First Owner
+Toyota Etios,2015.0,400482,,PETROL,Individual, Manual ,Third Owner
+Skoda Superb,2003.0,55908,161141.0,diesel,Individual,automatic,Second Owner
+Honda Jazz,2008.0,93992,112325.0, Petrol ,individual,manual,First Owner
+Toyota Etios,2017.0,613353,52426.0,Petrol,trustmark dealer,Manual,First Owner
+Volkswagen Polo,2007.0,78514,102476.0,Petrol,Individual,Manual,First Owner
+Maruti Baleno,2011.0,133780,96411.0,Diesel,Dealer,Manual,First Owner
+Maruti Wagon R,2004.0,50000,154087.0,Diesel, Dealer ,Manual,First Owner
+Hyundai Creta,2019.0,443497,42883.0,LPG,Dealer,Manual,Second Owner
+Hyundai Santro,2004.0,56471,146462.0,Petrol,Trustmark Dealer,Automatic,Second Owner
+Maruti Swift,2019.0,458790,20287.0,Diesel, Dealer ,Manual,First Owner
+Honda Jazz,2003.0,54516,152925.0,Diesel,Individual, Automatic ,Second Owner
+Ford Endeavour,2010.0,129354,94898.0,Petrol,individual,Manual,Second Owner
+Mahindra Bolero,2012.0,186077,63145.0,Diesel,Individual,Automatic,Fourth & Above Owner
+Hyundai i20,2008.0,88796,117155.0,Petrol,Dealer,Manual,First Owner
+Volkswagen Ameo,2007.0,80923,132399.0,Petrol,Trustmark Dealer,Manual,First Owner
+Mercedes-Benz C-Class,2017.0,1788472,50261.0,Petrol,Dealer,Manual,Second Owner
+Maruti Wagon R,2010.0,105174,92710.0, Petrol ,Individual,Manual,First Owner
+Skoda Rapid,2007.0,115646,140863.0,DIESEL,Individual,Manual,First Owner
+Maruti Ertiga,2003.0,50000,149418.0,Petrol, Individual ,Manual,First Owner
+Renault Kwid,2007.0,53630,121872.0,Petrol,Individual,Manual,Second Owner
+Toyota Etios,2004.0,80500,137330.0,Petrol,dealer,Manual,First Owner
+Renault Kwid,2010.0,83296,104327.0,LPG,INDIVIDUAL,Manual,First Owner
+Honda Jazz,2016.0,398320,53003.0,Diesel,Individual,Manual,First Owner
+Tata Nexon,2015.0,190607,73083.0,Petrol,Individual,Manual,Third Owner
+Skoda Rapid,2010.0,175901,105390.0,CNG,Individual,Manual,Second Owner
+Ford Endeavour,2015.0,316794,73055.0, Petrol ,Dealer,Manual,First Owner
+Honda WR-V,2007.0,101333,125899.0,Petrol,Individual,Automatic,Second Owner
+Honda WR-V,2020.0,518161,5285.0,Petrol,Individual,Manual,Fourth & Above Owner
+Hyundai Venue,2006.0,73441,153006.0,Diesel,Individual,Manual,First Owner
+Toyota Etios,2012.0,283594,82587.0, Petrol ,Individual,manual,First Owner
+Tata Altroz,2007.0,67318,131851.0,,DEALER,Manual,First Owner
+Toyota Innova,2014.0,336075,85899.0,PETROL,individual,Manual,Second Owner
+Mahindra Bolero,2013.0,248489,70134.0,Petrol,Trustmark Dealer,manual,Second Owner
+Hyundai Creta,2012.0,156970,78107.0,cng,Trustmark Dealer,Manual,First Owner
+Ford Figo,2006.0,55025,137164.0,CNG,Individual,MANUAL,Second Owner
+Tata Tiago,,70245,145797.0,diesel,Dealer,Manual,First Owner
+Renault Kwid,2018.0,432346,48944.0,petrol,Individual,Automatic,First Owner
+Maruti Alto,2006.0,50000,153944.0,CNG,Individual,manual,Second Owner
+Hyundai Creta,2018.0,386123,34192.0,Diesel,Individual,Manual,Third Owner
+BMW 3 Series,2020.0,3409661,21980.0,Petrol,INDIVIDUAL,Automatic,First Owner
+Renault Triber,2015.0,239183,63732.0,Diesel, Individual ,Manual,First Owner
+Hyundai Verna,2006.0,65650,133405.0,DIESEL,Trustmark Dealer,MANUAL,Third Owner
+Tata Harrier,2019.0,508809,22869.0,DIESEL,Dealer,Manual,First Owner
+Hyundai i20,2015.0,282567,57690.0,Petrol,Individual,Manual,First Owner
+Skoda Superb,2016.0,500059,,diesel,Dealer,MANUAL,First Owner
+Mahindra Scorpio,2020.0,842509,37825.0,Diesel,individual,Manual,First Owner
+Tata Nexon,2020.0,616070,24087.0,Petrol,Individual,Manual,First Owner
+Maruti Wagon R,2012.0,186901,86276.0,Diesel,Dealer, Manual ,First Owner
+Maruti Baleno,2010.0,82181,101378.0,cng,Individual,Manual,Third Owner
+Honda Amaze,2006.0,73655,142792.0,diesel,Individual,Manual,First Owner
+Toyota Glanza,2007.0,118309,133762.0,Petrol,Trustmark Dealer,manual,Second Owner
+Renault Duster,2013.0,159981,80230.0,Diesel,Individual,Manual,First Owner
+Maruti Swift,2017.0,260442,63864.0,PETROL,Individual,MANUAL,Second Owner
+Toyota Fortuner,2017.0,655813,20179.0, Diesel ,dealer,Manual,Second Owner
+Volkswagen Ameo,2016.0,299121,54810.0,Petrol,Individual,Manual,First Owner
+Maruti Swift,2015.0,201679,,Petrol,DEALER,Manual,First Owner
+Hyundai Verna,2018.0,439287,,PETROL,Individual,Manual,First Owner
+Ford EcoSport,2019.0,695766,1872.0, Diesel ,Dealer,Automatic,Second Owner
+Hyundai i20,2007.0,87929,137210.0,Diesel,Individual,MANUAL,First Owner
+Renault Duster,2014.0,162652,67408.0,Petrol,Dealer,Manual,First Owner
+Honda WR-V,2019.0,688518,41571.0,Petrol,Individual,automatic,First Owner
+Toyota Innova,2007.0,119329,108051.0,petrol,individual,MANUAL,First Owner
+Skoda Rapid,2008.0,124309,118955.0,Petrol,Individual,manual,First Owner
+Mahindra Scorpio,2016.0,381787,57433.0,,Dealer,Manual,First Owner
+Tata Harrier,2009.0,84102,104456.0,Petrol,individual,Manual,Second Owner
+Skoda Rapid,2007.0,115340,136409.0,CNG, Trustmark Dealer ,Manual,First Owner
+Honda Amaze,2013.0,220012,67416.0,Petrol,Individual,Manual,First Owner
+Ford Endeavour,2011.0,153857,90626.0,Petrol,,Manual,First Owner
+Toyota Etios,2009.0,164672,102718.0,Petrol, Individual ,Manual,Third Owner
+Toyota Etios,2012.0,287141,92771.0,Petrol,Individual,Manual,First Owner
+Hyundai Santro,2013.0,194253,79607.0,,Dealer,Manual,Second Owner
+Maruti Swift,2007.0,65885,130619.0,Diesel,Dealer,Manual,First Owner
+Honda Jazz,2015.0,383689,54756.0, Petrol ,Individual,Automatic,First Owner
+Hyundai Verna,2014.0,274352,76804.0,Petrol,Individual,Automatic,First Owner
+Maruti Baleno,2006.0,50000,149536.0,DIESEL,Individual,MANUAL,Second Owner
+Maruti Dzire,2006.0,57356,124469.0,PETROL,dealer,manual,First Owner
+Maruti Ertiga,2007.0,58112,133039.0,petrol,Individual,Manual,Second Owner
+Hyundai Creta,2012.0,172935,99821.0, Petrol ,Individual,Manual,First Owner
+Hyundai i20,2007.0,95169,125006.0,Petrol,Trustmark Dealer,AUTOMATIC,Second Owner
+Renault Kwid,2011.0,108673,,petrol,individual,Manual,First Owner
+Honda City,2011.0,163662,83444.0,Petrol,Dealer,Manual,Second Owner
+Toyota Innova,2014.0,304158,45907.0,Petrol,Individual,Manual,Third Owner
+Honda Amaze,2010.0,153599,100543.0,Petrol,Dealer,Manual,First Owner
+Tata Nexon,2020.0,601731,23817.0,Diesel,Dealer,Manual,Third Owner
+Hyundai Verna,2003.0,50000,,Petrol,individual,Manual,First Owner
+Toyota Innova,2011.0,191582,86902.0,LPG,individual,manual,Third Owner
+Mahindra Bolero,2018.0,555000,48936.0,PETROL,individual,manual,Third Owner
+Renault Triber,2003.0,50000,157794.0,Petrol,individual,AUTOMATIC,First Owner
+Honda Amaze,2003.0,57558,168890.0,diesel,Individual,Automatic,First Owner
+Ford EcoSport,2014.0,288518,43190.0,Petrol, Individual ,Manual,First Owner
+Hyundai Santro,2014.0,300388,57358.0,Diesel,Dealer,Automatic,First Owner
+Hyundai Santro,2017.0,393776,52743.0,Petrol,DEALER,manual,First Owner
+Hyundai Venue,2018.0,376134,60270.0,Petrol,INDIVIDUAL,Manual,Second Owner
+Maruti Ertiga,2003.0,50000,146385.0,petrol,Individual,MANUAL,Second Owner
+Maruti Dzire,2014.0,192525,61588.0,Petrol,Trustmark Dealer,Manual,First Owner
+Renault Triber,2004.0,50000,129023.0,Petrol,Individual,Manual,First Owner
+Skoda Rapid,2018.0,592355,57238.0,Petrol,TRUSTMARK DEALER,Manual,Second Owner
+Hyundai i10,2016.0,339151,62213.0,DIESEL,Dealer,manual,First Owner
+Mahindra Thar,2007.0,105678,142093.0,Petrol,Individual,Manual,First Owner
+Maruti Baleno,2014.0,197041,55746.0,Petrol,Dealer, Manual ,Second Owner
+Maruti Swift,2020.0,548548,21628.0,Diesel,DEALER,manual,First Owner
+Hyundai Santro,2015.0,287910,67078.0,Petrol,Individual,Manual,First Owner
+BMW X1,2007.0,395368,143587.0,DIESEL,Individual,Automatic,Second Owner
+Chevrolet Spark,2016.0,240788,58940.0,diesel,Individual,manual,First Owner
+Maruti Alto,2005.0,50000,149457.0,CNG,INDIVIDUAL,Manual,First Owner
+Mahindra Bolero,2018.0,555000,48936.0,PETROL,individual,manual,Third Owner
+BMW 5 Series,2020.0,3142990,16838.0,Diesel,Individual,Automatic,First Owner
+Honda Amaze,2006.0,71408,147648.0,petrol,Dealer,Manual,First Owner
+Maruti Dzire,2007.0,65338,127923.0,Petrol,Individual,MANUAL,First Owner
+Volkswagen Vento,2006.0,50000,126135.0,Petrol,dealer,Manual,Third Owner
+Hyundai i10,2014.0,302456,61707.0,petrol,Individual,Automatic,First Owner
+Maruti Swift,2010.0,86258,101843.0,diesel, Individual ,manual,Fourth & Above Owner
+Hyundai Creta,2010.0,117149,104959.0,CNG,Dealer,Manual,First Owner
+Maruti Ertiga,2016.0,250766,48227.0,cng,Trustmark Dealer,Automatic,Second Owner
+Renault Duster,2019.0,339686,21345.0,petrol,Dealer,Manual,First Owner
+Toyota Innova,2017.0,553401,57160.0,Petrol,Individual,MANUAL,Third Owner
+Tata Altroz,2016.0,314637,40757.0,Petrol,Individual,Manual,First Owner
+Maruti Dzire,2016.0,233732,40331.0,Petrol,Individual,Manual,Third Owner
+Maruti Baleno,2011.0,119419,95801.0,Petrol,Individual,Manual,First Owner
+Hyundai Creta,2015.0,297174,55755.0,Petrol,,Automatic,First Owner
+Renault Triber,2005.0,50000,150287.0,,Trustmark Dealer,Manual,First Owner
+Honda WR-V,2003.0,50000,154408.0,Petrol,Dealer,manual,First Owner
+Audi A6,2007.0,329604,127540.0,PETROL,individual,Manual,Second Owner
+Honda Jazz,2015.0,300360,33630.0, Diesel ,Individual,Manual,Second Owner
+Tata Harrier,2017.0,320728,64092.0,CNG,Individual,Manual,Second Owner
+Maruti Wagon R,2009.0,87085,107861.0,Diesel,Individual,MANUAL,Second Owner
+Volkswagen Ameo,2015.0,304188,70220.0,Petrol,DEALER, Manual ,First Owner
+BMW X1,2003.0,159252,152327.0,Petrol,individual,MANUAL,Second Owner
+Tata Harrier,2005.0,50000,146976.0,CNG,Dealer,Manual,First Owner
+Tata Harrier,2014.0,253137,97751.0,diesel,Trustmark Dealer, Manual ,First Owner
+Honda City,2016.0,360287,35713.0,Petrol,individual,Automatic,Second Owner
+Maruti Alto,2007.0,60902,133868.0,Petrol,Dealer,Manual,Second Owner
+Toyota Innova,2009.0,185514,117992.0,Diesel,Individual,Manual,First Owner
+Honda City,2013.0,216931,63770.0,Petrol,Individual,MANUAL,Second Owner
+Toyota Etios,2005.0,105764,139990.0,diesel,Dealer,MANUAL,First Owner
+Tata Nexon,2014.0,203323,56306.0,petrol,Individual,Manual,First Owner
+Maruti Swift,2014.0,164980,66551.0,Petrol,Individual,manual,Second Owner
+Hyundai Santro,2018.0,440088,43240.0,PETROL,Individual,Automatic,Second Owner
+Skoda Octavia,2008.0,106608,120210.0,Petrol,Individual,Manual,Second Owner
+Skoda Rapid,2010.0,165727,61664.0, CNG ,Individual,Manual,Second Owner
+Ford Figo,2012.0,195260,97295.0,Diesel,Individual,Manual,First Owner
+Maruti Swift,2004.0,50000,147091.0,Petrol,Individual,Manual,Second Owner
+Hyundai Creta,2009.0,108343,118093.0,Diesel,individual,manual,First Owner
+Hyundai i20,2016.0,269239,51632.0,Petrol,,Manual,Second Owner
+Toyota Glanza,2017.0,505357,23248.0,Diesel,Dealer,Manual,Second Owner
+Maruti Alto,2006.0,50000,112165.0,Petrol,individual,Manual,Second Owner
+Mahindra Scorpio,2009.0,154963,106980.0,PETROL,Individual,Automatic,Second Owner
+Hyundai i10,2014.0,221191,94824.0,Petrol,Individual,Manual,First Owner
+Ford EcoSport,2014.0,260516,81021.0,petrol,Individual,MANUAL,First Owner
+Toyota Innova,2014.0,373082,67649.0,Petrol, Individual , Manual ,First Owner
+Ford EcoSport,2005.0,70001,109555.0,Diesel,Individual,Manual,Third Owner
+Ford Figo,2004.0,51186,135977.0,PETROL,Individual,manual,First Owner
+Tata Harrier,2010.0,126914,90899.0,Petrol,Individual,MANUAL,First Owner
+Volkswagen Polo,2013.0,182330,79114.0,Diesel,Individual,manual,Second Owner
+Maruti Alto,2007.0,58020,145158.0,Petrol,Dealer,manual,First Owner
+Mahindra XUV500,2009.0,129635,107862.0,Petrol,individual,Manual,First Owner
+Maruti Wagon R,2016.0,282426,58014.0,Petrol,Dealer,manual,First Owner
+Toyota Fortuner,2014.0,383202,59283.0,Petrol,INDIVIDUAL,Manual,First Owner
+Hyundai Verna,2004.0,58465,145606.0,Diesel,Individual,Manual,First Owner
+Tata Nexon,2004.0,52504,133357.0,Diesel,Individual,Manual,First Owner
+Renault Kwid,2007.0,56977,128751.0,Petrol,DEALER,Manual,First Owner
+Hyundai Venue,2016.0,368817,44803.0,Diesel,dealer,Manual,Second Owner
+Hyundai Venue,2005.0,54142,147677.0,Diesel,Individual,manual,Second Owner
+Honda Jazz,2017.0,490079,58192.0,Petrol,INDIVIDUAL,MANUAL,First Owner
+Tata Tiago,2013.0,225895,65416.0,Diesel, Individual ,Manual,First Owner
+Honda WR-V,2015.0,314723,64168.0,Diesel,Dealer,Manual,First Owner
+Mercedes-Benz E-Class,2013.0,922750,72959.0,,Trustmark Dealer,Manual,Second Owner
+Hyundai i20,2005.0,63758,131499.0,Diesel,Trustmark Dealer,Manual,First Owner
+Renault Triber,2004.0,50000,148741.0, CNG ,Individual,Manual,Second Owner
+Volkswagen Vento,2014.0,217402,81672.0,Petrol,Dealer,Manual,Third Owner
+Maruti Alto,2016.0,218934,80596.0,CNG,DEALER,Automatic,Second Owner
+Volkswagen Ameo,2014.0,247902,57470.0,Petrol,Trustmark Dealer,Manual,First Owner
+Renault Kwid,2003.0,50000,154362.0,Diesel,Trustmark Dealer,Manual,Second Owner
+Hyundai Verna,2015.0,281846,70770.0,diesel,TRUSTMARK DEALER,manual,First Owner
+Toyota Innova,2013.0,284991,59281.0,diesel,Individual,manual,Fourth & Above Owner
+Volkswagen Ameo,2008.0,89466,119471.0,petrol,individual,Manual,Second Owner
+Mahindra Thar,2005.0,77572,160171.0,Petrol,Dealer,Manual,First Owner
+Maruti Baleno,2012.0,122199,97990.0,Diesel,Individual,Manual,Second Owner
+Mahindra XUV500,2008.0,126053,150332.0,Petrol,individual,Manual,First Owner
+Renault Duster,2017.0,276743,55320.0,Petrol,INDIVIDUAL,Manual,First Owner
+Maruti Wagon R,2004.0,50000,144489.0,diesel,Individual,Automatic,First Owner
+Hyundai Santro,2004.0,51619,156694.0,Petrol,trustmark dealer,MANUAL,First Owner
+Hyundai Creta,2020.0,580149,52163.0,DIESEL,individual,MANUAL,Second Owner
+Honda Jazz,2014.0,276089,59271.0,Petrol, Dealer ,Manual,Second Owner
+Tata Nexon,2009.0,104002,128268.0,Petrol,dealer,Manual,First Owner
+Renault Kwid,2009.0,74689,101793.0,Petrol,Individual,Manual,First Owner
+Skoda Octavia,2007.0,105414,,Petrol, Individual ,MANUAL,First Owner
+Toyota Glanza,2018.0,617761,26094.0,LPG,Individual,manual,First Owner
+Renault Duster,2020.0,438928,24067.0,Diesel,Dealer,Manual,First Owner
+Hyundai Verna,2016.0,229900,39783.0, CNG ,Individual,Manual,Second Owner
+Renault Kwid,2011.0,97605,88955.0,petrol,Individual,manual,Second Owner
+Toyota Etios,2007.0,106393,108550.0,Petrol,Individual,Manual,Second Owner
+Skoda Superb,2020.0,774356,16885.0, Petrol ,Individual,Manual,First Owner
+Tata Altroz,2010.0,122451,122777.0,Diesel,dealer,Manual,First Owner
+Maruti Alto,2015.0,163187,62901.0,petrol,Individual,Manual,Fourth & Above Owner
+Ford Endeavour,2013.0,212165,97950.0,DIESEL,Individual,Manual,Third Owner
+Mahindra Bolero,2003.0,50000,151048.0,Diesel, Individual , Manual ,First Owner
+Skoda Superb,2006.0,85309,132467.0,Petrol,Individual,Automatic,First Owner
+BMW 5 Series,2013.0,967594,58550.0,PETROL,individual,Manual,Second Owner
+Honda Amaze,2005.0,77263,141547.0,DIESEL,Dealer,Manual,First Owner
+BMW 3 Series,2007.0,400044,134479.0,Diesel,Dealer,manual,First Owner
+Hyundai Venue,2016.0,362157,68810.0,Diesel,Dealer,Manual,First Owner
+Skoda Octavia,2014.0,315845,80438.0,Petrol,Individual,MANUAL,First Owner
+Maruti Swift,2007.0,65633,132584.0,PETROL,Individual,Manual,First Owner
+Skoda Rapid,2007.0,97454,138386.0,Petrol,individual,Manual,First Owner
+Hyundai Verna,2014.0,241361,73707.0,Petrol,Trustmark Dealer,Manual,First Owner
+Maruti Baleno,2006.0,54217,129538.0,Petrol,Individual,Manual,Second Owner
+Hyundai Santro,2008.0,99282,119494.0,Diesel,Individual,Manual,Second Owner
+Ford Endeavour,2008.0,94038,115341.0,Petrol,individual,Manual,First Owner
+Maruti Dzire,2019.0,465823,16445.0,Diesel,Individual,Manual,First Owner
+BMW 3 Series,2019.0,3062672,28516.0,,Individual,AUTOMATIC,First Owner
+Hyundai Venue,2011.0,162677,89771.0,Diesel,Dealer,Manual,First Owner
+Hyundai Verna,2008.0,82509,132988.0,Petrol,Dealer,Manual,First Owner
+Hyundai Santro,2011.0,176673,100758.0,DIESEL,Individual,Manual,First Owner
+Hyundai Verna,2007.0,64103,129356.0,Petrol,Dealer,Manual,First Owner
+BMW 3 Series,2003.0,179487,161063.0,Petrol,Dealer,Manual,First Owner
+Hyundai Santro,2012.0,186011,78027.0,petrol,Trustmark Dealer,MANUAL,First Owner
+Hyundai i20,2018.0,436765,51747.0,Petrol, Dealer ,Manual,First Owner
+Honda Amaze,2005.0,52613,159035.0,Diesel,Individual,Manual,Fourth & Above Owner
+Honda Amaze,2004.0,54011,150242.0,petrol,TRUSTMARK DEALER,manual,First Owner
+Honda Jazz,2018.0,400776,63717.0, Diesel ,Dealer,Manual,Fourth & Above Owner
+Toyota Innova,2004.0,78652,170330.0,Petrol,Trustmark Dealer,Manual,First Owner
+Hyundai i20,2010.0,128575,94090.0,Petrol,Individual,Manual,First Owner
+Mahindra XUV500,2004.0,50000,167221.0,Petrol,Individual,MANUAL,Third Owner
+Maruti Ertiga,2010.0,117205,89636.0,Petrol,Trustmark Dealer,Automatic,First Owner
+Tata Tiago,2018.0,469037,23647.0,DIESEL,Dealer,Manual,Second Owner
+Maruti Wagon R,2016.0,296663,84129.0,Petrol, Individual ,Automatic,First Owner
+Toyota Glanza,2016.0,480097,42879.0,petrol, Dealer ,Manual,Second Owner
+Ford Endeavour,2020.0,674338,28310.0,Petrol,Dealer,manual,Second Owner
+Maruti Wagon R,2005.0,50000,138426.0,Diesel, Individual ,Manual,First Owner
+Maruti Swift,2014.0,218706,61737.0,Petrol,Individual,Automatic,First Owner
+Maruti Ertiga,2003.0,50000,156568.0,Petrol,Individual,Manual,First Owner
+Maruti Wagon R,2017.0,312024,56539.0,petrol,Individual,Manual,First Owner
+Toyota Etios,2017.0,612232,34867.0,Petrol,Dealer,Manual,First Owner
+Hyundai Verna,2020.0,510534,33312.0,Petrol,Dealer,Manual,Second Owner
+Honda Jazz,2019.0,614767,35353.0,Diesel,Individual,manual,Second Owner
+Chevrolet Cruze,2004.0,50000,167586.0,Petrol,TRUSTMARK DEALER,manual,First Owner
+Honda WR-V,2007.0,77078,132091.0,lpg,Individual,Manual,First Owner
+Hyundai i10,2006.0,55417,137234.0,Petrol,Individual,Manual,First Owner
+Tata Tiago,2017.0,400988,40949.0,Diesel,Dealer,Manual,First Owner
+Toyota Fortuner,2018.0,854815,34846.0,petrol,Dealer, Automatic ,Second Owner
+Volkswagen Polo,2010.0,140225,103035.0,Diesel,Individual,Manual,First Owner
+Honda WR-V,2013.0,218602,85274.0,Diesel,Individual,Manual,Second Owner
+Mahindra Scorpio,2003.0,50000,159148.0,Diesel,Individual,Manual,Second Owner
+Mahindra Thar,2011.0,194633,84062.0,PETROL, Individual ,Manual,First Owner
+Maruti Alto,2016.0,290109,60943.0,DIESEL,Individual,Manual,First Owner
+Tata Harrier,2004.0,50000,157702.0,Diesel,Dealer,Manual,First Owner
+Maruti Ertiga,2009.0,77687,115644.0,Petrol,INDIVIDUAL,Manual,First Owner
+Ford Endeavour,2018.0,391553,35986.0, Petrol ,Individual,Manual,First Owner
+Toyota Innova,2019.0,860862,30450.0,diesel,dealer,MANUAL,Second Owner
+Skoda Superb,2006.0,101133,138275.0,Diesel,Dealer,Manual,First Owner
+Hyundai Venue,2003.0,50510,135272.0,Diesel, Individual ,Manual,First Owner
+Honda Amaze,2003.0,50000,145689.0,cng,Individual,Manual,First Owner
+Maruti Baleno,2014.0,236624,57780.0,PETROL,Individual,Automatic,First Owner
+Honda City,2020.0,784970,16442.0,Diesel,INDIVIDUAL,Manual,First Owner
+Ford EcoSport,2006.0,75008,144741.0,cng,trustmark dealer,Automatic,First Owner
+Hyundai Santro,2003.0,50000,169944.0,Diesel,Individual,Manual,First Owner
+Hyundai i10,2003.0,50000,158370.0,CNG,Individual, Manual ,Second Owner
+Honda WR-V,2017.0,362435,59622.0,CNG, Trustmark Dealer ,Manual,First Owner
+Ford EcoSport,2012.0,196348,87085.0,Diesel,Dealer,Manual,First Owner
+Tata Harrier,2003.0,50000,149198.0,PETROL,dealer,Manual,First Owner
+Maruti Baleno,2006.0,55536,128534.0,CNG,INDIVIDUAL,Manual,First Owner
+Hyundai i10,2012.0,187854,81218.0,DIESEL,Trustmark Dealer,Manual,Second Owner
+Maruti Wagon R,2019.0,452963,33603.0,Diesel,Individual,manual,First Owner
+Maruti Swift,2019.0,378838,24729.0,Diesel,Individual,manual,Third Owner
+Toyota Glanza,2014.0,406246,80737.0,Diesel,Dealer,Manual,First Owner
+Hyundai i10,2015.0,260445,78266.0,petrol,Individual, Manual ,First Owner
+Tata Nexon,2007.0,66898,,Diesel,Individual,Manual,Third Owner
+Mercedes-Benz E-Class,2003.0,266309,150598.0,Diesel,Individual,Automatic,First Owner
+Hyundai Creta,2005.0,53287,136426.0,CNG,Individual,Manual,First Owner
+Mahindra Thar,2006.0,78959,131259.0,cng,Dealer,Manual,Second Owner
+Maruti Baleno,2014.0,227292,63428.0,Diesel,dealer,Manual,First Owner
+Toyota Glanza,2006.0,105525,, Petrol ,dealer,Manual,First Owner
+Ford Figo,2003.0,50000,170139.0,Diesel,Individual,Automatic,Second Owner
+Maruti Alto,2016.0,267915,67840.0,petrol,individual,Manual,First Owner
+Honda WR-V,2020.0,632387,27423.0,Petrol,,Manual,Second Owner
+Maruti Alto,2005.0,50000,156587.0,Petrol,Individual,Manual,First Owner
+Skoda Octavia,2008.0,137509,130372.0,Diesel,DEALER,Manual,First Owner
+Volkswagen Vento,2020.0,651991,32472.0,PETROL,Individual,Manual,First Owner
+Volkswagen Vento,2012.0,166554,113166.0,Petrol,Individual,Manual,Second Owner
+Hyundai i20,2004.0,50000,156622.0,CNG,Individual,Manual,Fourth & Above Owner
+Renault Triber,2005.0,50000,138466.0,petrol,dealer,manual,First Owner
+Volkswagen Ameo,2008.0,86043,127579.0,Petrol,Dealer,manual,First Owner
+Skoda Octavia,2007.0,105361,105284.0,cng,Individual,manual,First Owner
+Mahindra Scorpio,2020.0,808635,39083.0,diesel,individual,MANUAL,Second Owner
+Hyundai Santro,2018.0,442093,52523.0,diesel,individual,Manual,Second Owner
+Hyundai Verna,2015.0,224339,64024.0,Diesel,Individual,Manual,Third Owner
+Honda WR-V,2013.0,259318,73798.0,CNG,Individual,Manual,First Owner
+Maruti Ertiga,2013.0,176850,67362.0,Diesel,individual,Manual,First Owner
+Maruti Dzire,2011.0,137670,103922.0,Diesel,Individual,Manual,First Owner
+Tata Harrier,2016.0,410199,73682.0,Diesel, Dealer ,AUTOMATIC,First Owner
+Hyundai i10,2012.0,157843,87077.0,Petrol,Individual,Manual,Third Owner
+Mahindra XUV500,2018.0,570050,37771.0,Petrol,Trustmark Dealer,Manual,First Owner
+Honda Jazz,2007.0,93831,108649.0,Petrol,Individual,manual,First Owner
+Toyota Glanza,2009.0,195524,109239.0,Diesel,dealer,Manual,First Owner
+Tata Altroz,2009.0,92313,115552.0,Petrol,individual,Manual,First Owner
+Maruti Alto,2004.0,50000,163508.0,Diesel,INDIVIDUAL,Manual,First Owner
+Mahindra Thar,2015.0,429652,72366.0,diesel,Individual,MANUAL,First Owner
+Maruti Dzire,2019.0,467959,31497.0,Diesel,DEALER,Manual,First Owner
+Hyundai Santro,2008.0,91233,109436.0,petrol,Individual,MANUAL,Second Owner
+Maruti Ertiga,2005.0,50000,136228.0,Diesel,,MANUAL,Second Owner
+Maruti Dzire,2013.0,141560,88032.0,Diesel,Dealer,Manual,Second Owner
+Maruti Alto,2017.0,327053,46388.0, Diesel ,Trustmark Dealer,Automatic,Third Owner
+Toyota Etios,2004.0,74519,175852.0,Petrol,Dealer,MANUAL,First Owner
+Chevrolet Beat,2006.0,50000,149454.0,petrol,Individual,MANUAL,First Owner
+Mahindra Bolero,2017.0,513887,42885.0, Petrol ,INDIVIDUAL,Manual,First Owner
+Mahindra Thar,2017.0,489407,55756.0,PETROL,Individual,Automatic,First Owner
+Ford Figo,2019.0,646173,33741.0,Diesel,Individual,Manual,First Owner
+Honda Amaze,2003.0,50000,157803.0, CNG ,Individual,Manual,Second Owner
+Toyota Glanza,2015.0,496001,54256.0,petrol,Trustmark Dealer,Manual,First Owner
+Honda Jazz,2013.0,239381,70188.0,Diesel,Dealer,Manual,Second Owner
+Maruti Alto,2012.0,150156,96846.0,Petrol,Dealer, Manual ,First Owner
+Toyota Fortuner,2017.0,538505,41079.0,Petrol,Individual,Manual,Third Owner
+Maruti Swift,2017.0,276943,, CNG ,Individual,Manual,Second Owner
+Volkswagen Polo,2011.0,129959,118525.0,Petrol,Trustmark Dealer,MANUAL,First Owner
+Honda Amaze,2019.0,667861,32918.0,PETROL,Trustmark Dealer,Manual,First Owner
+Volkswagen Polo,2017.0,396167,39685.0,Diesel,Individual,Manual,First Owner
+Ford Figo,2012.0,161229,97695.0,CNG,DEALER,Manual,Second Owner
+Toyota Glanza,2003.0,50000,171977.0,Petrol,INDIVIDUAL,Manual,Third Owner
+Hyundai Venue,2020.0,572122,20298.0,petrol,Individual,Manual,First Owner
+Toyota Fortuner,2011.0,225713,64562.0,cng,Individual,manual,Second Owner
+Mahindra Scorpio,2007.0,101753,133569.0,,Individual,manual,Second Owner
+Maruti Alto,2006.0,50000,128102.0,Diesel,DEALER,manual,Fourth & Above Owner
+Hyundai i10,2009.0,120443,95631.0,petrol,Individual,Manual,First Owner
+Toyota Fortuner,2010.0,156087,92407.0,diesel,Dealer,Manual,Fourth & Above Owner
+Maruti Alto,2013.0,176777,71067.0,Petrol, Dealer ,manual,First Owner
+Maruti Swift,2015.0,247653,57162.0,Diesel,Individual,manual,First Owner
+Mahindra XUV500,2013.0,257492,69601.0,diesel,dealer,Manual,First Owner
+Renault Kwid,2003.0,50000,148113.0,Petrol,Trustmark Dealer, Automatic ,Fourth & Above Owner
+Hyundai i20,2013.0,157187,99081.0,petrol,Trustmark Dealer,Manual,Second Owner
+Tata Nexon,2011.0,113525,94839.0,Petrol,Dealer,Manual,First Owner
+Tata Tiago,2006.0,60832,125380.0,diesel,Individual, Manual ,First Owner
+Mahindra Thar,2005.0,84553,148936.0,Diesel,Dealer,Manual,First Owner
+Hyundai i10,2016.0,315618,36829.0,Petrol,Individual,MANUAL,First Owner
+Tata Tiago,2019.0,549088,36079.0,diesel,Individual,Manual,First Owner
+Hyundai Venue,2020.0,644932,10588.0,Petrol,Dealer,Manual,First Owner
+Chevrolet Spark,2008.0,62046,118591.0,Petrol,Trustmark Dealer,Manual,Second Owner
+Tata Tiago,2017.0,316892,39630.0, Diesel ,Individual,Manual,Second Owner
+Maruti Swift,2018.0,357117,57993.0,Diesel,individual,Manual,First Owner
+Maruti Ertiga,2010.0,117205,89636.0,Petrol,Trustmark Dealer,Automatic,First Owner
+Tata Altroz,2008.0,98224,115953.0,Diesel,Dealer,Manual,First Owner
+Toyota Etios,2007.0,132819,122131.0,Petrol,dealer,Manual,Second Owner
+Renault Duster,2004.0,50000,144496.0,Petrol,Individual,Manual,First Owner
+Hyundai Verna,2015.0,258542,74451.0,petrol,Dealer,Manual,First Owner
+Skoda Rapid,2008.0,105822,121454.0,Petrol,Dealer,Manual,Second Owner
+Maruti Ertiga,2017.0,296100,48731.0,Petrol,INDIVIDUAL,manual,First Owner
+Tata Altroz,2005.0,50000,,PETROL, Individual ,Manual,Second Owner
+Toyota Etios,2003.0,68176,152926.0,Diesel,Trustmark Dealer, Manual ,First Owner
+Renault Triber,2011.0,103756,109766.0,Diesel,Individual,MANUAL,First Owner
+Honda WR-V,2005.0,72271,137191.0,CNG,Individual,Manual,First Owner
+Maruti Ertiga,2013.0,152961,62561.0,cng,Individual,Manual,Second Owner
+Maruti Ertiga,2015.0,234252,74610.0,Diesel,Dealer,Manual,First Owner
+Ford EcoSport,2020.0,717044,17789.0,Petrol,Dealer,Manual,First Owner
+Maruti Ertiga,2005.0,50000,144017.0,PETROL,INDIVIDUAL,Manual,Second Owner
+Chevrolet Beat,2010.0,62784,99494.0,Petrol,DEALER,Manual,Third Owner
+Renault Kwid,2008.0,66008,115434.0,Petrol,Individual,MANUAL,First Owner
+Tata Harrier,2007.0,68965,115122.0,Petrol,Individual,manual,Third Owner
+Honda Amaze,2005.0,62721,140164.0,Diesel,Dealer,Manual,Second Owner
+Maruti Dzire,2003.0,50000,141366.0,Petrol,Dealer,Manual,Second Owner
+Hyundai i10,2016.0,280543,63344.0,Petrol,Individual,Manual,First Owner
+Maruti Ertiga,2019.0,455400,51250.0,Petrol,Individual,manual,First Owner
+Honda WR-V,2020.0,775854,16880.0,Diesel,Trustmark Dealer,Manual,Second Owner
+Maruti Swift,2005.0,50000,130540.0,Petrol,Individual,Manual,First Owner
+Hyundai Santro,2020.0,709895,23380.0,Petrol,Individual,automatic,First Owner
+Mercedes-Benz E-Class,2005.0,310539,,Petrol,individual,Manual,Second Owner
+Honda Amaze,2014.0,292715,70909.0,PETROL,Individual,Manual,First Owner
+Chevrolet Spark,2005.0,50000,164427.0,Petrol,Dealer,Manual,Second Owner
+Hyundai Verna,2014.0,243108,89948.0,Petrol,Dealer,Manual,First Owner
+Hyundai Venue,2005.0,56032,114987.0,Diesel,Individual,Manual,Second Owner
+Renault Duster,2020.0,539856,29682.0,PETROL,Trustmark Dealer,Automatic,First Owner
+Hyundai Santro,2015.0,191068,77423.0,Petrol, Individual ,Manual,First Owner
+Hyundai i10,2003.0,50000,164463.0,Petrol,individual,Manual,First Owner
+Hyundai Creta,2003.0,50000,170940.0,Diesel,Individual,Manual,First Owner
+Toyota Fortuner,2016.0,586043,43423.0,Petrol,Individual,Automatic,First Owner
+Hyundai Creta,2015.0,233352,60614.0,diesel,Dealer,Manual,Third Owner
+Hyundai i20,2015.0,342137,68116.0,DIESEL,DEALER,automatic,First Owner
+Toyota Glanza,2005.0,70334,165820.0,diesel,Individual,Manual,Third Owner
+Hyundai i20,2011.0,145687,99305.0,Petrol,Dealer,Manual,Second Owner
+Chevrolet Cruze,2003.0,50000,169317.0,Petrol,Individual,Manual,First Owner
+Toyota Glanza,2007.0,136570,112287.0,Diesel,dealer,MANUAL,First Owner
+Hyundai i10,2020.0,703933,30209.0,Diesel,,Manual,Second Owner
+Chevrolet Spark,2019.0,279563,, Petrol ,Dealer,Manual,Fourth & Above Owner
+BMW 5 Series,2010.0,551642,114833.0,Diesel,Individual,Manual,Second Owner
+Maruti Alto,2017.0,267887,31790.0,PETROL,Individual,MANUAL,Third Owner
+Ford Endeavour,2016.0,321782,80658.0,Diesel,Individual,manual,First Owner
+Maruti Dzire,2017.0,349786,42370.0,Petrol,Dealer,Manual,Second Owner
+Hyundai Creta,2018.0,420031,53040.0,PETROL,Individual,Manual,First Owner
+Hyundai Creta,2006.0,72210,,Petrol,dealer,Manual,First Owner
+Hyundai Venue,2019.0,537930,31943.0,Diesel,TRUSTMARK DEALER,manual,First Owner
+Maruti Swift,2018.0,350220,40590.0,Petrol,individual,Manual,First Owner
+Maruti Swift,2017.0,332889,34979.0, Petrol ,INDIVIDUAL,Manual,Second Owner
+Hyundai Creta,2016.0,288781,60560.0,Petrol,Dealer,Manual,First Owner
+Hyundai Creta,2018.0,473405,45952.0,Petrol,INDIVIDUAL,Manual,First Owner
+Tata Harrier,2014.0,254398,62938.0,diesel,INDIVIDUAL,Manual,First Owner
+Maruti Baleno,2003.0,50000,,CNG,individual,manual,First Owner
+Maruti Ertiga,2006.0,63305,134291.0,Petrol,Individual,manual,First Owner
+Mahindra Scorpio,2003.0,57021,171050.0,Petrol,Dealer,Automatic,First Owner
+Audi A4,2006.0,365910,135160.0,Petrol,Individual,Manual,First Owner
+Honda Amaze,2019.0,639941,25803.0, Petrol ,trustmark dealer,MANUAL,First Owner
+Maruti Alto,2015.0,201819,57202.0,Petrol,Dealer,manual,Second Owner
+Hyundai Venue,2018.0,416821,36720.0,Petrol,individual,Manual,First Owner
+Maruti Wagon R,2017.0,301604,46170.0,CNG,Dealer,manual,Second Owner
+Ford EcoSport,2020.0,530683,7834.0,lpg,Individual,Manual,Third Owner
+Hyundai i10,2005.0,55567,146821.0,CNG,Dealer,Automatic,First Owner
+Tata Altroz,2007.0,75355,135667.0,Diesel,Individual,Manual,First Owner
+Maruti Baleno,2020.0,516350,27359.0,diesel,Individual,Manual,Second Owner
+Hyundai Creta,2012.0,177606,87798.0,Diesel,Dealer,Manual,First Owner
+Honda Jazz,2012.0,205742,48656.0,Petrol,Individual,Manual,First Owner
+Maruti Ertiga,2007.0,56038,105277.0,DIESEL,individual,Manual,Third Owner
+Mahindra Thar,2017.0,505600,57840.0,Petrol,individual,Manual,First Owner
+Mahindra Thar,2018.0,672648,25730.0,diesel,Individual,Manual,First Owner
+Toyota Innova,2020.0,887287,45173.0,Diesel,Individual,Manual,Third Owner
+Audi A6,2005.0,292429,148610.0,Diesel,Dealer,manual,Second Owner
+Maruti Wagon R,2014.0,217431,64889.0,Diesel,Dealer,Manual,First Owner
+Maruti Ertiga,2007.0,63768,136524.0,petrol,Individual,Automatic,Second Owner
+Renault Kwid,2016.0,221607,72678.0,DIESEL,trustmark dealer,Manual,Second Owner
+Renault Kwid,2017.0,243406,73532.0,Petrol,individual,Manual,Second Owner
+Volkswagen Vento,2016.0,357628,53185.0,diesel, Individual ,Manual,First Owner
+Ford Figo,2010.0,148832,98170.0,Petrol,Individual, Manual ,First Owner
+Mercedes-Benz E-Class,2003.0,225667,159635.0,Diesel,DEALER,Automatic,First Owner
+Renault Triber,2007.0,72869,136335.0,Diesel,TRUSTMARK DEALER, Automatic ,First Owner
+Mahindra Thar,2016.0,389017,59929.0,Diesel,individual,Manual,Third Owner
+Hyundai Creta,2011.0,129555,98505.0,petrol,individual,Manual,First Owner
+Honda Jazz,2019.0,596076,6726.0,CNG,Individual,Manual,First Owner
+Mahindra Thar,2003.0,54850,144892.0,Petrol,Dealer,Manual,First Owner
+Hyundai Venue,2019.0,588018,7765.0,Petrol,Individual,Automatic,Second Owner
+Renault Kwid,2015.0,159430,61522.0,Petrol,Individual,Manual,Second Owner
+Maruti Swift,2014.0,160207,70240.0,Petrol,Dealer,Manual,Second Owner
+Hyundai i20,2019.0,678611,42989.0,Diesel,Individual,automatic,First Owner
+Mahindra Thar,2020.0,750134,42251.0,,Dealer,Manual,First Owner
+Mahindra Scorpio,2006.0,76256,143419.0, Petrol ,,Manual,First Owner
+Ford Figo,2006.0,55872,129600.0,Diesel,Individual,Manual,Fourth & Above Owner
+Maruti Swift,2020.0,510774,14756.0,PETROL,Individual,Manual,First Owner
+Mahindra XUV500,2006.0,79818,133771.0,Petrol,Individual,Manual,First Owner
+Mahindra XUV500,2011.0,209871,91095.0,DIESEL,Dealer,Manual,First Owner
+Mahindra XUV500,2008.0,92618,110942.0,Petrol,Individual,Manual,Third Owner
+Ford EcoSport,2020.0,819736,16733.0,,Dealer,Automatic,Second Owner
+Tata Altroz,2017.0,297573,46572.0,Petrol,Trustmark Dealer,manual,Second Owner
+Tata Nexon,2019.0,524665,37723.0,diesel,INDIVIDUAL,Manual,First Owner
+Volkswagen Ameo,2019.0,635300,32315.0,Diesel,Trustmark Dealer,Manual,Second Owner
+Renault Duster,2004.0,50000,153382.0,Petrol,individual,Manual,First Owner
+Hyundai Verna,2007.0,65474,130275.0,Petrol,Trustmark Dealer,Manual,Third Owner
+Toyota Fortuner,2018.0,717169,47796.0,Petrol,Dealer,Manual,First Owner
+Ford EcoSport,2016.0,373333,37696.0,Diesel,DEALER,manual,First Owner
+Tata Tiago,2006.0,75739,144010.0,Diesel, Dealer ,Manual,First Owner
+Maruti Swift,2004.0,50000,152171.0,Petrol,Individual,Automatic,First Owner
+Toyota Innova,2012.0,376877,85873.0,DIESEL,Individual, Automatic ,First Owner
+Maruti Wagon R,2015.0,246249,77796.0,Petrol,Individual,Manual,First Owner
+Ford EcoSport,2009.0,133423,117051.0,Petrol,Individual,Manual,First Owner
+Honda Jazz,2013.0,213729,55767.0,lpg,Individual,Manual,First Owner
+Mahindra Bolero,2009.0,139950,104666.0,CNG,Individual,Manual,First Owner
+Honda City,2015.0,321319,75228.0,CNG,Individual,Manual,First Owner
+Toyota Fortuner,2017.0,739507,46472.0,Diesel,Individual,Manual,First Owner
+Maruti Alto,2019.0,510691,44410.0,Diesel,Trustmark Dealer,MANUAL,First Owner
+Tata Tiago,2016.0,347207,35402.0,Diesel,dealer,Manual,First Owner
+Maruti Ertiga,2010.0,96762,123677.0,Petrol,Dealer,Manual,First Owner
+Tata Harrier,2016.0,273045,61247.0,PETROL,Individual,MANUAL,Second Owner
+Ford Endeavour,2014.0,344004,82379.0,Diesel,Individual,Automatic,First Owner
+Renault Triber,2010.0,82771,95774.0,Petrol,Individual,Manual,Second Owner
+Mahindra Bolero,2020.0,726519,6246.0,Petrol,Dealer,Manual,First Owner
+Maruti Dzire,2009.0,83635,125320.0,Petrol,DEALER,Manual,First Owner
+Ford Endeavour,2015.0,327569,49250.0, Petrol ,individual,Manual,Second Owner
+Renault Duster,2008.0,55614,113611.0,LPG,Dealer,Manual,Second Owner
+Volkswagen Ameo,2010.0,127697,80490.0,Diesel,Individual,Manual,First Owner
+Ford Endeavour,2004.0,50000,161363.0, Petrol ,Individual,Manual,Second Owner
+Maruti Wagon R,2008.0,74080,128134.0,Diesel,Individual,MANUAL,First Owner
+Tata Nexon,2015.0,241762,48190.0,Petrol,individual,Manual,Second Owner
+Maruti Ertiga,2018.0,381225,18000.0,Petrol,dealer,Manual,Second Owner
+Audi Q3,2007.0,443133,106641.0,diesel,Individual, Manual ,First Owner
+Honda City,2013.0,192390,104943.0,cng,Individual,Manual,Second Owner
+Skoda Octavia,2005.0,52464,144414.0,Petrol,Dealer,Manual,Second Owner
+Toyota Innova,2009.0,147789,,Diesel,Dealer,Manual,Third Owner
+Skoda Rapid,2006.0,80276,153705.0,Petrol,DEALER,Manual,First Owner
+Hyundai i20,2020.0,574043,24596.0,Petrol,Individual,manual,Second Owner
+Maruti Alto,2018.0,304530,42853.0,Petrol,TRUSTMARK DEALER,manual,Second Owner
+Ford Figo,2005.0,63888,130984.0,petrol,Individual,Manual,Second Owner
+Hyundai i20,2014.0,289023,56447.0,Diesel,Trustmark Dealer, Automatic ,Second Owner
+Volkswagen Vento,2011.0,155308,94621.0,PETROL,Individual,Automatic,First Owner
+Hyundai Verna,2014.0,260784,97874.0,Diesel,Individual,manual,First Owner
+Honda Amaze,2004.0,50000,151631.0,petrol,Individual,Manual,Third Owner
+Toyota Fortuner,2011.0,230485,107455.0,Petrol,Dealer,MANUAL,First Owner
+Maruti Alto,2007.0,53710,127150.0,Diesel,Individual,Manual,Third Owner
+Hyundai Verna,2006.0,70684,155749.0,Diesel,Individual,Manual,First Owner
+Volkswagen Vento,2013.0,214012,78351.0,Petrol,individual,Manual,First Owner
+Hyundai Verna,2007.0,73447,161970.0,Petrol,Individual,Automatic,First Owner
+Tata Harrier,2006.0,53282,160699.0,Petrol,Individual,MANUAL,Second Owner
+Maruti Dzire,2006.0,56038,119250.0,Petrol,Individual,Manual,First Owner
+Maruti Swift,2009.0,64129,133079.0,cng,individual,Manual,Third Owner
+Ford Figo,2014.0,262988,75911.0,Diesel,INDIVIDUAL,Manual,First Owner
+Mahindra XUV500,2006.0,69294,165616.0,petrol,Individual,Manual,Third Owner
+Maruti Ertiga,2009.0,104571,106346.0,diesel,Trustmark Dealer,Automatic,First Owner
+Hyundai Venue,2005.0,50000,135093.0,Petrol,INDIVIDUAL,MANUAL,Second Owner
+Hyundai Verna,2008.0,96038,125840.0,Diesel,Dealer,Automatic,First Owner
+Tata Nexon,2005.0,51853,146845.0,Diesel,Individual,Manual,First Owner
+Tata Tiago,2010.0,92431,101586.0,Petrol,Individual,Manual,Second Owner
+Tata Nexon,2016.0,304299,34762.0,Petrol,Dealer,manual,First Owner
+Honda Jazz,2012.0,219996,101280.0,Diesel,Dealer,MANUAL,First Owner
+BMW 5 Series,2013.0,882199,84628.0,Petrol,TRUSTMARK DEALER,Manual,First Owner
+Maruti Wagon R,2007.0,68629,142651.0,Diesel, Individual ,Automatic,Third Owner
+Hyundai Creta,2015.0,320718,77394.0,PETROL,Dealer,manual,First Owner
+Mahindra Scorpio,2004.0,50000,138600.0,petrol,Individual,Manual,Fourth & Above Owner
+Hyundai i20,2007.0,76997,114579.0,Petrol,Individual,Manual,First Owner
+Maruti Alto,2003.0,50000,161514.0,PETROL,individual,Manual,Second Owner
+Maruti Dzire,2012.0,108371,91777.0,Diesel,individual,Manual,Fourth & Above Owner
+BMW 5 Series,2015.0,1190525,68460.0,diesel,Dealer,Manual,First Owner
+Tata Harrier,2006.0,50000,136038.0,CNG,Individual,Manual,Fourth & Above Owner
+Tata Altroz,2012.0,174894,81701.0,CNG,Trustmark Dealer,MANUAL,First Owner
+Maruti Wagon R,2015.0,216340,54197.0,Petrol,Individual,manual,First Owner
+Honda City,2014.0,222859,73848.0,Petrol,Dealer,Manual,Second Owner
+Maruti Alto,2007.0,76108,120525.0,Diesel,Dealer,Automatic,First Owner
+Toyota Fortuner,2011.0,292403,94537.0,Diesel,Individual,Manual,First Owner
+Tata Harrier,2014.0,182695,66744.0,Petrol,Dealer,MANUAL,First Owner
+Hyundai Santro,2006.0,62324,112327.0,Petrol,Dealer,Manual,First Owner
+Tata Altroz,2003.0,50000,159122.0,Petrol,,Manual,Third Owner
+Mahindra Bolero,2004.0,59364,146310.0,Petrol,TRUSTMARK DEALER,Automatic,Third Owner
+Hyundai Venue,2003.0,50000,149244.0,petrol, Trustmark Dealer ,Manual,First Owner
+Skoda Superb,2005.0,78149,149563.0,Diesel,Individual,Manual,Second Owner
+Maruti Dzire,2009.0,87078,147381.0,Diesel,DEALER,Manual,First Owner
+Maruti Dzire,2019.0,487513,50743.0,Diesel,Individual,Manual,First Owner
+Honda City,2018.0,451495,42597.0,CNG,Individual,MANUAL,First Owner
+Renault Kwid,2019.0,344712,37100.0, CNG ,Individual,MANUAL,First Owner
+Hyundai Verna,2018.0,400789,23621.0,Diesel,Trustmark Dealer,Manual,Third Owner
+Maruti Alto,2004.0,50000,161742.0, Diesel , Dealer ,Manual,First Owner
+Ford Endeavour,2006.0,71842,125168.0,Petrol,Individual,MANUAL,First Owner
+Chevrolet Beat,2003.0,50000,156009.0,LPG,Individual,Manual,First Owner
+Renault Duster,2013.0,112200,67230.0,CNG, Individual ,manual,Fourth & Above Owner
+Mahindra XUV500,2009.0,144974,102440.0,DIESEL,Individual,Manual,First Owner
+Ford Endeavour,2019.0,518023,6187.0, Petrol , Trustmark Dealer ,MANUAL,Second Owner
+Ford EcoSport,2013.0,207188,80608.0,Petrol,Individual,Manual,First Owner
+Honda Amaze,2008.0,105012,96767.0, Petrol ,Individual,Manual,Second Owner
+Maruti Ertiga,2019.0,446106,,Petrol,individual,Manual,First Owner
+Toyota Etios,2012.0,314431,94349.0,DIESEL,individual,Manual,First Owner
+Maruti Baleno,2011.0,126601,86017.0,Petrol,Individual,AUTOMATIC,Third Owner
+Maruti Dzire,2003.0,50000,173763.0,Diesel,Trustmark Dealer,Automatic,First Owner
+Maruti Alto,2016.0,230476,70333.0,Petrol, Individual ,MANUAL,First Owner
+Honda Jazz,2017.0,480010,39872.0, Diesel ,TRUSTMARK DEALER,MANUAL,First Owner
+Maruti Swift,,311917,66618.0,PETROL,individual,Manual,First Owner
+Ford EcoSport,2004.0,50000,154399.0,petrol,Individual,Manual,Second Owner
+Mahindra Bolero,2007.0,108125,126219.0,petrol,Individual,manual,First Owner
+Mahindra Thar,2010.0,165795,105548.0,Petrol,Dealer,Automatic,First Owner
+Mercedes-Benz GLA,2009.0,671733,97778.0,Petrol,Individual,Automatic,First Owner
+Toyota Etios,2004.0,71835,159913.0,CNG,individual,MANUAL,First Owner
+Toyota Innova,2015.0,545675,65503.0,Diesel,Individual,Automatic,Second Owner
+Ford Endeavour,2004.0,50000,165540.0,Petrol,Dealer,Manual,First Owner
+Hyundai Verna,2008.0,120784,130142.0,diesel,Individual,Automatic,First Owner
+Mahindra Scorpio,2011.0,164285,101862.0,LPG,Dealer,manual,Third Owner
+Hyundai Venue,2018.0,445551,63936.0,diesel,INDIVIDUAL,MANUAL,First Owner
+Honda City,2019.0,685067,27363.0,Petrol,individual,Manual,First Owner
+Hyundai Santro,2008.0,103229,119342.0,Diesel,Individual,Manual,First Owner
+Hyundai Verna,2018.0,484954,33451.0,Petrol,DEALER,Automatic,Second Owner
+Mahindra Bolero,2020.0,790299,15371.0,diesel,Individual,Manual,First Owner
+Mahindra Thar,2017.0,544456,26606.0,diesel,Trustmark Dealer,MANUAL,First Owner
+Hyundai i20,2014.0,252875,44206.0,Petrol,DEALER,Manual,First Owner
+Hyundai i10,2015.0,298411,62091.0,Petrol,individual,Manual,First Owner
+Mahindra Bolero,2009.0,117555,102282.0, Petrol ,Individual,Manual,First Owner
+Hyundai Creta,2017.0,393877,59908.0,Petrol,Dealer,Manual,First Owner
+Ford Endeavour,2006.0,75323,126506.0,Petrol,Individual,Manual,First Owner
+Mahindra Thar,2016.0,348598,52981.0,Petrol,Individual,MANUAL,First Owner
+Maruti Swift,2006.0,61802,110118.0,PETROL,Individual,Manual,First Owner
+Volkswagen Ameo,2007.0,76241,111143.0,Diesel,Individual,Manual,Second Owner
+Hyundai Santro,2003.0,50000,162997.0,Petrol,TRUSTMARK DEALER,Manual,First Owner
+BMW 3 Series,2013.0,935703,63044.0,Petrol,Individual,Manual,Second Owner
+Maruti Baleno,2013.0,159582,99766.0,Petrol,Individual,manual,First Owner
+BMW 5 Series,2005.0,305924,144720.0,Diesel,Individual, Automatic ,First Owner
+Mahindra XUV500,2010.0,164692,107530.0,PETROL,Individual,Manual,First Owner
+Maruti Ertiga,2010.0,108018,108131.0,Petrol,Dealer,Manual,First Owner
+Volkswagen Ameo,2011.0,154855,87652.0,Petrol,Trustmark Dealer,Automatic,Third Owner
+Maruti Swift,2013.0,154683,101052.0,Diesel, Dealer ,MANUAL,Second Owner
+Hyundai Venue,2007.0,80845,123870.0,,trustmark dealer,automatic,First Owner
+Tata Tiago,2015.0,238371,65902.0,Petrol,INDIVIDUAL,Manual,First Owner
+Tata Tiago,2018.0,430206,35755.0,CNG,Individual,Manual,First Owner
+Maruti Wagon R,2014.0,164853,67582.0,CNG,dealer,Automatic,Fourth & Above Owner
+Ford Figo,2017.0,350545,55831.0,Petrol,Dealer,Manual,First Owner
+Hyundai Santro,2019.0,549436,,diesel,Individual,Manual,First Owner
+Maruti Wagon R,2009.0,99657,114557.0,Petrol,Individual,Manual,First Owner
+Mercedes-Benz E-Class,2011.0,581889,107544.0,Petrol,Dealer,MANUAL,Fourth & Above Owner
+Hyundai Santro,2017.0,372417,48579.0,Petrol,individual,Manual,First Owner
+Chevrolet Spark,2014.0,192687,58611.0,Petrol,Individual,manual,First Owner
+Honda Amaze,2013.0,267522,80270.0,diesel,dealer,Automatic,Second Owner
+Hyundai Venue,2018.0,405276,29873.0,PETROL,Individual,Manual,Second Owner
+Honda City,2005.0,66478,, CNG ,Individual,Manual,First Owner
+Toyota Etios,2020.0,1089677,4380.0,,Dealer,manual,First Owner
+Hyundai i20,2020.0,697583,7468.0,Diesel,INDIVIDUAL,Manual,First Owner
+Tata Nexon,2013.0,211245,74708.0,Petrol,Individual,automatic,First Owner
+Maruti Alto,2018.0,441096,39502.0,Diesel,dealer,Manual,First Owner
+Ford EcoSport,2007.0,67939,118668.0,CNG,individual,MANUAL,Second Owner
+Toyota Innova,2017.0,663970,49423.0,Diesel,individual,Automatic,Second Owner
+Honda Amaze,2020.0,745791,31448.0,Petrol,Dealer,Automatic,First Owner
+Honda WR-V,2015.0,288098,64897.0,Petrol,Individual,Manual,Third Owner
+Hyundai Venue,2004.0,50000,161275.0,Diesel, Individual ,Manual,Second Owner
+Maruti Baleno,2014.0,175193,74338.0,Diesel,Individual,Manual,First Owner
+Honda Amaze,2010.0,147614,111656.0,Diesel,Individual,Manual,First Owner
+Maruti Dzire,2019.0,400955,38650.0,Petrol,trustmark dealer,Manual,First Owner
+Maruti Alto,2020.0,553183,,Petrol,Dealer,Manual,First Owner
+Maruti Baleno,2008.0,74716,103639.0,petrol,individual,Manual,Second Owner
+Ford EcoSport,2003.0,50000,157927.0,petrol,Individual,Manual,Second Owner
+Toyota Glanza,2010.0,191420,111634.0,Petrol,Dealer,Manual,First Owner
+Ford Figo,2005.0,58718,152474.0,Petrol,Trustmark Dealer,Manual,Second Owner
+Hyundai Venue,2014.0,205593,91728.0,PETROL,individual,Manual,First Owner
+Mahindra Scorpio,2004.0,55643,167281.0, Diesel ,Individual,Manual,Second Owner
+Mahindra Bolero,2005.0,65615,125514.0, Petrol ,Individual,Manual,Second Owner
+Tata Harrier,2004.0,50000,146746.0,diesel,Dealer,Manual,Second Owner
+Hyundai i10,,52822,138697.0,PETROL,Dealer,Manual,First Owner
+Tata Nexon,2012.0,158202,77192.0,Petrol,Individual,automatic,Second Owner
+Maruti Swift,2017.0,265994,62445.0,DIESEL,Dealer,Manual,Third Owner
+Ford Endeavour,2012.0,144502,103674.0,diesel,Individual,manual,Fourth & Above Owner
+Mahindra Scorpio,2010.0,101344,121019.0,Petrol,Individual,manual,Fourth & Above Owner
+Hyundai Venue,2003.0,50000,146931.0,Petrol,Individual,Manual,Second Owner
+Honda Jazz,2003.0,50000,145368.0,LPG,Individual,Manual,Second Owner
+Hyundai Venue,2009.0,104606,104706.0,CNG,individual,manual,First Owner
+Hyundai i20,2011.0,134124,93952.0,,Trustmark Dealer,Manual,Second Owner
+Tata Tiago,2010.0,117779,114499.0,diesel,Individual,Manual,First Owner
+Mahindra Bolero,2016.0,441797,50527.0,PETROL,Individual,Manual,First Owner
+Renault Triber,2004.0,50000,150879.0,Petrol,Individual,Manual,First Owner
+Honda Jazz,2009.0,111197,102578.0,Petrol,Individual,Manual,Third Owner
+Honda Jazz,2019.0,763921,24293.0,diesel,Individual,Manual,First Owner
+Maruti Alto,2015.0,228006,69138.0,Diesel,Dealer,Manual,Second Owner
+Honda Jazz,2013.0,237539,71459.0,Petrol,DEALER,Manual,First Owner
+Ford Figo,2018.0,521241,36755.0,Diesel,individual,Manual,Second Owner
+Ford EcoSport,2004.0,50000,154399.0,petrol,Individual,Manual,Second Owner
+Honda Amaze,2007.0,96712,131629.0,Petrol,trustmark dealer,Automatic,First Owner
+BMW 3 Series,2017.0,1746779,57155.0,CNG,Dealer,Manual,First Owner
+Maruti Alto,2009.0,87728,111521.0, Petrol ,Dealer,Manual,First Owner
+Hyundai i20,2020.0,722161,17505.0,Diesel,Individual,Manual,First Owner
+Maruti Wagon R,2008.0,76136,134147.0,Diesel,Trustmark Dealer,Manual,First Owner
+Hyundai Verna,2010.0,141323,94486.0,Petrol,dealer,Manual,First Owner
+Toyota Glanza,2012.0,284085,93904.0,DIESEL,Dealer,Manual,Second Owner
+Hyundai Creta,2013.0,238160,93268.0,Petrol,Individual,Automatic,First Owner
+Volkswagen Polo,2014.0,231263,76131.0,Diesel,Individual,Manual,Second Owner
+Ford Endeavour,2011.0,133482,91474.0,diesel,Dealer,Manual,Third Owner
+Toyota Innova,2010.0,209998,104098.0,DIESEL,Individual,Manual,Second Owner
+Hyundai Venue,2005.0,50000,175733.0,Petrol,Individual,Manual,Fourth & Above Owner
+BMW 3 Series,2011.0,506208,99170.0,Petrol,INDIVIDUAL,MANUAL,Fourth & Above Owner
+Toyota Etios,2005.0,87793,156547.0,diesel,INDIVIDUAL,Manual,Second Owner
+Maruti Ertiga,2005.0,50000,140573.0,CNG,Individual,Manual,Third Owner
+Hyundai i10,2018.0,396770,36414.0,CNG,Individual,Manual,First Owner
+Hyundai Santro,2009.0,96145,130517.0,Petrol,Individual,Manual,First Owner
+Mahindra Scorpio,2005.0,56427,146818.0,CNG,Individual,manual,Second Owner
+Honda WR-V,2017.0,408792,37285.0,Petrol,Trustmark Dealer,MANUAL,Third Owner
+Ford Endeavour,2018.0,485888,39374.0,,Individual,manual,First Owner
+Tata Harrier,2014.0,232525,42833.0,Petrol,Dealer,Manual,First Owner
+Ford EcoSport,2010.0,126247,107030.0,Petrol,dealer,Manual,First Owner
+Ford Figo,2015.0,289300,76995.0,cng,individual,Manual,First Owner
+Maruti Ertiga,2012.0,163239,86944.0,diesel,trustmark dealer,manual,First Owner
+Honda Amaze,2008.0,92196,131951.0,Petrol,Dealer,Manual,Second Owner
+Maruti Wagon R,2017.0,370234,51194.0,Diesel,Trustmark Dealer,Automatic,First Owner
+Toyota Innova,2017.0,663970,49423.0,Diesel,individual,Automatic,Second Owner
+Volkswagen Ameo,2017.0,434031,36109.0,Petrol,individual,Manual,First Owner
+Tata Nexon,2010.0,103000,116384.0,CNG,Individual,Manual,Second Owner
+Hyundai Creta,2013.0,261851,77426.0, Diesel ,dealer,Automatic,First Owner
+Maruti Swift,2003.0,50000,146633.0,Diesel,Individual,MANUAL,First Owner
+Honda WR-V,2013.0,286562,69060.0,Diesel,Individual, Manual ,First Owner
+Chevrolet Cruze,2013.0,116742,83306.0,Petrol,Individual,Manual,First Owner
+Toyota Glanza,2016.0,581429,65029.0,diesel,Dealer,manual,First Owner
+Hyundai Creta,2016.0,303751,42042.0,Petrol,Individual,Manual,First Owner
+Hyundai i20,2005.0,51327,129993.0,Petrol,Dealer,Manual,First Owner
+Maruti Swift,2009.0,82897,121451.0,Petrol,INDIVIDUAL,Manual,Second Owner
+Toyota Innova,2010.0,198609,102008.0,cng,Dealer,manual,First Owner
+Hyundai Creta,2009.0,103182,110296.0,Diesel,Dealer,Manual,Second Owner
+Toyota Fortuner,2018.0,658135,61086.0,CNG,Individual,Manual,First Owner
+Hyundai i10,2005.0,75524,140386.0,Diesel,Individual,Manual,First Owner
+Volkswagen Ameo,2004.0,50000,158195.0,CNG,individual,Manual,Second Owner
+Renault Triber,2014.0,169012,73443.0,Petrol,Individual,Manual,Second Owner
+Maruti Alto,2006.0,55048,130166.0,Diesel,Dealer,Manual,First Owner
+Maruti Wagon R,2007.0,57628,143895.0,Petrol,Dealer,Manual,Second Owner
+Ford Endeavour,2005.0,63479,138113.0,Petrol,dealer,Manual,Second Owner
+Ford Endeavour,2013.0,192160,82328.0,Petrol,Individual,Manual,Second Owner
+Maruti Baleno,2015.0,194394,83982.0,Diesel,Dealer,Manual,Second Owner
+Hyundai i20,2008.0,96413,122164.0,Petrol,DEALER, Manual ,First Owner
+Hyundai i20,2005.0,50000,144023.0,Petrol,individual,Manual,Second Owner
+Maruti Wagon R,2014.0,216005,56774.0,Petrol,Individual,manual,First Owner
+Hyundai Verna,2006.0,72564,142484.0,Petrol,Individual,Automatic,First Owner
+Chevrolet Cruze,2003.0,50000,176397.0,Diesel,Individual,Manual,First Owner
+Honda Amaze,2003.0,50000,160270.0,Petrol,Dealer,Manual,Second Owner
+Tata Harrier,2017.0,311309,52428.0,Petrol,Trustmark Dealer,Manual,Third Owner
+Renault Duster,2014.0,193651,68788.0,Diesel,Individual,MANUAL,First Owner
+Mahindra XUV500,2017.0,486619,50485.0,Petrol,individual,Manual,First Owner
+Tata Altroz,2018.0,345822,46998.0,LPG,Individual,Manual,Second Owner
+Maruti Alto,2013.0,152952,102345.0,Petrol,Dealer,Manual,Second Owner
+Toyota Innova,2003.0,60565,170762.0,Petrol,INDIVIDUAL,manual,Second Owner
+Maruti Ertiga,2017.0,333441,33581.0,CNG,DEALER,Manual,First Owner
+Ford EcoSport,2017.0,439625,24977.0,DIESEL,Dealer,Manual,Second Owner
+Audi A6,2018.0,2183621,46971.0,PETROL,Dealer,Manual,First Owner
+Mahindra Scorpio,2008.0,124985,113815.0,Diesel,Individual,MANUAL,Third Owner
+Maruti Wagon R,2015.0,256289,65588.0,Diesel,Dealer,Automatic,Second Owner
+Mahindra Scorpio,2017.0,441218,64980.0,CNG,Dealer,Manual,First Owner
+BMW X1,2020.0,3162964,8452.0,petrol,Individual,manual,First Owner
+Ford Figo,2014.0,221227,73397.0,petrol,Individual,Manual,First Owner
+Skoda Superb,2008.0,135479,125614.0,Diesel,DEALER,MANUAL,Second Owner
+Ford Endeavour,2015.0,267512,64216.0,CNG,Individual,Manual,Second Owner
+Ford Endeavour,2012.0,227335,74434.0,Diesel,Dealer,Manual,First Owner
+Tata Nexon,2010.0,138754,107273.0,Diesel,Individual,Manual,First Owner
+Toyota Fortuner,2009.0,160537,116612.0,Petrol, Individual ,Manual,First Owner
+Hyundai i20,2011.0,151071,112728.0,Petrol, Dealer ,Manual,First Owner
+Hyundai Creta,2003.0,50000,151961.0,Petrol, Dealer ,Automatic,First Owner
+Mahindra XUV500,2018.0,552552,31660.0,Petrol,Individual,manual,First Owner
+Hyundai Creta,2020.0,525254,32114.0,Petrol,Trustmark Dealer,Manual,Second Owner
+Toyota Innova,2008.0,167013,107811.0,Diesel,Trustmark Dealer,Automatic,First Owner
+Hyundai Venue,2014.0,203117,70660.0,LPG,Dealer,MANUAL,First Owner
+Toyota Glanza,2016.0,581429,65029.0,diesel,Dealer,manual,First Owner
+Toyota Innova,2008.0,133418,132104.0,PETROL,INDIVIDUAL,Manual,First Owner
+Skoda Rapid,2020.0,809423,24324.0,Petrol,Individual,Manual,First Owner
+Maruti Dzire,2003.0,50000,132952.0,Diesel, Individual ,Manual,Second Owner
+Hyundai Creta,2012.0,167839,78311.0,Diesel,Individual,Manual,Third Owner
+Toyota Etios,2010.0,162650,99938.0,Diesel,Individual, Manual ,Fourth & Above Owner
+Hyundai Verna,2016.0,347874,63042.0,Petrol,individual,Manual,First Owner
+Maruti Baleno,,113786,84133.0,lpg,individual,Manual,First Owner
+Hyundai Venue,2007.0,84175,109332.0,Diesel,Individual,Manual,First Owner
+Ford Endeavour,2019.0,753112,18311.0,Petrol, Individual ,AUTOMATIC,First Owner
+Hyundai i20,2006.0,56602,124497.0,Petrol,Individual,Manual,Second Owner
+Tata Tiago,2003.0,50000,155077.0,DIESEL,Individual,Manual,First Owner
+Maruti Alto,2018.0,342519,45695.0,Petrol,Dealer,Manual,First Owner
+Renault Triber,2018.0,311370,61806.0,Diesel,Individual,Manual,First Owner
+Hyundai Venue,2004.0,50000,140890.0,petrol,Individual,MANUAL,First Owner
+Tata Harrier,2013.0,147019,71510.0,Diesel,Individual,manual,Third Owner
+Maruti Baleno,2013.0,159367,86621.0,Petrol,,manual,First Owner
+Skoda Superb,2005.0,71319,156138.0,Diesel,Individual,MANUAL,Second Owner
+Maruti Swift,2010.0,98688,96585.0,PETROL,individual,manual,Second Owner
+Tata Altroz,2005.0,63210,158828.0,Petrol,Trustmark Dealer,Manual,First Owner
+Renault Kwid,2010.0,85106,122566.0,Diesel,Dealer,manual,First Owner
+Mahindra Scorpio,2014.0,283301,62553.0,Petrol,Individual,MANUAL,First Owner
+Maruti Dzire,2014.0,210582,73703.0,Diesel,INDIVIDUAL,manual,First Owner
+Volkswagen Vento,2007.0,72566,133815.0,Petrol,Individual,Manual,First Owner
+Hyundai Verna,2006.0,74788,133654.0,Petrol,Dealer,Manual,First Owner
+Hyundai i20,2017.0,473436,43057.0,Diesel,Dealer,Automatic,First Owner
+Hyundai Santro,2004.0,50000,141210.0,Petrol,Dealer,Manual,First Owner
+Hyundai Verna,2012.0,205554,101782.0,Petrol,Dealer, Automatic ,First Owner
+Maruti Ertiga,2016.0,294863,50645.0,DIESEL,DEALER,Manual,Second Owner
+Tata Altroz,2004.0,50000,154421.0,Petrol,individual,Automatic,First Owner
+Chevrolet Beat,2008.0,71868,126501.0,Diesel,dealer,Manual,First Owner
+Ford Endeavour,2004.0,50000,158594.0, Petrol ,dealer,Manual,Second Owner
+BMW X1,2018.0,2303557,20912.0,petrol,Individual,Automatic,First Owner
+Hyundai Venue,2003.0,50000,175774.0,Diesel, Individual ,Manual,Second Owner
+Maruti Ertiga,2010.0,104269,98139.0,diesel,Dealer,Manual,First Owner
+Maruti Swift,2015.0,220633,61912.0,Diesel,Individual,Manual,Second Owner
+Mahindra Thar,2011.0,173776,68086.0,Petrol,individual,Manual,First Owner
+Maruti Dzire,2010.0,98268,106758.0,Diesel,Dealer,Manual,First Owner
+Mahindra Scorpio,,358831,53572.0,,,Manual,First Owner
+Renault Kwid,2015.0,210428,58295.0,Petrol,Individual,Manual,First Owner
+Maruti Alto,2017.0,326396,44695.0,diesel,trustmark dealer,Manual,First Owner
+Hyundai Santro,2016.0,274784,65747.0, Petrol ,Individual,Manual,First Owner
+BMW 5 Series,2012.0,721467,69023.0,Petrol,Individual,manual,Second Owner
+Tata Nexon,2015.0,301740,90897.0,DIESEL,Dealer,Manual,First Owner
+Honda City,2013.0,192390,104943.0,cng,Individual,Manual,Second Owner
+Renault Triber,2019.0,421891,34613.0,petrol,individual,MANUAL,First Owner
+Toyota Fortuner,2012.0,268180,77432.0,Diesel,Individual,Manual,Second Owner
+Hyundai Venue,2018.0,422401,35209.0,PETROL,Individual,manual,Second Owner
+Honda Jazz,2019.0,732959,15631.0,Diesel,Dealer,Manual,First Owner
+Volkswagen Vento,2018.0,465560,,CNG,Dealer,Automatic,First Owner
+Honda WR-V,,56802,160625.0,Diesel, Trustmark Dealer ,manual,First Owner
+Tata Harrier,2019.0,488074,40345.0,PETROL,INDIVIDUAL,manual,Second Owner
+Maruti Ertiga,2019.0,396158,33540.0,CNG,Dealer,manual,Second Owner
+Maruti Wagon R,2015.0,228589,43473.0,Petrol,trustmark dealer,Manual,First Owner
+Honda City,2008.0,118421,123735.0,Petrol,Individual,Manual,First Owner
+Mahindra Scorpio,2005.0,68768,145450.0,Petrol,Dealer,Manual,Second Owner
+Hyundai Creta,2005.0,54570,,Petrol,Dealer,manual,Second Owner
+Volkswagen Ameo,2009.0,118111,95292.0,diesel,Dealer,Manual,First Owner
+Tata Altroz,2013.0,158826,59631.0,Diesel,INDIVIDUAL,Manual,Second Owner
+Maruti Alto,2005.0,50575,133057.0,,Individual, Manual ,First Owner
+Renault Duster,2016.0,235895,55752.0,Diesel,DEALER,Manual,First Owner
+Honda Amaze,2010.0,196195,84287.0,Diesel,TRUSTMARK DEALER,Automatic,First Owner
+Mahindra Thar,2010.0,137054,90506.0,Diesel,Dealer,manual,Third Owner
+Mercedes-Benz C-Class,2015.0,1743843,53546.0,DIESEL,Dealer,Automatic,First Owner
+Honda Jazz,2020.0,792958,21614.0,Petrol,Individual,Manual,First Owner
+Hyundai i20,2006.0,57651,132913.0,Petrol,Individual,manual,Second Owner
+Skoda Rapid,2020.0,842153,33586.0,Petrol,,Manual,First Owner
+Honda Jazz,2019.0,616896,33207.0,Petrol,Individual,manual,First Owner
+Skoda Superb,2014.0,337222,94399.0,Petrol,Trustmark Dealer,Automatic,First Owner
+Honda City,2020.0,765246,20348.0,Diesel,Individual,Manual,First Owner
+Tata Tiago,2007.0,79230,126157.0,diesel,Individual,Manual,Second Owner
+Volkswagen Polo,2005.0,60199,149827.0,,Individual,Automatic,First Owner
+Mahindra Scorpio,2013.0,285595,91376.0,PETROL,Trustmark Dealer,Manual,First Owner
+Ford Endeavour,2019.0,601050,32225.0,diesel,Dealer,Manual,First Owner
+Hyundai Verna,2018.0,537268,55999.0,Diesel,dealer,Manual,First Owner
+Honda WR-V,2011.0,177643,99654.0,Petrol,Dealer,MANUAL,First Owner
+Toyota Innova,2013.0,328582,92200.0,petrol,INDIVIDUAL,Manual,First Owner
+Maruti Swift,2019.0,412948,20203.0,Petrol,Individual,Manual,Second Owner
+Ford Endeavour,2019.0,710086,23219.0,Diesel,Individual,Manual,First Owner
+Toyota Glanza,2007.0,103625,129222.0,Petrol,Individual,manual,First Owner
+Hyundai Verna,,188271,92088.0,CNG,individual,Automatic,First Owner
+Maruti Alto,2014.0,168984,70642.0,Petrol,Trustmark Dealer,manual,Second Owner
+Maruti Alto,2017.0,289224,46287.0, Petrol ,Individual,Manual,Third Owner
+Toyota Fortuner,2015.0,391231,50512.0,Petrol,Individual,Automatic,Second Owner
+Maruti Swift,2006.0,50000,154095.0,Petrol,INDIVIDUAL,Manual,Third Owner
+BMW 5 Series,2005.0,335739,138217.0,Diesel,Individual,AUTOMATIC,First Owner
+Maruti Alto,2011.0,85288,92155.0,Petrol,individual, Manual ,Fourth & Above Owner
+Maruti Dzire,2013.0,174188,75470.0,Diesel,Dealer,Manual,First Owner
+BMW 5 Series,2011.0,452268,106211.0,Petrol,Dealer,Manual,Fourth & Above Owner
+Skoda Superb,2010.0,167748,110279.0,Diesel,DEALER,Manual,First Owner
+Maruti Dzire,2019.0,473261,32767.0,Petrol,Trustmark Dealer,Automatic,First Owner
+Honda City,2012.0,222645,75209.0,Petrol,individual,MANUAL,First Owner
+Maruti Ertiga,2010.0,90789,113845.0,Diesel,Dealer,Manual,Second Owner
+Toyota Innova,2004.0,88882,139172.0,,Individual,Manual,First Owner
+Tata Altroz,2008.0,82767,133034.0,Petrol,Individual,Manual,First Owner
+Honda Jazz,,378385,50107.0,PETROL,Trustmark Dealer, Manual ,First Owner
+Maruti Ertiga,2015.0,215498,64865.0,Petrol,Individual,manual,Second Owner
+Maruti Swift,2010.0,108575,95883.0,diesel,Individual,Manual,First Owner
+Toyota Fortuner,2003.0,72366,163503.0, Diesel ,Dealer,Manual,First Owner
+Hyundai Verna,2010.0,115757,105851.0,Petrol,Dealer, Manual ,Second Owner
+Hyundai Creta,2006.0,69720,147898.0, Diesel ,Individual,Manual,First Owner
+Toyota Innova,2013.0,339666,80819.0, Diesel ,INDIVIDUAL,Manual,First Owner
+Chevrolet Beat,2008.0,50893,113467.0,Petrol,Individual,Manual,First Owner
+Hyundai Santro,2006.0,66627,118946.0,DIESEL,Individual, Manual ,Second Owner
+Toyota Innova,2007.0,127960,134904.0,petrol,Individual,Manual,Second Owner
+Tata Tiago,2014.0,207676,63512.0,petrol,Individual,Manual,Second Owner
+Toyota Glanza,2011.0,265397,100854.0,Diesel,individual,Manual,First Owner
+Renault Kwid,2015.0,165840,60621.0,Petrol,Trustmark Dealer,MANUAL,Second Owner
+Toyota Glanza,2016.0,567679,52869.0,Petrol,Individual, Manual ,First Owner
+Mahindra XUV500,2009.0,154199,111208.0,DIESEL,Individual,Automatic,Second Owner
+Tata Altroz,2014.0,208355,79282.0,Petrol,Individual,Manual,First Owner
+Volkswagen Ameo,2019.0,547294,25588.0,Petrol,Dealer,Manual,First Owner
+Honda City,2015.0,305394,79589.0,CNG,Individual,Manual,First Owner
+Hyundai Creta,2006.0,70409,,Petrol,individual,Manual,Second Owner
+Mahindra Scorpio,2007.0,114281,130708.0,Petrol,INDIVIDUAL,Manual,First Owner
+Honda Jazz,2009.0,135435,, Petrol ,Dealer,Automatic,Third Owner
+Honda City,2009.0,120037,101501.0,CNG,Individual,MANUAL,First Owner
+Maruti Swift,2019.0,583980,18997.0,Diesel,Individual,AUTOMATIC,First Owner
+Tata Tiago,2005.0,51178,142461.0,DIESEL,individual, Manual ,First Owner
+Tata Altroz,2003.0,50000,136991.0,Diesel,DEALER,manual,First Owner
+Honda WR-V,2014.0,284676,61749.0,DIESEL,INDIVIDUAL,Manual,First Owner
+Tata Altroz,2008.0,94363,125345.0,,Individual,Manual,First Owner
+Hyundai Venue,2008.0,88407,,Petrol,INDIVIDUAL,MANUAL,First Owner
+Honda WR-V,2020.0,827316,26429.0,Diesel,Dealer,Automatic,Third Owner
+Hyundai Creta,2017.0,425264,55965.0, Petrol ,dealer,MANUAL,First Owner
+Hyundai Santro,2004.0,50000,153677.0,Petrol,Individual,Manual,Second Owner
+Hyundai Venue,2010.0,111266,94025.0,Petrol,Individual,Manual,First Owner
+Volkswagen Ameo,2011.0,167495,104328.0,Diesel,Individual,Manual,First Owner
+Renault Duster,2016.0,263370,37928.0,Diesel,Individual,Manual,First Owner
+Hyundai Venue,2005.0,50000,175733.0,Petrol,Individual,Manual,Fourth & Above Owner
+Maruti Alto,2014.0,208452,65556.0,Diesel,Individual,Manual,Second Owner
+Tata Altroz,2004.0,50000,159423.0,lpg,Dealer,Manual,Second Owner
+Ford EcoSport,2007.0,82077,142270.0,Diesel,,manual,First Owner
+Maruti Dzire,2008.0,67703,123898.0,DIESEL,Trustmark Dealer,manual,First Owner
+Maruti Swift,2006.0,50000,148998.0,CNG,Dealer,Manual,Third Owner
+Maruti Swift,2006.0,57347,121144.0,DIESEL,Individual,automatic,Second Owner
+Honda Amaze,2015.0,195855,70440.0,CNG,Dealer,Manual,Fourth & Above Owner
+Maruti Swift,2020.0,557395,30863.0,Petrol,Individual,Manual,First Owner
+Skoda Rapid,2006.0,84891,135281.0,petrol, Dealer ,manual,Second Owner
+Maruti Wagon R,2012.0,98566,75358.0,petrol,Individual,manual,Fourth & Above Owner
+Tata Nexon,2015.0,304134,46990.0,diesel,Dealer,Manual,First Owner
+Honda Amaze,2018.0,661636,52324.0,diesel,DEALER,Manual,First Owner
+Maruti Ertiga,2005.0,50000,141917.0,Diesel,Dealer,Manual,Second Owner
+Honda City,2016.0,342268,46389.0,petrol,Dealer,Manual,Second Owner
+Mahindra Thar,2020.0,924723,14645.0,PETROL,individual,Manual,First Owner
+Hyundai i10,2003.0,50000,157792.0,petrol,,Manual,First Owner
+Maruti Baleno,2010.0,97730,93751.0,Petrol,,Manual,First Owner
+Hyundai Santro,2010.0,126951,87550.0,diesel,Dealer,Manual,First Owner
+Honda Amaze,2009.0,111743,126654.0,Diesel,INDIVIDUAL,Manual,Second Owner
+Hyundai Venue,2007.0,74536,129462.0,Diesel,Individual,Manual,First Owner
+Honda City,2016.0,440706,47557.0,Petrol, Individual ,automatic,First Owner
+Tata Tiago,2006.0,72641,140501.0,Diesel,Individual,Manual,Second Owner
+Toyota Fortuner,2014.0,439056,,Petrol,Trustmark Dealer,Automatic,Second Owner
+Renault Triber,2018.0,333346,3425.0,petrol,Individual,Manual,First Owner
+Toyota Glanza,2007.0,103625,129222.0,Petrol,Individual,manual,First Owner
+Mahindra XUV500,2003.0,50000,149779.0,Petrol,Dealer,Manual,Third Owner
+Honda Amaze,2020.0,749629,15360.0,Petrol,Dealer,manual,First Owner
+Skoda Octavia,2019.0,651676,36008.0,Diesel,Individual,Manual,Fourth & Above Owner
+Renault Kwid,2008.0,63317,106068.0,Petrol,trustmark dealer,Manual,Second Owner
+Maruti Swift,2011.0,122096,109876.0,Diesel,Individual,MANUAL,Second Owner
+Hyundai i10,2014.0,241500,62269.0,PETROL,Dealer,Manual,Third Owner
+Mercedes-Benz E-Class,2016.0,2014878,56193.0,petrol,Dealer, Automatic ,First Owner
+Hyundai Verna,2015.0,257128,58268.0,diesel,Dealer,Manual,Second Owner
+Renault Kwid,2010.0,85106,122566.0,Diesel,Dealer,manual,First Owner
+Hyundai Creta,2005.0,50000,153014.0, Petrol ,Individual,Manual,Fourth & Above Owner
+Toyota Fortuner,2019.0,862054,19664.0,PETROL,Individual, Manual ,Second Owner
+Hyundai Santro,2010.0,124837,93313.0,Petrol,INDIVIDUAL,manual,Second Owner
+Hyundai Santro,2018.0,396379,37196.0,PETROL,Individual,manual,Second Owner
+Hyundai Creta,2014.0,284857,84735.0,Petrol,Individual,Automatic,First Owner
+Volkswagen Ameo,2008.0,75911,129933.0,petrol,Individual,Manual,Second Owner
+Hyundai Verna,2010.0,129573,106874.0,Petrol,Trustmark Dealer,Manual,Second Owner
+Maruti Alto,2003.0,50000,148156.0,PETROL,Individual,Manual,Second Owner
+Mahindra XUV500,2018.0,644628,41132.0,Diesel,Individual, Manual ,First Owner
+Chevrolet Cruze,2003.0,50000,159007.0,DIESEL,Individual,Manual,First Owner
+Honda City,2019.0,692311,27064.0,petrol,Individual,Automatic,First Owner
+Ford EcoSport,2009.0,124731,116864.0,diesel,Individual,Manual,First Owner
+Maruti Wagon R,2009.0,91574,108500.0,Diesel,Trustmark Dealer,Manual,Second Owner
+Honda City,2016.0,405918,73416.0,Petrol,Individual,manual,First Owner
+Volkswagen Polo,2020.0,547405,13869.0,petrol,INDIVIDUAL,manual,Second Owner
+Maruti Wagon R,2010.0,118820,120875.0,Diesel,Dealer,AUTOMATIC,Second Owner
+Renault Triber,2005.0,50000,142296.0,Diesel,Dealer,Manual,First Owner
+Maruti Ertiga,2016.0,329579,38880.0,Diesel,Individual,Manual,First Owner
+Honda Amaze,2006.0,93380,152173.0,Diesel,INDIVIDUAL,automatic,First Owner
+Renault Kwid,2004.0,50000,138093.0,Petrol,INDIVIDUAL,Manual,First Owner
+Hyundai i20,2012.0,166205,80414.0,Petrol,Individual,MANUAL,Second Owner
+Toyota Glanza,2007.0,125281,127274.0,Petrol,Dealer,Manual,Second Owner
+Toyota Glanza,2009.0,166732,110730.0,CNG,Individual,Manual,Second Owner
+Honda City,2015.0,322305,48556.0,diesel,individual,manual,First Owner
+Renault Triber,2012.0,142265,70488.0,Petrol,Individual,Manual,First Owner
+Honda WR-V,2018.0,492952,36606.0,Petrol,Dealer,Manual,First Owner
+Maruti Baleno,2003.0,50000,165549.0, Diesel ,INDIVIDUAL,Automatic,Third Owner
+Ford EcoSport,2014.0,287990,88739.0,diesel,Individual,MANUAL,First Owner
+Maruti Swift,2013.0,144931,75875.0,petrol,Individual,Manual,Third Owner
+Toyota Fortuner,2017.0,683486,24102.0,Diesel,individual,Manual,First Owner
+Toyota Fortuner,2019.0,927976,25262.0,Diesel,dealer,Manual,First Owner
+Hyundai Creta,2005.0,67409,149871.0,Petrol,Individual,AUTOMATIC,First Owner
+Hyundai Santro,2013.0,211435,72658.0,Petrol,Trustmark Dealer,Automatic,Third Owner
+Honda WR-V,2009.0,94038,112217.0,Petrol,Individual,Manual,Second Owner
+Honda Amaze,2017.0,469842,29881.0,PETROL,trustmark dealer,Manual,First Owner
+Maruti Ertiga,2003.0,50000,170470.0,Petrol,Dealer,MANUAL,First Owner
+Maruti Baleno,2018.0,420945,37485.0,Petrol,INDIVIDUAL,Automatic,First Owner
+Renault Kwid,2011.0,122654,92459.0,Diesel,Individual,Manual,First Owner
+Renault Triber,2016.0,241789,48375.0,Petrol,Dealer,Manual,First Owner
+Hyundai i10,2012.0,195797,108265.0,diesel,individual,manual,First Owner
+Volkswagen Polo,2015.0,283997,47574.0, Diesel ,Dealer,Manual,Third Owner
+Hyundai i20,2019.0,522835,37652.0,diesel,Individual,Automatic,First Owner
+Honda City,2009.0,123786,,Diesel,individual,Manual,Second Owner
+Maruti Alto,2006.0,55048,130166.0,Diesel,Dealer,Manual,First Owner
+Mercedes-Benz E-Class,2003.0,223210,194500.0,diesel,Dealer,Automatic,Second Owner
+Hyundai i20,2020.0,626681,13211.0,Petrol,individual,Manual,First Owner
+Honda Amaze,2018.0,494096,48131.0,Diesel,Individual,Manual,Second Owner
+Maruti Baleno,2020.0,618231,500.0,Diesel,Individual,Manual,First Owner
+Hyundai Santro,2006.0,70707,134316.0,Diesel,individual,Manual,First Owner
+Ford Figo,2019.0,597133,46191.0,Diesel,Individual, Manual ,Second Owner
+Hyundai Santro,2010.0,140722,94980.0,Diesel,Individual,Manual,First Owner
+Honda WR-V,2019.0,554532,30453.0,,Individual,Manual,First Owner
+Maruti Dzire,2017.0,287755,49473.0, LPG ,Individual, Manual ,First Owner
+Maruti Dzire,2018.0,332291,,Petrol,Dealer,MANUAL,First Owner
+Honda City,2006.0,76718,144380.0,diesel,Individual,manual,Second Owner
+Mahindra Scorpio,2013.0,213893,64980.0,Diesel,Individual,MANUAL,Fourth & Above Owner
+Maruti Dzire,2014.0,137450,73438.0,cng,TRUSTMARK DEALER,Manual,Third Owner
+Maruti Swift,2012.0,173990,87558.0,Diesel,Individual,Automatic,First Owner
+Toyota Fortuner,2012.0,263734,100983.0,Petrol,Individual,Manual,Third Owner
+Maruti Ertiga,2016.0,262122,66962.0,Petrol,DEALER,Manual,First Owner
+Volkswagen Polo,2018.0,469642,56123.0,Petrol,INDIVIDUAL,AUTOMATIC,First Owner
+BMW 5 Series,2019.0,2919303,33367.0,Petrol,Dealer,Manual,First Owner
+Maruti Baleno,2011.0,122114,72332.0,Diesel,Individual,Manual,Second Owner
+Maruti Ertiga,2017.0,302485,54026.0,Petrol,Dealer,Manual,Second Owner
+Tata Harrier,2016.0,305171,48752.0,Petrol,Individual,manual,Second Owner
+Toyota Fortuner,2016.0,566724,42925.0,Diesel,Trustmark Dealer,manual,Second Owner
+Renault Duster,2013.0,135734,93729.0,Petrol, Individual ,Manual,Third Owner
+Maruti Wagon R,2013.0,146611,81691.0,Petrol,Individual,Manual,First Owner
+Hyundai i20,2009.0,88321,87487.0,Petrol,Dealer,Manual,Third Owner
+Maruti Dzire,,136621,70136.0,Petrol,Dealer,Manual,First Owner
+Hyundai Venue,2011.0,162677,89771.0,Diesel,Dealer,Manual,First Owner
+Tata Nexon,2012.0,232188,76066.0,Petrol,Individual,Automatic,First Owner
+Mercedes-Benz GLA,2019.0,2611910,37776.0,Petrol,Individual,Manual,Second Owner
+Maruti Ertiga,2007.0,58860,144033.0,petrol,DEALER,manual,Second Owner
+Hyundai i20,2010.0,112043,121339.0,PETROL,Individual,Manual,First Owner
+Maruti Swift,2005.0,52806,129488.0,Diesel,Individual,manual,First Owner
+Hyundai Venue,2004.0,50000,148118.0,diesel,Trustmark Dealer,Manual,Second Owner
+Tata Nexon,2014.0,228385,60993.0,DIESEL,Individual,Manual,First Owner
+Honda Amaze,2015.0,318046,76045.0,Diesel,Individual,Manual,Second Owner
+Hyundai Santro,2006.0,69298,144985.0,Diesel,INDIVIDUAL,Manual,First Owner
+Hyundai i10,2014.0,221191,94824.0,Petrol,Individual,Manual,First Owner
+Honda City,2007.0,90126,113980.0,Petrol,Trustmark Dealer,Manual,First Owner
+Hyundai Santro,2019.0,542710,33937.0,Diesel, Trustmark Dealer ,Manual,First Owner
+Chevrolet Cruze,2003.0,50000,148325.0,Diesel,Dealer,Automatic,First Owner
+Hyundai Verna,2014.0,191130,75974.0,Diesel,Individual, Manual ,Third Owner
+Maruti Wagon R,2016.0,268550,46611.0,Petrol,DEALER,Manual,First Owner
+Honda WR-V,2008.0,101050,118518.0,Petrol,Individual,Manual,Second Owner
+Hyundai i10,2018.0,495843,63893.0,Petrol,Individual,Manual,First Owner
+Toyota Glanza,2016.0,547537,37879.0,Diesel,DEALER,Manual,Second Owner
+Tata Altroz,,198642,76200.0,Diesel,Individual,Manual,First Owner
+Maruti Swift,2003.0,50000,,Diesel,Individual,Manual,First Owner
+Ford Endeavour,,216139,66279.0,DIESEL,Dealer,Manual,First Owner
+Maruti Alto,2009.0,85240,112792.0,petrol,DEALER,manual,First Owner
+Hyundai Venue,2011.0,159905,82324.0,Petrol,Dealer,manual,First Owner
+Honda WR-V,2013.0,195177,73129.0,,Dealer,Manual,Third Owner
+Hyundai i20,2003.0,50000,183648.0,Petrol,dealer,Manual,First Owner
+Tata Altroz,2004.0,50000,143416.0,Petrol,Individual,manual,Second Owner
+Maruti Baleno,2006.0,50000,150064.0,PETROL,Individual,manual,Second Owner
+Maruti Alto,2006.0,51382,119901.0,Petrol,Individual,MANUAL,First Owner
+Maruti Wagon R,2015.0,241152,66019.0,Petrol,Dealer,Manual,First Owner
+Ford Figo,2020.0,635349,19138.0,Petrol,Dealer,Manual,First Owner
+Skoda Octavia,2019.0,703835,12401.0,Petrol,Individual,Automatic,Third Owner
+Renault Triber,2016.0,272953,42293.0,diesel,Dealer,Manual,First Owner
+Tata Altroz,2016.0,323941,50810.0,Petrol,Individual,Manual,First Owner
+Mahindra XUV500,2011.0,212148,90517.0,Diesel,Individual,Manual,First Owner
+Chevrolet Beat,2018.0,274762,33871.0,Petrol,Individual,Manual,Second Owner
+Maruti Swift,2016.0,214964,44856.0,Petrol,Individual,MANUAL,Fourth & Above Owner
+Mahindra Bolero,2009.0,137152,118782.0, Petrol ,INDIVIDUAL,Automatic,First Owner
+Hyundai Santro,2011.0,132230,93034.0,Petrol,Dealer,Manual,Second Owner
+Maruti Dzire,2013.0,141560,88032.0,Diesel,Dealer,Manual,Second Owner
+Hyundai i10,2016.0,348045,57775.0,Diesel,individual, Manual ,First Owner
+Toyota Glanza,2011.0,240251,109888.0,petrol,INDIVIDUAL,Manual,First Owner
+Hyundai i20,2020.0,490016,27501.0,petrol,Individual,Manual,Second Owner
+Renault Kwid,2005.0,50000,154834.0,Diesel,Dealer, Manual ,First Owner
+Maruti Alto,2010.0,99132,88977.0,,Individual,Automatic,Second Owner
+Maruti Alto,2014.0,241991,78871.0,Diesel,INDIVIDUAL,automatic,First Owner
+Hyundai i20,2005.0,50000,160442.0,cng,DEALER,Manual,Second Owner
+Hyundai Verna,2003.0,50000,154804.0,petrol,Individual,manual,Third Owner
+Maruti Alto,2012.0,148895,89539.0,Petrol,Individual,MANUAL,First Owner
+Toyota Glanza,2010.0,202187,99055.0, Diesel ,Trustmark Dealer,Manual,First Owner
+Skoda Superb,2003.0,56549,177751.0,Petrol,Individual,Manual,First Owner
+Maruti Dzire,2010.0,88126,119558.0,Petrol,Dealer,manual,Second Owner
+Renault Kwid,2017.0,256239,73176.0,Petrol,Dealer,Manual,Second Owner
+Hyundai Creta,2003.0,50000,169389.0,Petrol,Individual,Manual,Second Owner
+Honda City,2013.0,284778,60260.0,petrol,Dealer,Automatic,First Owner
+Hyundai i10,2003.0,50000,154351.0,Diesel,Individual,Manual,First Owner
+Volkswagen Polo,2008.0,80609,146211.0,DIESEL,Individual,Manual,Second Owner
+Maruti Alto,2004.0,50000,151870.0,petrol,trustmark dealer,MANUAL,First Owner
+Ford Figo,2006.0,61378,127970.0,Diesel,Individual,manual,Fourth & Above Owner
+Ford EcoSport,2014.0,267643,75067.0,DIESEL,Dealer,Manual,First Owner
+Maruti Swift,2005.0,50000,128052.0,cng,Individual,Automatic,Second Owner
+Mahindra Thar,2003.0,50000,141213.0,petrol,Individual,manual,Second Owner
+Tata Tiago,2008.0,74209,122986.0,Diesel,Dealer,Manual,Third Owner
+Toyota Innova,2009.0,203763,129724.0,Diesel,Dealer,Automatic,First Owner
+Hyundai Creta,2014.0,273122,57709.0,Petrol,Dealer,Manual,First Owner
+Tata Harrier,2020.0,575543,25365.0,petrol,individual,Manual,First Owner
+Tata Nexon,2012.0,148900,94052.0,petrol,Dealer,manual,First Owner
+Volkswagen Ameo,2004.0,50000,166899.0,PETROL,individual,Manual,First Owner
+Toyota Innova,2019.0,810976,14866.0,Diesel,INDIVIDUAL,Automatic,Third Owner
+Tata Tiago,2008.0,93249,108122.0,,Individual,Manual,First Owner
+Mahindra XUV500,2006.0,69506,127117.0,DIESEL,individual,manual,First Owner
+Honda WR-V,2016.0,408559,42705.0,Petrol,Individual,Manual,First Owner
+Maruti Swift,2008.0,87765,93513.0,Diesel,Dealer,Manual,First Owner
+Maruti Wagon R,2009.0,72377,104802.0,LPG,DEALER,Manual,First Owner
+BMW 5 Series,2008.0,493781,126000.0,Petrol,Individual,automatic,Second Owner
+Toyota Glanza,2014.0,354801,62946.0,CNG,Dealer,manual,First Owner
+Hyundai i20,2005.0,57106,127200.0,Diesel,dealer,Manual,First Owner
+Ford Figo,2016.0,314979,57329.0,DIESEL,individual,Manual,First Owner
+Skoda Superb,,371324,63854.0,CNG,Individual,Manual,First Owner
+Ford Figo,2003.0,50000,149917.0,PETROL,Individual,MANUAL,First Owner
+Honda Amaze,2016.0,360478,60009.0,Diesel,Individual, Manual ,First Owner
+Tata Tiago,2019.0,360814,39944.0,Petrol,Dealer,Manual,Fourth & Above Owner
+Maruti Dzire,2016.0,236401,45999.0,Petrol,Dealer,manual,Second Owner
+Honda WR-V,2010.0,148296,117988.0,Petrol,Dealer,Manual,First Owner
+Volkswagen Ameo,2008.0,87693,133260.0,Petrol,Trustmark Dealer,MANUAL,First Owner
+Tata Altroz,2014.0,219465,64054.0,petrol,Dealer,MANUAL,Second Owner
+Mahindra XUV500,2014.0,295212,61611.0,petrol,INDIVIDUAL,Manual,First Owner
+Maruti Wagon R,2020.0,462571,54333.0,Petrol,Individual,Manual,First Owner
+Mahindra Scorpio,2010.0,167810,105995.0,Diesel,trustmark dealer,automatic,First Owner
+Volkswagen Polo,2010.0,155046,104495.0,Diesel,Individual,Manual,First Owner
+Maruti Wagon R,2017.0,270229,51229.0,Petrol,Individual,MANUAL,Third Owner
+Toyota Glanza,2016.0,648766,56602.0,Diesel,Dealer,Manual,First Owner
+Maruti Ertiga,2020.0,550688,13206.0,Diesel,Individual,Manual,First Owner
+Hyundai Santro,2010.0,120948,100892.0,Diesel,INDIVIDUAL,Manual,First Owner
+Maruti Ertiga,2016.0,280846,56924.0,Diesel,Dealer, Automatic ,First Owner
+Maruti Alto,2012.0,136858,93646.0,Petrol, Trustmark Dealer ,Manual,First Owner
+Hyundai Creta,2005.0,58647,105566.0,PETROL,Dealer,manual,First Owner
+Hyundai Santro,2007.0,78149,131843.0,diesel,Individual,Manual,Second Owner
+Hyundai Creta,2009.0,106803,105131.0,petrol,INDIVIDUAL,MANUAL,First Owner
+Toyota Innova,2012.0,319568,88574.0,LPG,individual,Automatic,Second Owner
+Toyota Innova,2015.0,512339,69050.0, Petrol ,Individual,AUTOMATIC,First Owner
+Tata Nexon,2005.0,51853,146845.0,Diesel,Individual,Manual,First Owner
+Toyota Etios,2020.0,999996,17001.0,Diesel,individual,Manual,First Owner
+Honda WR-V,2016.0,357187,44615.0,Diesel,Dealer,manual,First Owner
+Honda Jazz,2005.0,64222,131541.0,Petrol,Individual,manual,First Owner
+Tata Harrier,2012.0,154592,65919.0,Petrol,Individual,Manual,First Owner
+Maruti Wagon R,2009.0,106254,106952.0,Diesel,Dealer,Automatic,First Owner
+Tata Altroz,2018.0,397928,46139.0,Petrol,Trustmark Dealer,Manual,First Owner
+Maruti Baleno,2006.0,62193,126406.0,diesel,Dealer,Manual,First Owner
+Mahindra Bolero,2007.0,89141,128869.0,CNG,Dealer,Manual,First Owner
+Hyundai i10,2017.0,375456,25222.0,Petrol,Individual,manual,First Owner
+Mahindra XUV500,2004.0,68775,148786.0,Petrol,Dealer,Manual,First Owner
+Maruti Alto,2013.0,166496,84267.0,CNG,Dealer,Manual,First Owner
+Mahindra Scorpio,2010.0,182891,88649.0,Diesel,individual,Manual,First Owner
+Maruti Alto,2015.0,162367,79934.0,Diesel,Individual,Manual,Fourth & Above Owner
+Renault Triber,2004.0,50000,139157.0,Petrol,Individual,manual,Second Owner
+Mahindra XUV500,2013.0,280750,69102.0,CNG,Individual,automatic,Second Owner
+Mahindra XUV500,2017.0,434629,46463.0,Diesel,Dealer,Manual,Second Owner
+Hyundai Santro,2003.0,50000,161146.0,Petrol,Dealer,Manual,First Owner
+Hyundai Verna,2009.0,112586,100634.0,Petrol,individual,Manual,First Owner
+Tata Tiago,2007.0,77861,137789.0,Diesel,Individual,manual,First Owner
+Ford EcoSport,2006.0,76125,146584.0,Petrol,Dealer,automatic,First Owner
+Honda City,2012.0,189737,,petrol,Individual,Manual,First Owner
+Ford Figo,2017.0,386553,23632.0,Diesel,Dealer,Manual,Second Owner
+Renault Kwid,2009.0,84062,100155.0,Petrol,Individual,Manual,Second Owner
+Skoda Superb,2010.0,201395,112386.0,Petrol,Dealer,manual,First Owner
+Hyundai Santro,2020.0,677211,25565.0,Diesel,Individual,Manual,First Owner
+Skoda Superb,2012.0,220212,77611.0,Petrol,Individual,Automatic,First Owner
+Hyundai i20,2012.0,173047,90452.0,Diesel,Dealer,Manual,First Owner
+Honda Jazz,2007.0,87715,123080.0,Petrol,Individual,Manual,First Owner
+Honda WR-V,2011.0,210866,77126.0,Petrol,Trustmark Dealer,Manual,First Owner
+Maruti Alto,2013.0,142744,95696.0, Petrol ,individual,Manual,Second Owner
+Skoda Superb,2018.0,526873,29852.0,PETROL,Individual,Manual,Second Owner
+Hyundai Creta,2007.0,62173,124527.0,LPG,individual,Automatic,Third Owner
+Maruti Alto,2014.0,211157,69353.0,lpg,Individual,Automatic,First Owner
+Maruti Alto,2015.0,226083,71814.0,Diesel,Individual,Automatic,Third Owner
+Toyota Etios,2018.0,724168,29620.0,Petrol,DEALER,Manual,Third Owner
+Renault Duster,2012.0,134626,93522.0,diesel,Dealer,manual,First Owner
+Maruti Dzire,2016.0,266211,62900.0,Diesel,Dealer,manual,First Owner
+Hyundai Venue,2003.0,50000,156898.0,Diesel,Individual,manual,First Owner
+Hyundai Verna,2003.0,51829,158921.0,Diesel,Trustmark Dealer,Automatic,First Owner
+Maruti Wagon R,2008.0,70053,118210.0,Petrol,Dealer,Manual,First Owner
+Chevrolet Spark,2019.0,370143,24276.0,Petrol,Individual,Manual,First Owner
+Hyundai i10,2016.0,314956,45205.0,petrol,Individual,Manual,Second Owner
+Maruti Ertiga,2003.0,50000,165796.0,Diesel,Individual,Manual,Second Owner
+Renault Kwid,2006.0,50000,143390.0,CNG,Individual,Manual,First Owner
+Honda Amaze,2006.0,78549,140725.0,Diesel,Dealer,Manual,First Owner
+Tata Nexon,2004.0,50000,162273.0,Petrol,Trustmark Dealer,Manual,First Owner
+Maruti Dzire,2016.0,288878,69030.0,petrol,Dealer,AUTOMATIC,First Owner
+Maruti Ertiga,2015.0,233109,53986.0,PETROL,Individual,Manual,First Owner
+BMW 3 Series,2008.0,519258,133947.0,Petrol,INDIVIDUAL,Automatic,First Owner
+Audi A6,2010.0,539732,107160.0,Petrol, Individual ,manual,Fourth & Above Owner
+Hyundai Santro,2020.0,635414,18156.0,Diesel,Individual,Manual,First Owner
+Maruti Alto,2007.0,61776,136662.0,,Individual,MANUAL,First Owner
+Renault Triber,2009.0,80364,113884.0,Petrol,Dealer,manual,First Owner
+Maruti Alto,2010.0,124223,103045.0, Diesel ,Individual,MANUAL,First Owner
+Maruti Ertiga,2011.0,128842,94316.0,,Individual,Manual,First Owner
+BMW X1,2017.0,1854685,40629.0, Diesel ,Individual, Manual ,First Owner
+Hyundai Creta,2018.0,433983,38212.0,Petrol,Trustmark Dealer,Manual,First Owner
+Volkswagen Ameo,2018.0,392450,70243.0,Petrol,Individual,Manual,Second Owner
+Volkswagen Ameo,2018.0,397704,47572.0,CNG, Individual ,Manual,First Owner
+Hyundai Verna,2007.0,70022,136207.0,Petrol,Dealer,MANUAL,First Owner
+Ford EcoSport,2008.0,105597,107846.0,petrol,Individual,manual,First Owner
+Maruti Wagon R,2014.0,209697,93349.0,Diesel,Individual,Manual,First Owner
+Hyundai i20,2005.0,59679,152085.0,Petrol,Individual,Manual,First Owner
+Maruti Swift,2010.0,88800,114759.0, Diesel ,Individual,MANUAL,Second Owner
+Hyundai i10,2020.0,619457,23361.0,PETROL,Individual,Manual,First Owner
+Volkswagen Polo,2020.0,661900,500.0,Diesel,Individual,MANUAL,First Owner
+Honda Amaze,2020.0,724860,,Petrol,Individual,Automatic,Second Owner
+Tata Nexon,2011.0,132422,79380.0,Petrol,Individual,Manual,First Owner
+Mahindra Scorpio,2013.0,235007,81975.0,Petrol,Individual,MANUAL,Second Owner
+Toyota Glanza,2016.0,648766,56602.0,Diesel,Dealer,Manual,First Owner
+Tata Tiago,2005.0,66212,133889.0,Diesel,Individual, Automatic ,First Owner
+Honda Jazz,2018.0,471929,18689.0,Petrol,Trustmark Dealer,Manual,Second Owner
+Hyundai i10,2007.0,76743,144997.0,Petrol,Individual,Manual,Second Owner
+Maruti Swift,2018.0,410297,41131.0,Diesel,Individual,Manual,First Owner
+Volkswagen Ameo,2020.0,638194,21520.0,Diesel,Dealer,Manual,Second Owner
+Maruti Alto,2013.0,176205,65835.0,Petrol,Individual,Manual,First Owner
+Hyundai i10,2003.0,50515,139776.0,diesel,DEALER,Manual,First Owner
+Honda City,2014.0,269707,88548.0,CNG,Individual,Manual,First Owner
+Mercedes-Benz C-Class,2012.0,1173609,97402.0,Petrol,Individual,Automatic,First Owner
+Tata Altroz,2010.0,92964,104534.0,Diesel,Dealer,Manual,Fourth & Above Owner
+Tata Altroz,2016.0,319461,66186.0,petrol,Dealer,AUTOMATIC,Second Owner
+Mahindra Scorpio,2006.0,80540,131838.0,Diesel,Individual,Manual,First Owner
+Maruti Alto,2020.0,435375,11049.0,Petrol,Individual,Manual,First Owner
+Maruti Swift,2011.0,115083,96834.0,Petrol,Individual,Manual,Second Owner
+Hyundai i10,2004.0,50000,165550.0,,Individual,Manual,Second Owner
+Volkswagen Polo,2013.0,240254,83476.0,Diesel,individual,Automatic,First Owner
+Toyota Fortuner,2004.0,80924,,diesel,Dealer,MANUAL,First Owner
+Hyundai Creta,2015.0,274088,57349.0,petrol,Dealer,Manual,First Owner
+Mahindra XUV500,2012.0,217893,,Petrol,Individual,MANUAL,First Owner
+Skoda Superb,2010.0,143732,117644.0,DIESEL,INDIVIDUAL,MANUAL,Third Owner
+Tata Nexon,2004.0,50000,145573.0,petrol,DEALER,Manual,First Owner
+Mahindra Thar,2017.0,459813,60594.0,Petrol,Dealer,Manual,First Owner
+Skoda Rapid,2010.0,192060,,Diesel,Individual,Manual,First Owner
+Chevrolet Beat,2016.0,287199,55040.0,Diesel,Individual,Manual,First Owner
+Ford EcoSport,2006.0,77505,146673.0,Diesel,Individual,automatic,Second Owner
+Toyota Etios,2015.0,400482,67384.0,PETROL,Individual, Manual ,Third Owner
+Tata Harrier,2017.0,442551,49967.0,Diesel,Individual,Automatic,First Owner
+Honda Jazz,2013.0,204562,74563.0,Diesel,Trustmark Dealer,Manual,Third Owner
+Maruti Wagon R,2019.0,429217,15014.0, Petrol ,INDIVIDUAL,MANUAL,First Owner
+Tata Tiago,2003.0,50000,163255.0,CNG,Individual,manual,First Owner
+Hyundai i20,2012.0,175091,88364.0,CNG,Individual,MANUAL,First Owner
+Honda Amaze,2008.0,105291,125005.0,DIESEL,individual,Manual,Second Owner
+Skoda Octavia,2017.0,610757,23327.0,Petrol,Individual,AUTOMATIC,First Owner
+Honda Jazz,2016.0,343219,37031.0,Petrol, Individual ,Manual,First Owner
+Honda Jazz,2007.0,106803,,Diesel,INDIVIDUAL,Manual,First Owner
+Honda Jazz,2007.0,82347,134567.0,PETROL,,Manual,First Owner
+Hyundai Creta,2005.0,52252,135466.0,DIESEL,Individual,manual,Third Owner
+Toyota Glanza,2015.0,496001,54256.0,petrol,Trustmark Dealer,Manual,First Owner
+Ford EcoSport,2017.0,434650,46085.0,Petrol,Individual,Manual,First Owner
+Toyota Innova,2011.0,255081,123922.0,Diesel,Dealer,manual,First Owner
+Hyundai Santro,2013.0,204730,98110.0,Petrol,Dealer,Manual,First Owner
+Mahindra XUV500,2014.0,283971,63547.0,Petrol,INDIVIDUAL,Manual,First Owner
+Maruti Baleno,2016.0,300799,49236.0,PETROL,Individual,Manual,First Owner
+Skoda Superb,2014.0,271030,54231.0,Petrol,Dealer,manual,Third Owner
+Ford EcoSport,2007.0,77767,122673.0,DIESEL,Individual,Manual,Fourth & Above Owner
+Mahindra Bolero,2010.0,161841,,Petrol,Individual,Automatic,Second Owner
+Mahindra Bolero,2015.0,445512,49655.0,PETROL,Dealer,automatic,First Owner
+Hyundai Verna,2008.0,87470,114627.0,CNG,Individual,manual,Second Owner
+Chevrolet Beat,2009.0,60834,107039.0,Diesel,Individual,manual,Second Owner
+Toyota Glanza,2020.0,1044739,23671.0,Petrol,dealer,MANUAL,First Owner
+Mahindra Scorpio,2013.0,254819,97351.0,petrol,Dealer,Manual,First Owner
+Maruti Baleno,2020.0,415601,37190.0,Petrol,INDIVIDUAL,Automatic,Fourth & Above Owner
+Maruti Ertiga,,69092,106462.0,Petrol,INDIVIDUAL, Manual ,Second Owner
+Honda Jazz,2009.0,132037,126077.0,Diesel,trustmark dealer,Manual,First Owner
+Hyundai Venue,2013.0,188025,81792.0,Petrol,Dealer,Manual,Second Owner
+Skoda Octavia,2005.0,74676,132581.0,Petrol,individual,Manual,Second Owner
+Honda City,2004.0,50000,174311.0,petrol,Individual,Manual,Second Owner
+Maruti Alto,2016.0,237265,47062.0,Petrol,Individual,Automatic,Third Owner
+Tata Harrier,2006.0,60599,144018.0, Diesel ,Individual,MANUAL,Second Owner
+Volkswagen Ameo,2011.0,154855,87652.0,Petrol,Trustmark Dealer,Automatic,Third Owner
+Honda City,2010.0,166190,,Petrol,Individual,Manual,First Owner
+Audi Q3,2015.0,1196519,50341.0,Petrol,individual,Automatic,Fourth & Above Owner
+Hyundai i20,2017.0,441402,66534.0,Petrol,Individual,Manual,First Owner
+Renault Kwid,2003.0,50000,149132.0,Diesel,individual,Manual,Second Owner
+Toyota Innova,2020.0,984141,27264.0,Petrol,DEALER,Manual,Third Owner
+Mahindra Thar,2005.0,71342,123463.0,petrol,INDIVIDUAL,manual,First Owner
+Maruti Ertiga,2004.0,50000,145081.0,Diesel,Individual,MANUAL,First Owner
+Maruti Alto,2013.0,153793,55480.0,Petrol,individual,Manual,Second Owner
+Honda Amaze,2005.0,60070,,Diesel,DEALER,manual,Second Owner
+Chevrolet Cruze,2016.0,187821,60637.0,diesel,Dealer,Manual,Fourth & Above Owner
+Toyota Etios,2003.0,56869,155662.0,petrol,Trustmark Dealer,Manual,Third Owner
+Chevrolet Beat,2014.0,152034,59790.0,CNG,Dealer,Manual,First Owner
+Chevrolet Spark,2016.0,221366,49712.0, Diesel ,Individual,Manual,Second Owner
+Hyundai Verna,2017.0,397465,55543.0,petrol,Individual,Manual,First Owner
+Chevrolet Cruze,2015.0,141012,70274.0,Petrol,, Manual ,Third Owner
+Hyundai Creta,2010.0,126644,101010.0,Petrol,Individual,Manual,First Owner
+Maruti Baleno,2003.0,50000,179087.0,LPG,DEALER,Automatic,First Owner
+Tata Tiago,2014.0,160616,60312.0,Petrol,individual,manual,Fourth & Above Owner
+Ford EcoSport,2019.0,454798,34022.0,LPG,individual,Manual,First Owner
+Mahindra Thar,2018.0,640905,34032.0,PETROL,Individual,manual,First Owner
+Tata Nexon,2013.0,185637,78133.0,Petrol,Dealer,Automatic,Second Owner
+Ford Endeavour,2008.0,113184,140611.0,petrol,Dealer,Automatic,First Owner
+Maruti Alto,2017.0,383443,43270.0,CNG,Dealer,Automatic,First Owner
+Hyundai Verna,2007.0,82175,114203.0,Petrol,Dealer,Manual,First Owner
+Hyundai Venue,2010.0,175869,85017.0,petrol,Dealer,Automatic,First Owner
+Toyota Glanza,2018.0,654889,42064.0,Petrol,INDIVIDUAL,manual,Second Owner
+Renault Kwid,2018.0,299829,56341.0,petrol,Individual,Manual,Second Owner
+Maruti Dzire,2010.0,101638,122365.0,CNG,Individual,Manual,First Owner
+Honda Amaze,2016.0,357549,47048.0,PETROL,Individual,MANUAL,First Owner
+Hyundai i20,2012.0,139717,107820.0,Petrol,Dealer,Manual,Second Owner
+Toyota Fortuner,2003.0,53472,179883.0,CNG,Individual,Manual,First Owner
+Toyota Fortuner,2011.0,270357,75331.0,Diesel,Individual,Manual,First Owner
+Hyundai Creta,2005.0,57730,160247.0,Diesel,Individual,Manual,Second Owner
+Tata Altroz,2010.0,112856,108866.0,Petrol,Individual,Manual,First Owner
+Hyundai i20,2020.0,592470,23054.0,petrol,INDIVIDUAL,Manual,Second Owner
+Maruti Ertiga,2008.0,68790,99861.0,Petrol,Individual,manual,First Owner
+Tata Tiago,2017.0,404774,61692.0,diesel,INDIVIDUAL,Manual,First Owner
+Maruti Baleno,2020.0,499404,40272.0, Petrol ,DEALER,Manual,First Owner
+Mahindra XUV500,2014.0,287343,64991.0,DIESEL, Individual ,manual,First Owner
+Mahindra Thar,2020.0,739490,13078.0,Petrol,Individual,MANUAL,Second Owner
+Hyundai i20,2007.0,87007,125442.0,,Trustmark Dealer,Manual,First Owner
+Toyota Etios,2018.0,689743,39815.0,Diesel,individual,MANUAL,First Owner
+Hyundai i20,2013.0,169929,95443.0,petrol,Individual,Manual,Second Owner
+Honda Amaze,2013.0,214373,87990.0,Diesel,dealer,Manual,First Owner
+Toyota Etios,2019.0,866558,26416.0,petrol,TRUSTMARK DEALER,Manual,First Owner
+Toyota Glanza,2013.0,298240,73342.0,Petrol,Individual,manual,Second Owner
+Tata Harrier,2012.0,155529,85032.0,Petrol,Individual,manual,First Owner
+Tata Altroz,2009.0,94674,125510.0,CNG,Individual,manual,First Owner
+Hyundai i20,2005.0,59679,152085.0,,Individual,Manual,First Owner
+Toyota Etios,2010.0,199490,88069.0,Diesel,Dealer,Manual,Second Owner
+Audi A4,2007.0,540231,124366.0,Petrol,INDIVIDUAL,Automatic,First Owner
+Maruti Wagon R,2006.0,61136,129069.0,Petrol,Trustmark Dealer,manual,First Owner
+Tata Tiago,2004.0,50000,155606.0, Diesel ,TRUSTMARK DEALER,manual,Second Owner
+Maruti Baleno,2005.0,50000,145930.0,Diesel,Dealer,Manual,Third Owner
+Hyundai Santro,2020.0,612222,31476.0,petrol,Individual,manual,First Owner
+Volkswagen Vento,2019.0,570675,27716.0,diesel,Individual,Manual,First Owner
+Hyundai i10,2016.0,419816,31864.0,Petrol,DEALER,Automatic,First Owner
+Mercedes-Benz C-Class,2016.0,1854599,50226.0,PETROL,dealer,Manual,First Owner
+Ford Endeavour,2010.0,119877,103941.0,Petrol,Individual,Manual,Second Owner
+Toyota Etios,2011.0,201094,75895.0,CNG,individual,Manual,Third Owner
+Maruti Alto,2019.0,409827,47351.0,DIESEL,Dealer,Manual,Second Owner
+Maruti Wagon R,2006.0,51826,149312.0,Diesel,Individual,Manual,Third Owner
+Hyundai Venue,2014.0,194211,71089.0,CNG,Dealer,Manual,Second Owner
+Maruti Swift,,200097,59368.0,Diesel,Individual,Manual,Third Owner
+Toyota Innova,2003.0,59258,142655.0,Petrol,Dealer,Manual,First Owner
+Skoda Octavia,2020.0,1039118,16280.0,Diesel,Individual,manual,First Owner
+Renault Triber,2007.0,58370,119027.0,PETROL,Dealer,Manual,First Owner
+Volkswagen Polo,2008.0,88849,115002.0,Petrol,Dealer,Manual,Third Owner
+Maruti Dzire,2012.0,141761,89713.0,petrol,Dealer,Manual,First Owner
+Hyundai i10,2006.0,68876,134623.0,Petrol,INDIVIDUAL,Automatic,First Owner
+Hyundai Creta,2015.0,259961,83150.0,diesel,dealer,Manual,Second Owner
+Mahindra Scorpio,2010.0,159896,106705.0,Diesel,trustmark dealer,manual,First Owner
+Mercedes-Benz E-Class,2016.0,1820679,48855.0,Petrol,dealer,Manual,Second Owner
+Hyundai i10,2011.0,140662,87495.0,Petrol,trustmark dealer,Manual,First Owner
+Volkswagen Vento,2008.0,94834,117435.0,Petrol,Dealer,Manual,First Owner
+Maruti Dzire,2010.0,113049,83823.0,Diesel, Individual ,Manual,First Owner
+Maruti Alto,2006.0,57084,138286.0,petrol,Individual,Manual,First Owner
+Volkswagen Vento,2004.0,52497,164055.0,Petrol,Individual,Automatic,Third Owner
+Ford Endeavour,2006.0,72614,128369.0,Petrol,Dealer,Manual,First Owner
+Hyundai Verna,2009.0,95351,102680.0,cng,Individual,Manual,Second Owner
+Ford Endeavour,2014.0,295872,70993.0,petrol,Individual,Automatic,First Owner
+Maruti Swift,2019.0,327164,46958.0,Petrol,Individual,Manual,Second Owner
+Toyota Etios,2003.0,61795,160293.0,Diesel,Dealer,Manual,Second Owner
+Honda Amaze,2009.0,114060,99511.0,Petrol,Trustmark Dealer,Manual,Second Owner
+Maruti Wagon R,2004.0,50000,158636.0,Diesel,Individual,manual,First Owner
+Maruti Ertiga,2007.0,69313,122611.0,Diesel,Dealer,MANUAL,Second Owner
+Maruti Wagon R,2012.0,142074,78409.0,Petrol,Individual,manual,First Owner
+Honda WR-V,2003.0,50451,161678.0,petrol,Individual,Manual,First Owner
+Maruti Baleno,2014.0,165101,66019.0,Diesel,dealer,Manual,First Owner
+Hyundai i20,2009.0,111661,93213.0, CNG ,Dealer,Manual,First Owner
+Ford EcoSport,2015.0,267844,79435.0,petrol,Dealer,Manual,Second Owner
+Hyundai Santro,2009.0,98331,122996.0,petrol,Dealer,Manual,First Owner
+Honda City,2013.0,206112,73260.0,Petrol,individual, Manual ,Third Owner
+Mahindra Bolero,2006.0,97182,124426.0,diesel,Individual,manual,First Owner
+Honda Amaze,2008.0,90889,121278.0,Diesel,Individual,Manual,Second Owner
+Ford Endeavour,2012.0,197002,121289.0,Diesel,Individual,manual,First Owner
+Toyota Glanza,2003.0,68039,162737.0,Diesel,Individual,manual,First Owner
+BMW X1,2010.0,550416,113174.0,petrol,dealer,Manual,First Owner
+Renault Kwid,2016.0,303416,68317.0,Diesel,Individual,Automatic,First Owner
+Maruti Alto,2012.0,150156,96846.0,Petrol,Dealer, Manual ,First Owner
+Renault Duster,2010.0,96133,108018.0,PETROL,Individual,Manual,First Owner
+Maruti Dzire,2015.0,242602,51682.0,Diesel,Individual,Manual,First Owner
+BMW X1,2010.0,730128,93725.0,CNG,DEALER,Automatic,First Owner
+Mahindra Scorpio,2006.0,76256,143419.0, Petrol ,Individual,Manual,First Owner
+Hyundai i20,2015.0,352814,62971.0,Diesel,INDIVIDUAL,MANUAL,First Owner
+Mahindra Bolero,2016.0,416812,60662.0,Petrol,DEALER,Automatic,Third Owner
+Chevrolet Beat,2020.0,405435,20468.0,Petrol,Individual,Manual,First Owner
+Toyota Glanza,2009.0,204359,95717.0,Diesel, Individual ,Manual,First Owner
+Mahindra Thar,2018.0,495601,39466.0,Petrol,individual,Manual,Second Owner
+Maruti Ertiga,2006.0,53065,113059.0,Diesel,DEALER,Manual,Third Owner
+Ford Figo,2020.0,747829,35747.0,diesel,dealer,Manual,Second Owner
+Volkswagen Ameo,2017.0,470703,36060.0,Diesel,Dealer,Automatic,First Owner
+Tata Nexon,2016.0,336488,54241.0, Diesel ,Individual,Manual,First Owner
+Renault Kwid,2019.0,372372,27921.0,cng,Individual,manual,First Owner
+Hyundai Creta,2004.0,50000,150859.0,LPG,Dealer,Manual,Second Owner
+Maruti Swift,2013.0,160916,85896.0,petrol,Individual,Manual,First Owner
+Maruti Ertiga,2010.0,104229,88418.0,PETROL,Dealer,Manual,Second Owner
+BMW X1,2010.0,720399,87637.0, Petrol ,Dealer,Automatic,First Owner
+Honda City,2017.0,444784,48400.0,Diesel,Individual,MANUAL,Second Owner
+Tata Nexon,2015.0,310424,66932.0,Diesel,DEALER,Manual,First Owner
+Honda Amaze,2006.0,74958,129958.0,Diesel,Individual,Manual,Second Owner
+Honda WR-V,2007.0,88005,139791.0,Petrol,individual,manual,First Owner
+Ford EcoSport,2005.0,74908,149379.0,Petrol,Individual,Automatic,First Owner
+Ford EcoSport,2011.0,83620,99594.0,PETROL,individual,Manual,Fourth & Above Owner
+Maruti Dzire,2005.0,50000,140180.0,Diesel,trustmark dealer,Manual,First Owner
+Maruti Baleno,2006.0,55536,128534.0,CNG,INDIVIDUAL,Manual,First Owner
+Maruti Baleno,2008.0,88659,107672.0,Diesel,Dealer,Manual,First Owner
+Toyota Etios,2015.0,402217,62515.0,Diesel,Dealer,manual,First Owner
+Maruti Ertiga,2013.0,191277,87219.0,Petrol,dealer,automatic,First Owner
+Hyundai Santro,2006.0,73407,138154.0,petrol,individual,Manual,First Owner
+Maruti Swift,2008.0,73023,132112.0, Petrol ,Dealer,Manual,Second Owner
+Tata Nexon,2009.0,104697,115669.0,Petrol,Individual,Manual,First Owner
+Maruti Alto,2010.0,104522,102892.0,Petrol, Individual ,Manual,First Owner
+Maruti Wagon R,2017.0,324411,31731.0,Petrol,Individual,manual,First Owner
+Skoda Superb,2009.0,143271,113175.0,Diesel,individual,manual,First Owner
+Ford EcoSport,2007.0,98871,123321.0,Diesel,individual,Automatic,First Owner
+Maruti Ertiga,2016.0,314174,52522.0,CNG,Individual,Automatic,First Owner
+Toyota Etios,2016.0,640457,53521.0,Petrol,Individual,Automatic,First Owner
+Toyota Innova,2020.0,949723,26049.0,Petrol,Dealer,Manual,First Owner
+BMW 5 Series,2004.0,276381,155296.0,Diesel,Dealer,AUTOMATIC,First Owner
+Tata Altroz,2004.0,50000,129824.0,Petrol,Individual,Manual,First Owner
+Ford EcoSport,2004.0,53782,143833.0,Diesel,INDIVIDUAL,Manual,Third Owner
+Maruti Ertiga,2006.0,63305,134291.0,Petrol,Individual,manual,First Owner
+Hyundai Venue,2015.0,258904,61451.0,DIESEL,Individual,Manual,Second Owner
+Maruti Ertiga,2004.0,50000,179750.0,Petrol,Dealer, Manual ,Second Owner
+Maruti Alto,2018.0,326099,36773.0,Petrol,Individual, Manual ,First Owner
+Chevrolet Beat,2016.0,179175,58679.0,Petrol,Individual,Manual,Second Owner
+Renault Duster,2018.0,320088,36616.0,Petrol,Individual,manual,First Owner
+Toyota Glanza,2008.0,154445,107860.0,PETROL,Individual,manual,First Owner
+Renault Kwid,2003.0,50000,141915.0,Petrol,Individual,Manual,Second Owner
+Maruti Baleno,2007.0,63733,121891.0,CNG,DEALER,Manual,First Owner
+Honda WR-V,2014.0,272126,77343.0,CNG,Dealer,Manual,First Owner
+Maruti Dzire,2019.0,408691,18085.0,Petrol,Dealer,Manual,First Owner
+Honda Amaze,2008.0,103746,123448.0,Diesel,Dealer,Manual,First Owner
+Mercedes-Benz C-Class,2007.0,347162,116799.0,Petrol,Individual,Manual,Second Owner
+Honda Amaze,2020.0,695181,22282.0,Diesel,,Manual,First Owner
+Chevrolet Spark,2016.0,221366,49712.0, Diesel ,Individual,Manual,Second Owner
+Skoda Superb,2006.0,101133,138275.0,Diesel,Dealer,Manual,First Owner
+Toyota Etios,2019.0,868328,55184.0,Petrol, Individual ,Manual,First Owner
+Volkswagen Ameo,2015.0,243370,71691.0,Petrol,individual,Manual,First Owner
+Maruti Baleno,2005.0,50000,118194.0,Diesel,INDIVIDUAL,Manual,First Owner
+Hyundai Santro,2008.0,87274,127152.0,Petrol,individual,Manual,First Owner
+Mahindra Scorpio,2008.0,133847,110418.0,Diesel,Dealer,Manual,First Owner
+Maruti Baleno,2008.0,89672,96967.0,diesel,Individual,manual,First Owner
+Honda Amaze,2010.0,185968,100114.0,Diesel,individual,Automatic,First Owner
+Toyota Fortuner,2005.0,86618,141079.0,Petrol,individual,Manual,First Owner
+Hyundai i20,2003.0,50000,159624.0,diesel,Individual,Manual,First Owner
+Chevrolet Cruze,2013.0,147477,73378.0,CNG,Dealer,Manual,First Owner
+Honda Amaze,2006.0,66607,138900.0,Diesel, Individual ,Manual,Second Owner
+Skoda Octavia,2019.0,597367,30240.0,Petrol,Dealer,Manual,Second Owner
+Renault Kwid,2016.0,234036,54418.0,Petrol,individual,Manual,First Owner
+Maruti Swift,2005.0,54425,148076.0,CNG,Dealer,Automatic,First Owner
+Honda Jazz,2004.0,58132,157418.0,Petrol,Individual,Manual,First Owner
+Hyundai Creta,2015.0,256492,66784.0,PETROL,Trustmark Dealer,Manual,First Owner
+Chevrolet Cruze,2013.0,139895,85401.0,Petrol,Trustmark Dealer,MANUAL,First Owner
+Hyundai Verna,2018.0,411327,28517.0,Petrol,Individual,Manual,First Owner
+Hyundai Santro,2019.0,594473,29018.0,Diesel,INDIVIDUAL,Automatic,First Owner
+Renault Duster,2016.0,194723,67913.0,cng,Individual,Manual,Second Owner
+Hyundai Verna,2020.0,594746,24285.0,DIESEL,Trustmark Dealer,automatic,Third Owner
+Ford Endeavour,2006.0,73025,130101.0,Diesel,individual,manual,Second Owner
+Volkswagen Ameo,2020.0,638194,21520.0,Diesel,Dealer,Manual,Second Owner
+Hyundai Creta,2011.0,149341,104658.0,Petrol,dealer,Manual,First Owner
+Tata Altroz,2005.0,50000,153088.0,Petrol,Individual,manual,First Owner
+Chevrolet Beat,2016.0,195031,68514.0,Diesel,Individual,Manual,Second Owner
+Honda City,2004.0,50000,147959.0, Petrol ,Dealer,Manual,Second Owner
+Maruti Alto,2014.0,190404,57901.0,Petrol,Individual,Manual,Second Owner
+Maruti Baleno,2016.0,234816,73672.0,Petrol,Individual,MANUAL,Second Owner
+Honda City,2019.0,660052,24828.0,petrol,dealer, Manual ,Second Owner
+Maruti Ertiga,2012.0,139447,81920.0,Petrol,Dealer,Manual,First Owner
+Mahindra Bolero,2017.0,494317,43843.0,petrol,Individual,Automatic,Second Owner
+Maruti Alto,2007.0,57038,108234.0,Petrol,Individual,Manual,Second Owner
+Skoda Superb,2016.0,454571,57596.0,Petrol,Individual, Manual ,First Owner
+Honda City,2018.0,552475,40441.0,CNG,dealer,Manual,First Owner
+Volkswagen Ameo,2011.0,167899,108942.0,Diesel,Individual,Manual,First Owner
+Volkswagen Polo,2020.0,700309,1974.0,diesel,individual, Manual ,First Owner
+Ford EcoSport,2020.0,722973,34949.0,diesel,Dealer,Manual,First Owner
+Toyota Etios,2018.0,786488,63766.0,petrol,individual,MANUAL,First Owner
+Renault Triber,2008.0,72950,141204.0,Petrol,Individual,AUTOMATIC,First Owner
+Tata Nexon,2006.0,62664,127732.0,Petrol,dealer,MANUAL,First Owner
+Maruti Baleno,2017.0,365528,32227.0,petrol,Individual,manual,First Owner
+Renault Kwid,2005.0,50000,144095.0,Diesel,individual,Automatic,Second Owner
+Maruti Swift,2009.0,106194,121151.0,Petrol,INDIVIDUAL,Automatic,First Owner
+Mahindra XUV500,2008.0,127795,94227.0,Petrol,trustmark dealer,Automatic,First Owner
+Hyundai i10,2007.0,86138,137103.0,Diesel,Dealer,Automatic,First Owner
+Tata Tiago,2018.0,400555,35770.0,Diesel,individual,Manual,Third Owner
+Maruti Baleno,2012.0,137894,84170.0,Petrol,individual,Manual,First Owner
+Hyundai Santro,2018.0,471989,49749.0,petrol,Individual,Manual,First Owner
+Audi Q3,2014.0,1196309,,Diesel,Dealer,Manual,Second Owner
+Mercedes-Benz C-Class,2016.0,1854599,50226.0,PETROL,dealer,Manual,First Owner
+Hyundai Santro,2011.0,163871,90504.0,Diesel,Individual,Manual,Second Owner
+Volkswagen Ameo,2014.0,237682,80069.0,Diesel,individual,manual,Second Owner
+Mahindra XUV500,2009.0,114450,90526.0,Petrol,Individual,manual,First Owner
+Hyundai i10,2018.0,411055,20564.0,petrol,dealer, Manual ,First Owner
+Tata Harrier,2014.0,288251,42710.0,Diesel,Individual,Manual,First Owner
+Hyundai i20,2015.0,278699,72554.0,petrol,Individual,manual,Second Owner
+Maruti Swift,2019.0,554464,19359.0,Diesel,Individual,automatic,First Owner
+Hyundai Santro,2006.0,76942,144063.0,PETROL,Dealer,Automatic,First Owner
+Renault Triber,2012.0,121237,80080.0,lpg,individual,Manual,First Owner
+Maruti Wagon R,2012.0,139721,76817.0,diesel,INDIVIDUAL,Manual,First Owner
+Renault Triber,2012.0,105081,101950.0,Petrol,dealer,Manual,First Owner
+Toyota Fortuner,2015.0,499969,74972.0,,Trustmark Dealer,manual,First Owner
+Ford Endeavour,2013.0,194813,88123.0,Petrol,INDIVIDUAL,Manual,Third Owner
+Tata Harrier,2020.0,632028,31722.0,Diesel,Dealer,Manual,Second Owner
+Mahindra XUV500,2006.0,87323,124025.0,Petrol,Individual,manual,First Owner
+Maruti Dzire,2012.0,137732,88908.0,,Dealer,Manual,First Owner
+Audi A4,2003.0,211814,180326.0,Petrol,dealer,Manual,First Owner
+Maruti Baleno,2015.0,283645,59377.0,Diesel,Individual,automatic,First Owner
+Skoda Rapid,2010.0,158905,93199.0,Petrol,Individual,MANUAL,Second Owner
+Maruti Wagon R,2007.0,70389,128414.0,Diesel,dealer,manual,First Owner
+Chevrolet Cruze,2013.0,135425,86607.0,petrol,Dealer,Manual,First Owner
+Mahindra Thar,2005.0,55271,136719.0,Diesel,Individual,Manual,Second Owner
+Honda WR-V,2006.0,70262,134334.0,Diesel,Individual,Manual,First Owner
+Tata Tiago,2019.0,658966,13346.0,Diesel,INDIVIDUAL, Automatic ,First Owner
+Hyundai i20,2014.0,244932,69919.0, Petrol ,Dealer,Manual,First Owner
+Volkswagen Polo,2010.0,133024,103909.0,Petrol,Dealer,Manual,First Owner
+Maruti Ertiga,2011.0,101043,100610.0,Petrol,trustmark dealer,Manual,Second Owner
+Ford Endeavour,2015.0,298718,48630.0,Diesel,individual,manual,Second Owner
+Honda City,2018.0,483442,39530.0,Petrol,Dealer,manual,First Owner
+Tata Altroz,2020.0,562360,28613.0,CNG, Individual ,manual,First Owner
+Maruti Swift,2004.0,50000,163187.0,Petrol, Dealer ,Automatic,Third Owner
+Hyundai i20,2019.0,421683,7313.0,petrol,Dealer,Manual,Fourth & Above Owner
+Toyota Etios,2007.0,132819,122131.0,Petrol,dealer,Manual,Second Owner
+Mahindra XUV500,2019.0,644001,27839.0,petrol,Trustmark Dealer,Manual,Second Owner
+Mercedes-Benz C-Class,2015.0,1743843,53546.0,DIESEL,Dealer,Automatic,First Owner
+Maruti Wagon R,2013.0,190323,72983.0,Petrol,individual,MANUAL,First Owner
+Honda Jazz,2011.0,183695,100381.0,Diesel,Individual,Manual,Second Owner
+Ford EcoSport,2004.0,59819,143971.0,Diesel,Dealer,automatic,Second Owner
+Chevrolet Spark,2011.0,104565,74855.0,Petrol,Individual,Manual,First Owner
+Volkswagen Ameo,2019.0,558848,23516.0,Diesel,Trustmark Dealer,Manual,First Owner
+Honda Amaze,2010.0,130063,85261.0,Petrol,individual,Manual,Second Owner
+Maruti Ertiga,2007.0,59337,121172.0,Petrol,Individual,Manual,Second Owner
+Maruti Wagon R,2004.0,50000,163821.0,Diesel,individual,Manual,Second Owner
+Maruti Dzire,2016.0,227872,53614.0,petrol,Individual,Manual,Second Owner
+Maruti Wagon R,2020.0,539347,12218.0,cng,Dealer,Manual,First Owner
+Ford Figo,2012.0,172857,89343.0,Diesel,Individual,Manual,First Owner
+Ford EcoSport,2009.0,115519,101042.0,Petrol,Individual,Manual,First Owner
+Tata Harrier,2011.0,131166,105900.0,CNG,individual,Manual,First Owner
+Maruti Swift,2004.0,50000,146505.0,Diesel,Dealer,Manual,Second Owner
+Maruti Ertiga,2006.0,54162,154592.0,CNG,Dealer,manual,First Owner
+Tata Nexon,2013.0,197564,76681.0,Petrol,Dealer,manual,First Owner
+Hyundai Creta,2007.0,80830,118550.0,Petrol,Individual,Manual,Second Owner
+Skoda Octavia,2020.0,913992,2336.0,PETROL,dealer,Manual,First Owner
+Ford Figo,2007.0,85374,125089.0,petrol, Trustmark Dealer ,AUTOMATIC,Second Owner
+Maruti Alto,2018.0,392967,29924.0,Diesel,Trustmark Dealer,manual,First Owner
+Toyota Fortuner,2008.0,184784,102593.0,diesel,Individual,manual,First Owner
+Maruti Ertiga,2020.0,506657,8560.0,petrol,Individual,AUTOMATIC,Second Owner
+Tata Tiago,2007.0,91664,126271.0,diesel,Individual,manual,First Owner
+Hyundai i20,2012.0,183772,78602.0,DIESEL,Individual,MANUAL,First Owner
+Toyota Glanza,2006.0,90189,137504.0,Petrol,Dealer,Manual,Second Owner
+Maruti Dzire,2018.0,379251,51581.0,Petrol,Dealer,Automatic,First Owner
+Ford Endeavour,2012.0,173884,116928.0,petrol,Dealer,Manual,First Owner
+Maruti Dzire,2006.0,50977,143213.0,Petrol,Dealer,Manual,First Owner
+Honda Amaze,2009.0,115913,124770.0,Petrol,Dealer,manual,First Owner
+Tata Harrier,2020.0,525770,44908.0,Petrol,Individual,MANUAL,Second Owner
+Hyundai i10,2015.0,220198,52090.0,LPG,Individual,Manual,Second Owner
+Ford EcoSport,2008.0,105597,107846.0,petrol,Individual,manual,First Owner
+Tata Tiago,2016.0,330366,62928.0,Diesel,Individual,manual,First Owner
+Ford Endeavour,2010.0,118274,99615.0,Petrol,individual,Manual,Second Owner
+Maruti Alto,2016.0,241337,57030.0,petrol,Individual,manual,Second Owner
+Skoda Superb,2016.0,539622,35612.0,petrol,individual,Automatic,First Owner
+Honda Amaze,2015.0,338208,78393.0,Petrol,Dealer,Automatic,First Owner
+Hyundai i20,2010.0,122236,103864.0,diesel,Individual,Manual,First Owner
+Renault Duster,2013.0,160204,84573.0,Diesel,INDIVIDUAL,Manual,Second Owner
+Hyundai Santro,2010.0,94808,112926.0,Petrol, Individual ,Manual,Third Owner
+Volkswagen Vento,2017.0,395172,48055.0,Petrol,Individual,Manual,First Owner
+Maruti Alto,2005.0,50000,136522.0, Diesel ,Individual,Manual,Second Owner
+Maruti Dzire,2016.0,242382,34499.0,Petrol,Individual,Manual,Third Owner
+Ford Endeavour,2019.0,361688,34534.0,Petrol,DEALER,Manual,Fourth & Above Owner
+Renault Kwid,2004.0,50000,136611.0,Diesel,individual,Manual,First Owner
+Honda WR-V,2006.0,83603,124405.0,Petrol,Dealer,Automatic,First Owner
+Toyota Glanza,2020.0,902422,33357.0,Petrol,Individual,Manual,Second Owner
+Hyundai Santro,2020.0,527480,48982.0,Petrol,Dealer,Manual,Second Owner
+Honda WR-V,2007.0,96687,116581.0,Diesel,Individual,Automatic,First Owner
+Hyundai i20,2015.0,372805,49693.0, Diesel , Individual ,Manual,First Owner
+Hyundai Santro,2015.0,330951,62285.0,Diesel,Dealer, Manual ,First Owner
+Hyundai Verna,2019.0,529631,49891.0,PETROL,Dealer,Manual,First Owner
+Ford Endeavour,2017.0,355036,60248.0,Petrol,Individual,Manual,Second Owner
+Hyundai Venue,2009.0,106665,115535.0,Petrol,Individual,Manual,First Owner
+Maruti Swift,2011.0,132769,100275.0,DIESEL,individual,Manual,First Owner
+Maruti Dzire,2014.0,180101,79828.0,PETROL,Individual,MANUAL,Second Owner
+Hyundai Santro,2016.0,287146,47350.0,CNG,Individual, Manual ,Second Owner
+Honda Jazz,2020.0,763750,9348.0,petrol,Trustmark Dealer,AUTOMATIC,First Owner
+Maruti Baleno,2009.0,92553,114002.0,Diesel,Individual,manual,Second Owner
+Honda WR-V,2018.0,520506,49250.0,petrol,INDIVIDUAL, Manual ,First Owner
+Maruti Alto,2018.0,392967,29924.0,Diesel,Trustmark Dealer,manual,First Owner
+Mahindra Scorpio,2009.0,149254,84156.0,Diesel,Individual,MANUAL,First Owner
+BMW 3 Series,2007.0,346365,119074.0,Diesel,Individual,Automatic,First Owner
+Honda WR-V,2016.0,399447,22925.0,Diesel,Individual,Manual,Second Owner
+Renault Triber,2018.0,278954,36152.0,Petrol,Dealer,Manual,Second Owner
+Hyundai i20,2012.0,154357,80977.0,CNG,INDIVIDUAL,Manual,Second Owner
+Honda Amaze,2006.0,82666,123289.0,Petrol,Individual,Automatic,First Owner
+Toyota Fortuner,2014.0,308437,68876.0,Petrol,Individual,Manual,Third Owner
+Renault Duster,2013.0,135128,87596.0,Petrol,Trustmark Dealer,Manual,First Owner
+Maruti Ertiga,2017.0,305143,41449.0,LPG, Dealer ,Manual,First Owner
+Hyundai Creta,2005.0,55102,146873.0,Diesel,Dealer,Manual,First Owner
+Volkswagen Ameo,2016.0,336482,42551.0,Petrol,Dealer,Manual,First Owner
+Toyota Innova,2019.0,1061113,28762.0,DIESEL,Individual,Manual,First Owner
+Chevrolet Cruze,2014.0,160590,73811.0,Diesel,Dealer,manual,Second Owner
+BMW 3 Series,2013.0,911288,82787.0,CNG,dealer,Manual,Second Owner
+Hyundai Venue,2014.0,255084,69514.0,Petrol,individual,MANUAL,First Owner
+Maruti Swift,2005.0,50000,149220.0, Petrol ,individual,automatic,First Owner
+Honda City,2010.0,138581,112335.0,Petrol,Individual,Manual,First Owner
+Maruti Wagon R,2012.0,92985,97730.0, LPG ,Individual,manual,Fourth & Above Owner
+Hyundai Santro,2013.0,200419,,PETROL, Individual , Manual ,First Owner
+Hyundai i20,2004.0,50000,143362.0,Petrol,Individual,automatic,Fourth & Above Owner
+Renault Triber,2016.0,191041,45861.0,Diesel,Dealer,Manual,Fourth & Above Owner
+Hyundai i10,2020.0,580941,29110.0,cng,INDIVIDUAL,Manual,First Owner
+Maruti Dzire,2018.0,410142,21666.0,Diesel,Individual,Manual,First Owner
+Honda Jazz,2012.0,225428,79906.0,Diesel,Dealer,manual,First Owner
+Hyundai Creta,2010.0,144236,103640.0,Diesel,INDIVIDUAL,Manual,First Owner
+Tata Nexon,2004.0,50000,153044.0,Petrol,DEALER,Manual,Second Owner
+BMW X1,2004.0,210774,168059.0,DIESEL,Individual,Manual,Second Owner
+Maruti Swift,2004.0,50000,,Diesel,Individual, Manual ,Second Owner
+Tata Harrier,2016.0,247231,47537.0,diesel,Individual,Manual,Fourth & Above Owner
+Maruti Wagon R,2013.0,158337,87526.0,Petrol,Dealer,manual,First Owner
+Hyundai i20,2009.0,97438,108645.0,PETROL, Dealer ,manual,Second Owner
+Toyota Etios,2003.0,73178,126523.0,Diesel,Dealer,Manual,First Owner
+Mahindra Bolero,2004.0,66932,140398.0,petrol,Individual,Manual,First Owner
+Honda Jazz,2013.0,204562,74563.0,Diesel,Trustmark Dealer,Manual,Third Owner
+Tata Harrier,2009.0,98639,89560.0,Petrol,Individual,MANUAL,First Owner
+Hyundai Venue,2008.0,87867,125991.0,PETROL,Dealer,Manual,Third Owner
+Ford Figo,2005.0,64790,154332.0,Diesel,Dealer,Manual,First Owner
+Hyundai Santro,2018.0,460232,34042.0,petrol,Individual,Manual,First Owner
+Mahindra Scorpio,2018.0,598568,57229.0,Petrol,Individual,Manual,First Owner
+Tata Harrier,,51407,123827.0,CNG,Individual,Manual,First Owner
+Hyundai i20,2007.0,86311,119021.0,Diesel,individual,Manual,First Owner
+Chevrolet Beat,2003.0,50000,141353.0, Diesel ,Dealer,Automatic,Second Owner
+Ford EcoSport,,559140,13607.0,Petrol,INDIVIDUAL,manual,Second Owner
+Maruti Swift,2016.0,245531,58932.0,Diesel,Dealer,MANUAL,First Owner
+Ford Endeavour,2008.0,113184,140611.0,petrol,,Automatic,First Owner
+Honda City,2008.0,113397,107473.0,DIESEL,INDIVIDUAL,Manual,First Owner
+Hyundai i10,2018.0,505813,48202.0,Diesel,Individual,automatic,First Owner
+Chevrolet Cruze,2003.0,50000,161959.0,Petrol,Individual,Manual,Third Owner
+Maruti Alto,2006.0,50000,125843.0,Petrol,Individual,Manual,First Owner
+Mahindra Thar,2017.0,493624,56097.0,Petrol,Individual,Manual,First Owner
+Mercedes-Benz C-Class,2003.0,231455,136071.0,Diesel,Individual,Manual,First Owner
+Hyundai Santro,2016.0,327026,58316.0,Diesel,Individual,manual,Third Owner
+Honda Jazz,2010.0,137098,109092.0,Petrol, Dealer ,Manual,Second Owner
+Honda Amaze,2012.0,198223,92096.0,Diesel,Individual,manual,First Owner
+Chevrolet Beat,2019.0,366821,50526.0,Petrol,Trustmark Dealer,automatic,Second Owner
+Hyundai Verna,2012.0,183155,85916.0,Petrol,Dealer,Manual,First Owner
+Toyota Innova,2016.0,456771,41897.0,Diesel,INDIVIDUAL,manual,Third Owner
+Mahindra Scorpio,2011.0,196384,103976.0,Petrol,Dealer,Manual,First Owner
+BMW X1,2005.0,379843,133590.0,Diesel,Dealer,automatic,First Owner
+Maruti Alto,2004.0,50000,130648.0,Petrol,Dealer,Manual,First Owner
+Toyota Fortuner,2004.0,81871,168129.0,CNG,Dealer,Manual,First Owner
+Hyundai Verna,2008.0,100863,127997.0,diesel,Individual,Manual,First Owner
+Maruti Baleno,2020.0,535970,19348.0,Diesel,Individual,Manual,First Owner
+Hyundai i20,2009.0,134550,96581.0, Diesel ,individual,Manual,First Owner
+Hyundai i10,2016.0,395731,55137.0,diesel,Trustmark Dealer,Manual,First Owner
+Audi A4,2010.0,643133,102340.0,Petrol,Trustmark Dealer,MANUAL,Second Owner
+Maruti Alto,2015.0,163187,62901.0,petrol,Individual,Manual,Fourth & Above Owner
+Tata Altroz,2003.0,50000,164695.0,Petrol,Individual,Manual,Fourth & Above Owner
+Hyundai i20,2020.0,511651,28352.0, Petrol ,Individual,Manual,Third Owner
+Maruti Swift,2005.0,50000,147085.0,CNG,individual,Manual,First Owner
+Hyundai Venue,2012.0,172555,101129.0,Petrol,DEALER,manual,First Owner
+Mahindra XUV500,2004.0,50000,155129.0,PETROL,Individual,Manual,Third Owner
+Chevrolet Beat,2020.0,515057,25601.0,Diesel,individual,manual,First Owner
+Renault Kwid,2020.0,460923,29672.0, Diesel ,Trustmark Dealer,MANUAL,Second Owner
+Maruti Alto,2014.0,161659,68180.0,Petrol,Individual, Manual ,Second Owner
+Honda WR-V,2019.0,616708,47741.0,Petrol,Dealer,MANUAL,First Owner
+Ford Figo,2017.0,288083,58116.0,Petrol,Individual,Manual,Fourth & Above Owner
+Hyundai Venue,2011.0,153533,88816.0,Petrol,individual,Manual,First Owner
+Hyundai i10,2013.0,170547,84800.0,Petrol,Trustmark Dealer,Manual,Third Owner
+Hyundai Creta,2009.0,132787,119262.0,diesel,Dealer,automatic,First Owner
+Volkswagen Vento,2005.0,57771,139803.0,Petrol,Individual,MANUAL,First Owner
+Hyundai Santro,2014.0,203063,68349.0,CNG,Dealer,Manual,Second Owner
+Hyundai Verna,2009.0,101999,105202.0,Petrol,Individual,Manual,Second Owner
+Maruti Alto,2009.0,86509,124576.0,petrol,dealer,Automatic,Second Owner
+Maruti Wagon R,2013.0,180868,65516.0,Diesel,Trustmark Dealer, Manual ,First Owner
+Tata Tiago,2013.0,144491,72451.0,PETROL,Individual,Manual,Third Owner
+Maruti Dzire,2008.0,92001,111205.0,DIESEL,Individual,Manual,First Owner
+Honda WR-V,2017.0,451074,,petrol,INDIVIDUAL,manual,First Owner
+Volkswagen Vento,2011.0,146309,79916.0,Petrol,Individual,Manual,Second Owner
+Maruti Swift,2005.0,50000,164374.0,Petrol,trustmark dealer,MANUAL,First Owner
+Maruti Alto,2010.0,116799,112964.0,Petrol,Dealer,Automatic,Second Owner
+Hyundai Verna,2004.0,50000,140733.0,Petrol,Individual,Manual,First Owner
+Maruti Dzire,2004.0,50000,153722.0,Diesel,Individual,manual,Second Owner
+BMW 3 Series,2015.0,1438753,47143.0,Petrol,Individual,automatic,First Owner
+Skoda Octavia,2010.0,162159,103044.0,diesel,individual,MANUAL,Second Owner
+Maruti Swift,2012.0,129247,74732.0,petrol,Individual,manual,Second Owner
+Maruti Swift,,66101,120216.0,petrol,Trustmark Dealer,MANUAL,First Owner
+Honda WR-V,2015.0,293257,,Petrol,Dealer,MANUAL,Second Owner
+Hyundai i20,2019.0,586742,37543.0,diesel,individual,manual,First Owner
+Maruti Ertiga,2005.0,53722,164032.0,PETROL,Individual,Automatic,First Owner
+Mercedes-Benz GLA,2013.0,1413946,100130.0,Petrol,individual, Automatic ,First Owner
+Honda City,2005.0,76805,139550.0,Diesel,Individual,Manual,First Owner
+Honda WR-V,2005.0,65763,144607.0,DIESEL,Dealer,Manual,First Owner
+Maruti Wagon R,2007.0,68049,124877.0,diesel,Individual,Manual,First Owner
+Honda Jazz,2016.0,285935,52320.0,LPG,Individual,Manual,First Owner
+Hyundai Santro,2010.0,118021,92588.0,petrol,individual,Manual,First Owner
+Maruti Dzire,2008.0,85594,101846.0,Petrol,Individual, Manual ,First Owner
+Maruti Ertiga,2014.0,204299,65159.0,Diesel,Individual,Manual,First Owner
+Hyundai Santro,2016.0,369439,48241.0,Petrol,Individual,Automatic,First Owner
+Ford Endeavour,2004.0,55461,165673.0,Diesel,Trustmark Dealer, Manual ,First Owner
+Maruti Wagon R,2007.0,59150,128010.0,Petrol,Individual,Manual,First Owner
+Hyundai i10,2008.0,85789,121869.0, Petrol , Dealer ,Manual,Second Owner
+Skoda Superb,2010.0,130942,105924.0,Petrol,individual,MANUAL,Second Owner
+Toyota Glanza,2020.0,790147,29781.0,Petrol,INDIVIDUAL,manual,First Owner
+Maruti Alto,2008.0,72214,115029.0,diesel,DEALER,Manual,Second Owner
+Toyota Innova,2020.0,1067511,,Diesel,Dealer,MANUAL,First Owner
+Skoda Octavia,2006.0,84356,120783.0,CNG,Individual,Manual,First Owner
+Maruti Wagon R,2003.0,50000,153335.0,Petrol,Dealer,Manual,Third Owner
+Hyundai i10,2017.0,384557,58831.0,Diesel,Individual,Manual,Second Owner
+Renault Triber,2006.0,50000,140843.0,Petrol,individual,Manual,First Owner
+Maruti Swift,2016.0,205991,66569.0,Petrol,Individual,Manual,Second Owner
+Maruti Dzire,2005.0,50000,128413.0,PETROL,Dealer,MANUAL,First Owner
+Toyota Innova,2005.0,77291,167621.0,Petrol,INDIVIDUAL,manual,First Owner
+Maruti Dzire,2005.0,50000,149820.0,Petrol,individual,MANUAL,Third Owner
+Hyundai Creta,2004.0,57387,157862.0,Diesel,Individual,Manual,First Owner
+Mercedes-Benz GLA,2003.0,218689,157567.0,PETROL,Individual,Automatic,First Owner
+Mahindra Thar,2011.0,189354,79241.0,Petrol,individual,Manual,First Owner
+Maruti Wagon R,2010.0,115806,,Diesel,Dealer,Manual,First Owner
+Hyundai i20,,286888,45674.0,Diesel,Individual,MANUAL,Second Owner
+Mahindra Scorpio,2004.0,65803,158189.0,PETROL,Dealer,Manual,First Owner
+Mahindra Scorpio,2016.0,346996,42958.0,petrol,dealer,Manual,Second Owner
+Honda City,2009.0,135144,124469.0,petrol,Individual,manual,First Owner
+Hyundai Santro,2008.0,106236,114197.0,Diesel,DEALER,Manual,First Owner
+Toyota Innova,2012.0,289805,79024.0,Petrol,Trustmark Dealer,Manual,First Owner
+Hyundai Verna,2015.0,298163,54349.0,Petrol,Individual,manual,First Owner
+Volkswagen Vento,2011.0,150220,89501.0,Petrol,Dealer,manual,Second Owner
+Tata Harrier,2008.0,76182,127147.0,Petrol,Individual,Manual,First Owner
+Hyundai Venue,2010.0,120208,101699.0,DIESEL,individual,Manual,Second Owner
+Audi A6,2014.0,1407623,78582.0,PETROL,Individual,Automatic,First Owner
+Hyundai Santro,2003.0,50000,155241.0,Petrol,Dealer,MANUAL,Second Owner
+Maruti Dzire,2004.0,50000,145918.0,Petrol,Dealer,manual,First Owner
+Hyundai Santro,2003.0,50000,175048.0,petrol,dealer,Manual,First Owner
+Maruti Dzire,2008.0,74251,115319.0,Petrol,individual,Manual,First Owner
+Toyota Innova,2017.0,577824,49990.0,Petrol,Individual,Manual,Second Owner
+Maruti Baleno,2005.0,50000,160637.0,Diesel,Individual,Manual,Second Owner
+Audi A4,2019.0,2333080,25995.0,CNG,INDIVIDUAL,Manual,First Owner
+Maruti Ertiga,2020.0,499446,23176.0,CNG,Individual,Manual,First Owner
+Ford EcoSport,2016.0,351589,34295.0,Diesel,DEALER, Manual ,First Owner
+Volkswagen Vento,2007.0,76775,145313.0,Petrol,Dealer,Automatic,First Owner
+Toyota Etios,2013.0,300885,85953.0,petrol,Individual,MANUAL,First Owner
+Ford Figo,2011.0,171774,92903.0,Diesel,Individual,Manual,First Owner
+Maruti Swift,2006.0,50000,148998.0,CNG,Dealer,Manual,Third Owner
+Skoda Rapid,2019.0,770125,45001.0,Diesel,Individual, Manual ,First Owner
+Renault Triber,2006.0,50000,148689.0,Petrol,Individual,Manual,Second Owner
+Maruti Baleno,2016.0,286382,56943.0,PETROL,DEALER,Manual,First Owner
+Chevrolet Cruze,2011.0,97717,80171.0, Petrol ,Individual,Manual,First Owner
+Maruti Wagon R,2016.0,299444,72000.0,Petrol,trustmark dealer,Manual,First Owner
+Toyota Glanza,2003.0,67804,154938.0,CNG,Individual,MANUAL,First Owner
+BMW 3 Series,2015.0,1228137,84579.0,CNG,trustmark dealer, Manual ,Second Owner
+Hyundai i10,2016.0,292530,58311.0,DIESEL,Trustmark Dealer,Manual,Second Owner
+Toyota Innova,2014.0,353737,94401.0,Petrol,INDIVIDUAL,Manual,First Owner
+Hyundai Creta,2003.0,50000,170470.0,CNG,Individual,Manual,First Owner
+Renault Kwid,2020.0,460923,29672.0, Diesel ,Trustmark Dealer,MANUAL,Second Owner
